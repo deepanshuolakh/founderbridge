@@ -254,3 +254,12 @@ The user requested verification of the current project against the full brief. N
 - The user reviewed the saved draft and sent the self-test through the UI. The durable record reports ACCEPTED. The user then explicitly confirmed receipt in their Gmail Inbox. Saved that observation as INBOX_CONFIRMED with a USER_UPDATE audit event, preserving existing notes.
 - Re-read the saved tracker record and workspace summary: one real test, one Gmail acceptance and one user-confirmed Inbox receipt. This confirmation does not claim automated inbox access, founder delivery or repeated deliverability measurement. No additional email was sent by the assistant.
 - Updated current submission notes and methodology to replace the deferred-background/delivery statements. Historical earlier-step notes remain chronological. Public links, authenticated reference access and full manual dirty-refresh/restore verification remain open; do not claim the entire assignment is submitted.
+
+
+### GitHub source publication
+
+- User selected the independent repository name founderbridge and created the empty repository under their own GitHub account. Verified its clone URL, then pushed the reviewed local main branch to https://github.com/deepanshuolakh/founderbridge. No existing repository content was overwritten.
+- The initial commit uses the user's existing Git identity. Source checking covered all 160 staged/working files; private environment, databases, personal records, generated output, model files and artifact exports were excluded. Verified unauthenticated public access and matching local/remote commit before updating the submission notes.
+- GitHub Actions runs installation, setup/migrations/catalog import, the source guard, lint, TypeScript, all 134 tests and the production build from a fresh Ubuntu checkout, with Gmail settings disabled. The Actions page is the authoritative hosted result; no real SMTP is used by CI.
+- The initial hosted Project checks run passed on source commit 7f8a3be, including fresh installation/setup, source inspection, all 134 tests, lint, TypeScript and build: https://github.com/deepanshuolakh/founderbridge/actions/runs/47682811192.
+- Source publication does not publish the local app, database or methodology as a Google Doc. The public Google Doc and previously documented manual/reference checks remain open.

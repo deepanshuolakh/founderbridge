@@ -63,7 +63,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 134 tests, including fresh databases, evidence rules, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions is prepared with Gmail disabled; a hosted CI run is not claimed before publication.
+The current suite has 134 tests, including fresh databases, evidence rules, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 
@@ -77,7 +77,7 @@ Next.js/React/TypeScript, Zod and Prisma/SQLite provide the app. Profile, catalo
 
 Local implementation, tests, browser checks, real local-model inference and Gmail authentication have passed. The applicant saved their real background, reviewed a local-AI draft and sent one self-test. Gmail accepted it, and the applicant confirmed Inbox receipt on 6 December 2026; that observation is saved in the tracker. Full dirty-refresh/restore interaction and the authenticated reference walkthrough retain explicit verification limits. No founder has been emailed.
 
-Source is prepared locally. GitHub publication and the required public Google Doc remain separate gates; no public links are invented. The importable methodology document and source archive are local artifacts, not substitutes for those links. Deadline from the brief: **7 December 2026, 6 PM IST**.
+Source is published at [deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge) with setup instructions above. The required public Google Doc remains pending; the importable methodology document is a local artifact, not a substitute for that link. Deadline from the brief: **7 December 2026, 6 PM IST**.
 
 - [Submission checklist and form note](docs/submission.md)
 - [Methodology with the required nine headings](docs/methodology.md)

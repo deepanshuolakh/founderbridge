@@ -1,6 +1,6 @@
 # Proofr Outreach methodology
 
-Prepared 6 December 2026. The real background-to-draft-to-self-test flow is verified, with Inbox receipt confirmed by the applicant. The authenticated reference walkthrough and public submission links remain pending.
+Prepared 6 December 2026. The real background-to-draft-to-self-test flow is verified, with Inbox receipt confirmed by the applicant. The authenticated reference walkthrough and public Google Doc remain pending.
 
 ## Approach
 
@@ -85,7 +85,7 @@ Local inference has been smoke-tested, including a warm 71-word example in about
 
 The code, isolated data flow, SMTP protocol round-trip and browser workflows are tested. The applicant saved their real background, reviewed a local-AI draft and sent one test to their own Gmail inbox. Gmail accepted the message; the applicant confirmed Inbox receipt on 6 December 2026, and that observation is saved in the tracker. This demonstrates one real self-test, not founder mailbox deliverability or automatic inbox monitoring. Simulated SMTP acknowledgements in QA are kept separate.
 
-The authenticated Mapped walkthrough is not complete; the reference review covered public pages and records its access limits. GitHub publication and a publicly shared Google Doc are still separate submission gates. The methodology file is prepared for import, not represented as an existing public Google Doc.
+The authenticated Mapped walkthrough is not complete; the reference review covered public pages and records its access limits. The reviewed source is published in the public [FounderBridge repository](https://github.com/deepanshuolakh/founderbridge) with setup instructions and GitHub Actions. A publicly shared Google Doc remains a separate submission gate. This methodology file is prepared for import, not represented as an existing public Google Doc.
 
 The database is small, manually selected and geographically/product biased. Evidence can become stale. Founder hiring needs, mailbox deliverability and work arrangements are unknown. CV extraction, general email recipients, multi-user identity, deployment and automatic replies were deliberately deferred. The constrained local planner trades stylistic variety for traceable facts. Full dirty-refresh/restore interaction remains a manual browser check; recovery storage and revision behavior have automated coverage. The tool is bound to loopback and should not be publicly exposed without identity, storage and model-deployment changes.
 

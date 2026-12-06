@@ -73,3 +73,8 @@ The local app's dev/start scripts bind to `127.0.0.1`. There is no multi-user au
 ## Connected matching flow
 
 Step 5 now uses the saved profile at /matches. After saving, the profile screen shows **Find founder matches**. Unsaved draft changes do not affect ranking. See docs/matching.md for the rules, evidence and founder detail views. The latest overall suite contains 71 passing tests.
+
+
+## Manual refresh recovery confirmation (7 December 2026)
+
+The applicant reported that an unsaved Short headline edit survived refresh and Restore unsaved draft in their regular browser. This is user-reported manual verification, not a directly observed automated browser result. Read-only SHA-256 comparisons against the pre-test snapshot confirmed that the saved profile remained unchanged at revision 1, the saved email draft stayed unchanged and CURRENT, and the single self-test/inbox-confirmation history was unchanged. No temporary test edit was written to the database.

@@ -271,3 +271,18 @@ The user requested verification of the current project against the full brief. N
 - Set general access to Anyone with the link and verified Viewer permission was saved. Public document: https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit. No recipient invitations or email notifications were sent.
 - Verified anonymous access without login cookies: the document page returned its title without an authentication redirect, and the public text export contained the methodology and self-test status. Exported the native Google Doc to PDF and inspected all five pages; required headings, tables, page numbers and source links survived conversion. Original Word upload remains private.
 - Removed obsolete Google-Doc-pending statements from the methodology before import. Updated current submission notes with both verified public links. Full manual dirty-refresh/restore verification, authenticated reference access and final form submission remain open; no final form was submitted.
+
+
+### Draft refresh recovery manually confirmed (7 December 2026)
+
+- During final submission review, the original in-app browser test tab became unavailable after refresh; that attempt was not represented as a pass. Guided the applicant through the test in their regular browser: add an unsaved subject tag, refresh, restore edits and remove the temporary tag without saving. The applicant reported that restoration worked. This is user-reported manual verification, not a directly observed automated browser result.
+- Compared the persisted draft and profile against the pre-test SHA-256 checksums. Both were unchanged; the saved draft stayed at revision 1, no temporary tag was saved, the test count stayed at one and the existing inbox confirmation remained intact. No app code was changed and no email was sent.
+- Prepared separate technical answers matching the actual Tally form fields in docs/submission.md. Personal fields, honest time spent, entertainment/preferences and the own-work attestation remain for the applicant; nothing was entered into or submitted through the form.
+- Profile-form manual refresh/restore, eligible authenticated reference access and final form submission remain open. Retain those precise limits until verified.
+
+
+### Profile refresh recovery manually confirmed (7 December 2026)
+
+- The applicant completed the same unsaved-edit refresh/restore check on the background form using Short headline and reported successful restoration. Recorded this as user-reported manual verification rather than a directly observed automated browser result.
+- Compared the saved profile and draft with the pre-test SHA-256 snapshots. Both were unchanged, the profile stayed at revision 1, the draft remained CURRENT, the test count stayed at one and the existing inbox confirmation was unchanged. No code was changed and no email was sent.
+- Draft and profile manual recovery gates are now closed with this explicit evidence scope. Updated current verification notes and methodology; the authenticated reference walkthrough remains limited by the documented access conditions. Personal form answers and the applicant's own-work attestation still require the applicant, and the final form has not been submitted.

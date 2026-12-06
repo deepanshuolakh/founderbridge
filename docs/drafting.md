@@ -105,3 +105,8 @@ No SMTP client, recipient field or sending action was introduced. Step 7 must ad
 - Full dirty-page refresh followed by restoring session edits remains browser-unverified. Recovery storage is automatically tested; this outstanding interaction is not represented as completed. Mailbox deliverability, authenticated reference walkthrough, self-only sending/tracking, GitHub publication and public methodology Google Doc remain pending.
 
 - Final production HTTP checks passed: five page routes, not-found handling, four private/local API routes, invalid filters/IDs, real v2 local-AI generation, editing, immutable snapshots, idempotent retry, no-op revision preservation, stale-edit rejection, separate regeneration and changed-profile warnings. The isolated generation/editing scenario took about 5.3 seconds total, not a latency guarantee. A browser recheck also confirmed latest-version recovery and model readiness after server restart.
+
+
+## Manual draft recovery confirmation (7 December 2026)
+
+The applicant reported success after adding an unsaved subject tag, refreshing in their regular browser and using Restore edits. Read-only checksum comparisons confirmed that the saved draft and profile were unchanged, the draft remained at revision 1, no temporary subject tag was persisted and no extra test email was created. This closes the draft-editor interaction by user report; it does not claim direct automated observation or manual verification of the separate profile form.

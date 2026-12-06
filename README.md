@@ -75,7 +75,7 @@ Next.js/React/TypeScript, Zod and Prisma/SQLite provide the app. Profile, catalo
 
 ## Submission status
 
-Local implementation, tests, browser checks, real local-model inference and Gmail authentication have passed. The applicant saved their real background, reviewed a local-AI draft and sent one self-test. Gmail accepted it, and the applicant confirmed Inbox receipt on 6 December 2026; that observation is saved in the tracker. Full dirty-refresh/restore interaction and the authenticated reference walkthrough retain explicit verification limits. No founder has been emailed.
+Local implementation, tests, browser checks, real local-model inference and Gmail authentication have passed. The applicant saved their real background, reviewed a local-AI draft and sent one self-test. Gmail accepted it, and the applicant confirmed Inbox receipt on 6 December 2026; that observation is saved in the tracker. The applicant manually confirmed draft and profile refresh/restore on 7 December 2026; saved-data checksums stayed unchanged. The authenticated reference walkthrough retains an explicit access limitation. No founder has been emailed.
 
 Source is published at [deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge) with setup instructions above. The separate [methodology Google Doc](https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit) is shared as Anyone with the link, Viewer; anonymous access has been verified. Deadline from the brief: **7 December 2026, 6 PM IST**.
 

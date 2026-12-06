@@ -47,7 +47,7 @@ flowchart LR
 
 The automated suite covers schemas, exact alias normalization, evidence provenance/freshness, database migrations and persistence, source holds, race/conflict behavior, deterministic rendering, mocked model failures, privacy, send reservations, envelope/MIME restrictions and local SMTP protocol behavior. Browser checks use a separate database; simulated outcomes are labelled as test fixtures in the verification notes. Real model inference and Gmail authentication have separate smoke checks.
 
-The real background-to-draft-to-self-test flow passed: Gmail accepted one reviewed test and the applicant confirmed Inbox receipt; the tracker retains that observation. The source is public on GitHub and the separate methodology Google Doc is publicly viewable. The authenticated reference walkthrough remains incomplete. Full dirty-refresh recovery has a manual check. Do not say these were verified until they have actually been completed.
+The real background-to-draft-to-self-test flow passed: Gmail accepted one reviewed test and the applicant confirmed Inbox receipt; the tracker retains that observation. The source is public on GitHub and the separate methodology Google Doc is publicly viewable. The authenticated reference walkthrough remains incomplete. The applicant manually confirmed draft and profile refresh/restore; read-only checksum comparisons confirmed unchanged saved data. The authenticated reference walkthrough and final form submission are not claimed complete.
 
 ## What changes at scale
 

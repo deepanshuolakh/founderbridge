@@ -12,11 +12,11 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 - Portable setup, locked dependencies, migrations, automated checks and GitHub Actions.
 - Public source repository: [https://github.com/deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge).
 - Public methodology: [FounderBridge — Methodology](https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit), shared as Anyone with the link, Viewer. All nine headings and anonymous content access verified; all five converted pages inspected.
+- Draft-editor and profile-form refresh/restore passed the applicant's manual checks on 7 December 2026; saved draft/profile checksums and send count stayed unchanged.
 - Technical interview walkthrough prepared.
 
 ## Required before final submission
 
-- Complete the manual dirty-refresh/recovery check, or retain that explicit verification limit.
 - Complete an eligible authenticated reference walkthrough, or retain the documented access limitation. Do not misrepresent account eligibility or bypass access restrictions.
 - Paste separate tool/source and Google Doc links into the form. Supply your own personal details, portfolio and honest hours spent; these are not invented by the project.
 
@@ -25,6 +25,49 @@ The reviewed source has been pushed to the public GitHub repository linked above
 ## Short database and email-method note for the form
 
 I curated 26 India-connected technology companies, 39 founders and 89 typed, sourced background facts from public company/founder pages and directory profiles. Three company records have review holds; 35 founders are currently eligible. Email research contains eight publicly listed contacts across seven domains, with individual attribution separated from shared inboxes. DNS checks establish mail routing, not verified mailboxes. At an illustrative 2-5 research minutes per founder and INR 300/hour, processing 1,000 founder targets costs INR 10,000-25,000 in labor with zero paid API fees; discovery yield and deliverability remain unmeasured. All assignment sends are server-restricted to my own authenticated test address.
+
+## Draft answers for the actual form fields
+
+Reviewed the live form on 6 December 2026. The text below is prepared for the applicant to review; it has not been entered into or submitted through the form.
+
+### Tool link and GitHub repository link
+
+Use https://github.com/deepanshuolakh/founderbridge in both fields. The brief accepts a GitHub link with clear setup steps in place of a hosted app.
+
+### Methodology Doc link
+
+https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit
+
+### Startup database
+
+I curated 26 India-connected technology startups and 39 founders, with 89 sourced background facts. Twenty companies came from public Y Combinator directory profiles and six from official company sources. I selected technology businesses whose products and engineering problems fit my interest in startups, including AI and developer tools. Each record retains source URLs, review dates and caveats. Three company review holds exclude four founders, leaving 35 eligible recommendations. Unknown education, experience and interests remain unknown; locations do not imply vacancies or founder residence.
+
+### Finding and checking founder emails, and cost per 1,000
+
+I establish founder/company identity, then research explicitly published contacts on official company/team pages or founder-authored sources. I retain attribution, purpose, evidence and date rather than guessing addresses. My sample contains eight published contacts across seven domains, separating an attributed founder contact from uncertain name matches and shared inboxes. Syntax and DNS checks distinguish MX, null MX, implicit routing and inconclusive failures; they do not verify mailbox existence or delivery. At an illustrative 2-5 research minutes per founder and INR 300/hour, 1,000 targets cost INR 10,000-25,000 in labour with zero paid API fees. Yield and founder mailbox deliverability remain unmeasured. The real assignment send was restricted to my own Gmail inbox, where I confirmed receipt.
+
+### AI tools and how they were used
+
+I used Codex to plan the architecture, implement modules, debug and review changes, and create tests and documentation. The product runs Qwen3 4B Instruct locally through Ollama without a paid model API. The model selects a validated plan from supported connections and saved projects; the server assembles factual wording, and the user reviews and edits it. Original text, evidence snapshots, profile revisions and model provenance stay with each draft. A separately labelled evidence-only generator is also available. Automated checks, browser testing, a real local-model run and a reviewed self-send were used to verify the implementation.
+
+### Tech stack
+
+Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 134 tests and production build with Gmail disabled.
+
+### Beyond the product (optional)
+
+I would first improve evidence coverage and let users challenge relevance reasons or correct sourced facts. I would measure match usefulness, factual errors and conversations generated before adding more automation. Optional CV extraction would include a fact-confirmation screen. A multi-user version would add authentication and ownership, PostgreSQL, encrypted credentials or OAuth, durable sending workers, source-refresh jobs and provider feedback. I would keep user review and uncertain delivery states explicit, and introduce embedding retrieval only if measurements showed a need.
+
+### Fields the applicant must supply or personally confirm
+
+- Email used in the original application, phone/WhatsApp number, college and study/graduation year.
+- LinkedIn URL; GitHub profile URL is https://github.com/deepanshuolakh.
+- Optional portfolio/project links and an honest estimate of hours spent.
+- A show they like, their favourite protagonist with a genuine reason, and their top three shows.
+- Optional additional comments, including any relevant access limitation they choose to disclose.
+- The final checkbox confirming they read the brief and this is their own submission. Do not automatically attest on their behalf.
+
+The form has not been filled or submitted. Personal answers are not invented or copied into public source.
 
 ## Five-minute demonstration
 

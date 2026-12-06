@@ -8,7 +8,10 @@ The app helps a job seeker discover Indian startup founders from a small sourced
 
 ```mermaid
 flowchart LR
-  P[Saved profile] --> M[Source eligibility and rule scoring]
+  CV[PDF or DOCX] --> E[Bounded parser and local extraction]
+  E --> V[Evidence review and selected merge]
+  V --> P[Explicitly saved profile]
+  P --> M[Source eligibility and rule scoring]
   C[Curated founder facts] --> M
   M --> F[Ranked list and founder evidence]
   F --> D[Validated local AI plan]
@@ -24,7 +27,7 @@ flowchart LR
 
 | Decision | Reason and practical limit |
 | --- | --- |
-| Manual profile first | The brief permits a profile. Editable facts are reliable and demonstrate the flow; CV parsing is optional. |
+| CV import with review | PDF/DOCX parsing and local Qwen propose editable, excerpt-backed facts. Lexical evidence checks cannot prove meaning; human review is required. Apply updates only the unsaved form. |
 | Curated small database | Quality and provenance matter more than size. It is still biased and does not prove hiring availability. |
 | Explainable matching | Six bounded categories keep order reproducible and source-backed. Points are not probabilities. |
 | Constrained local AI | The model chooses actual evidence/projects; fixed rendering prevents invented claims. Wording has less variety. |
@@ -36,6 +39,10 @@ flowchart LR
 | Manual delivery outcomes | SMTP acceptance does not establish inbox receipt or a founder reply. No automatic tracking is invented. |
 
 ## Bugs that informed the implementation
+
+- The installed Ollama engine rejected long string bounds in the decoding grammar. Keep structural/source-ID constraints in decoding and enforce all length limits with Zod afterwards. A real-model smoke test found this; mocked tests alone did not.
+- The PDF proxy exposes cleanup through its loading task rather than `destroy()` on the proxy; actual parser fixtures caught the mismatch.
+
 
 - Next.js normalized loopback hostnames, causing valid saves from 127.0.0.1 to fail origin checks. Compare the original strictly local Host with Origin and retain a regression test.
 - The local model selected a project index when none existed. Restrict decoding to actual project indices and supported categories, then validate semantics again.

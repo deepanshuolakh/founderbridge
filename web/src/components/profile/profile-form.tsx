@@ -9,6 +9,7 @@ import {
 } from "@/lib/profile/schema";
 import { sectors } from "@/lib/startups/taxonomy";
 import { Icon } from "../icon";
+import { CvImport } from "./cv/cv-import";
 
 import { empty, payload, split, toDraft, type Draft } from "./draft";
 import { Field, Section } from "./form-controls";
@@ -35,6 +36,7 @@ export function ProfileForm() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [saving, setSaving] = useState(false);
+  const [importBusy, setImportBusy] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [message, setMessage] = useState("");
   const [saveFailed, setSaveFailed] = useState(false);
@@ -153,6 +155,26 @@ export function ProfileForm() {
       ),
     );
   }
+  function applyImportedDraft(next: Draft) {
+    if (saving || importBusy || recovery || needsReload) return;
+    setDraft(next);
+    setErrors({});
+    setSaveFailed(false);
+    setMessage(
+      "Imported details are ready to review. Choose Save background when you are happy with them.",
+    );
+    try {
+      if (JSON.stringify(next) === baseline)
+        clearRecovery(window.sessionStorage);
+      else writeRecovery(window.sessionStorage, next, baseRevision);
+      setRecoveryUnavailable(false);
+    } catch {
+      setRecoveryUnavailable(true);
+    }
+    requestAnimationFrame(() =>
+      document.getElementById("profile-name")?.focus(),
+    );
+  }
   function focusError(fields: Record<string, string>) {
     requestAnimationFrame(() => {
       const field = form.current?.elements.namedItem(Object.keys(fields)[0]);
@@ -162,7 +184,7 @@ export function ProfileForm() {
   }
   async function save(event: React.FormEvent) {
     event.preventDefault();
-    if (saving || recovery || needsReload) return;
+    if (saving || importBusy || recovery || needsReload) return;
     const parsed = profileSchema.safeParse(payload(draft));
     if (!parsed.success) {
       const fields = profileErrors(parsed.error.issues);
@@ -262,6 +284,14 @@ export function ProfileForm() {
           STEP 01 <span>/</span> YOUR BACKGROUND
         </span>
       </div>
+      {!loading && !loadError && (
+        <CvImport
+          draft={draft}
+          disabled={saving || needsReload || recovery !== null}
+          onApply={applyImportedDraft}
+          onBusy={setImportBusy}
+        />
+      )}
       {loading ? (
         <div className="profile-state" role="status">
           Loading your saved background…
@@ -321,7 +351,7 @@ export function ProfileForm() {
                 </div>
               </div>
             )}
-            <fieldset disabled={saving || recovery !== null}>
+            <fieldset disabled={saving || importBusy || recovery !== null}>
               <legend className="sr-only">Your background</legend>
               <Section
                 number="01"
@@ -690,6 +720,7 @@ export function ProfileForm() {
                 type="submit"
                 disabled={
                   saving ||
+                  importBusy ||
                   needsReload ||
                   recovery !== null ||
                   (!dirty && saved !== null)
@@ -832,7 +863,7 @@ export function ProfileForm() {
                     <li key={tip.target}>
                       <button
                         type="button"
-                        disabled={saving || recovery !== null}
+                        disabled={saving || importBusy || recovery !== null}
                         onClick={() =>
                           document
                             .getElementById(`profile-${tip.target}`)

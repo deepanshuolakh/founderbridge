@@ -4,7 +4,7 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 
 ## Ready locally
 
-- Sourced catalog, editable background, ranked founders and sourced person profiles.
+- Sourced catalog, PDF/DOCX CV import with local AI and evidence review, editable background, ranked founders and sourced person profiles.
 - Local-AI/evidence drafting, editing, saved versions and current-context warnings.
 - Gmail self-only send implementation, immutable test records, manual outcomes and notes.
 - Gmail SMTP authentication verified; one reviewed real self-test accepted and Inbox receipt confirmed by the applicant in the tracker.
@@ -48,15 +48,15 @@ I establish founder/company identity, then research explicitly published contact
 
 ### AI tools and how they were used
 
-I used Codex to plan the architecture, implement modules, debug and review changes, and create tests and documentation. The product runs Qwen3 4B Instruct locally through Ollama without a paid model API. The model selects a validated plan from supported connections and saved projects; the server assembles factual wording, and the user reviews and edits it. Original text, evidence snapshots, profile revisions and model provenance stay with each draft. A separately labelled evidence-only generator is also available. Automated checks, browser testing, a real local-model run and a reviewed self-send were used to verify the implementation.
+I used Codex to plan the architecture, implement modules, debug and review changes, and create tests and documentation. The product runs Qwen3 4B Instruct locally through Ollama without a paid model API. CV import uses bounded local PDF/DOCX parsing, schema-constrained extraction and lexical evidence checks, followed by mandatory user review and explicit apply/save. For email drafting, the model selects a validated plan from supported connections and saved projects; the server assembles factual wording, and the user reviews and edits it. Original text, evidence snapshots, profile revisions and model provenance stay with each draft. A separately labelled evidence-only generator is also available. Automated checks, browser testing, a real local-model run and a reviewed self-send were used to verify the implementation.
 
 ### Tech stack
 
-Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 134 tests and production build with Gmail disabled.
+Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 153 tests and production build with Gmail disabled.
 
 ### Beyond the product (optional)
 
-I would first improve evidence coverage and let users challenge relevance reasons or correct sourced facts. I would measure match usefulness, factual errors and conversations generated before adding more automation. Optional CV extraction would include a fact-confirmation screen. A multi-user version would add authentication and ownership, PostgreSQL, encrypted credentials or OAuth, durable sending workers, source-refresh jobs and provider feedback. I would keep user review and uncertain delivery states explicit, and introduce embedding retrieval only if measurements showed a need.
+I would first improve evidence coverage and let users challenge relevance reasons or correct sourced facts. I would measure match usefulness, factual errors and conversations generated before adding more automation. CV extraction already includes an editable evidence-confirmation screen; next I would evaluate extraction completeness on a diverse, consented CV set and add OCR for scanned documents. A multi-user version would add authentication and ownership, PostgreSQL, encrypted credentials or OAuth, durable sending workers, source-refresh jobs and provider feedback. I would keep user review and uncertain delivery states explicit, and introduce embedding retrieval only if measurements showed a need.
 
 ### Fields the applicant must supply or personally confirm
 
@@ -72,7 +72,7 @@ The form has not been filled or submitted. Personal answers are not invented or 
 ## Five-minute demonstration
 
 1. Start on `/`: explain that counts and progress come from the real local database. `/demo` contains fictional design examples.
-2. Save your real background at `/profile` and explain the factual confirmation/revision model.
+2. At `/profile`, demonstrate PDF/DOCX import, evidence review and selected application using a fictional CV. Explain that import does not save, preferences remain manual and Save background uses revision checks.
 3. Open `/matches`, show a ranked founder and distinguish shared background from company fit. Open its evidence links.
 4. Generate a local-AI draft, show the used facts, edit/save it and explain why regeneration preserves old versions.
 5. Review the displayed fixed inbox and saved email, send a self-test, then inspect `/outreach`. Explain acceptance, uncertainty, failure and your manually recorded receipt outcome.

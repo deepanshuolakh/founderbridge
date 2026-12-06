@@ -1,12 +1,12 @@
 # Proofr Outreach methodology
 
-Prepared 6 December 2026. The real background-to-draft-to-self-test flow is verified, with Inbox receipt confirmed by the applicant. The authenticated reference walkthrough remains incomplete.
+Updated 7 December 2026. The real background-to-draft-to-self-test flow is verified, with Inbox receipt confirmed by the applicant. The authenticated reference walkthrough remains incomplete.
 
 ## Approach
 
 I built a local outreach workspace for someone exploring Indian technology startups. It turns a person's saved background into an explainable founder shortlist, a sourced person profile, an editable introduction and a self-only email test with a persistent outcome record.
 
-I broke the brief into small modules and implemented the working flow before adding optional features. Manual profile entry satisfies the brief's CV-or-profile choice and lets the user correct every fact. The curated database makes the recommendation pool reproducible. Rules make each ranking reason inspectable. A local model helps choose emphasis while factual sentence assembly limits unsupported claims. A separate review action controls sending.
+I broke the brief into small modules and implemented the working flow before adding optional features. The background screen supports manual entry and PDF/DOCX import with local extraction, editable evidence review and explicit apply/save. Job preferences remain manual; existing details are preserved unless replacement is selected. The curated database makes the recommendation pool reproducible. Rules make each ranking reason inspectable. A local model helps choose emphasis while factual sentence assembly limits unsupported claims. A separate review action controls sending.
 
 The main workspace shows real progress and next actions. A separately labelled fictional demo preserves the initial design exploration. No test fixture is presented as the applicant's own background, and founders cannot be recipients during this assignment.
 
@@ -61,7 +61,7 @@ Every draft preserves the original suggestion, profile revision, evidence snapsh
 
 I used the Codex coding assistant to plan modules, write and revise code, inspect sources, debug failures and generate verification checks. Tests, source review and browser checks validate its output; generated code is not treated as proof of correctness.
 
-Email planning uses [Qwen3 4B Instruct](https://ollama.com/library/qwen3:4b-instruct), an Apache-2.0 local model of approximately 2.5 GB, through Ollama. The server binds to loopback with cloud features disabled. The prompt excludes the user's email and has no tools. An explicitly labelled evidence-only generator remains available; AI failure never silently becomes an AI-labelled template.
+Email planning uses [Qwen3 4B Instruct](https://ollama.com/library/qwen3:4b-instruct), an Apache-2.0 local model of approximately 2.5 GB, through Ollama. The server binds to loopback with cloud features disabled. CV extraction uses a bounded parser and schema-constrained local inference, then checks each value against its quoted source and requires user review. CV contact details reach only the local model; the separate email-planning prompt excludes the user's email. Neither model task has tools. An explicitly labelled evidence-only generator remains available; AI failure never silently becomes an AI-labelled template.
 
 Nodemailer uses Gmail SMTP for the self-test. The user supplies a Google-generated app password privately; it is a credential, not an application API key. No paid model or email API is used. The local coding environment and developer time are not assumed cost-free.
 
@@ -69,7 +69,7 @@ Nodemailer uses Gmail SMTP for the self-test. The user supplies a Google-generat
 
 Next.js App Router, React and TypeScript provide one UI/server codebase. Zod validates API input and stored JSON. SQLite keeps this local single-user tool easy to run; Prisma and versioned migrations organize persistent storage. The better-sqlite3 adapter avoids a hosted database dependency. Node 22 is the tested runtime family.
 
-Profiles, catalog data, matching, drafting and outreach have separate schemas and repositories. Private data is loaded through local-origin, no-store endpoints. The overview aggregates counts and bounds recent lists; it does not expose message bodies, private notes or mailbox settings. A safe setup command preserves an existing private environment. Automated CI is prepared with Gmail credentials disabled.
+Profiles, CV extraction, catalog data, matching, drafting and outreach have separate modules. CV uploads stay in memory; worker deadlines, file/text/page limits and DOCX expansion limits bound parsing. Applying selected details enters the unsaved form and its tab recovery; saving uses the existing profile revision checks. Private data is loaded through local-origin, no-store endpoints. The overview aggregates counts and bounds recent lists; it does not expose message bodies, private notes or mailbox settings. A safe setup command preserves an existing private environment. Automated CI is prepared with Gmail credentials disabled.
 
 Sending first validates the exact saved revision and current evidence, then commits a durable reservation. SMTP runs outside database write transactions. Sender, recipient and envelope are fixed to the authenticated user's account. Request IDs and a unique per-draft-revision reservation prevent duplicate dispatch on retries. Known rejection releases the revision only for a new explicit attempt. Timeouts or crashes remain uncertain and do not automatically resend.
 
@@ -87,12 +87,12 @@ The code, isolated data flow, SMTP protocol round-trip and browser workflows are
 
 The authenticated Mapped walkthrough is not complete; the reference review covered public pages and records its access limits. The reviewed source is published in the public [FounderBridge repository](https://github.com/deepanshuolakh/founderbridge) with setup instructions and GitHub Actions. This methodology is a separate deliverable. Publishing the source does not publish the running app, private background or local database.
 
-The database is small, manually selected and geographically/product biased. Evidence can become stale. Founder hiring needs, mailbox deliverability and work arrangements are unknown. CV extraction, general email recipients, multi-user identity, deployment and automatic replies were deliberately deferred. The constrained local planner trades stylistic variety for traceable facts. The applicant manually confirmed draft and profile refresh/restore on 7 December 2026; saved-data checksums remained unchanged. Recovery storage and revision behavior also have automated coverage. The tool is bound to loopback and should not be publicly exposed without identity, storage and model-deployment changes.
+The database is small, manually selected and geographically/product biased. Evidence can become stale. Founder hiring needs, mailbox deliverability and work arrangements are unknown. CV extraction can miss details or misread complex layouts; evidence checks verify textual support, not semantic accuracy. Scanned PDFs require OCR first. General email recipients, multi-user identity, deployment and automatic replies were deliberately deferred. The constrained local planner trades stylistic variety for traceable facts. The applicant manually confirmed draft and profile refresh/restore on 7 December 2026; saved-data checksums remained unchanged. Recovery storage and revision behavior also have automated coverage. The tool is bound to loopback and should not be publicly exposed without identity, storage and model-deployment changes.
 
 ## Beyond the product
 
 My next priority would be evidence quality and user correction. Users should be able to challenge a match, fix extracted profile facts and see which source needs review. A small evaluation set of user-rated matches would measure whether the highest-ranked connections are useful and whether explanations stay faithful to their evidence.
 
-Then I would add optional CV extraction with an explicit fact-confirmation screen, better role/skill context and a more diverse startup sample. I would measure useful conversations per reviewed introduction and source-error rates before adding more automation. Review and recipient control would stay central.
+Then I would evaluate CV extraction on a diverse, consented document set, add OCR for scanned CVs, improve role/skill context and broaden the startup sample. I would measure useful conversations per reviewed introduction and source-error rates before adding more automation. Review and recipient control would stay central.
 
 For a multi-user version, I would introduce authenticated per-user ownership, PostgreSQL, encrypted credential storage or OAuth, a durable delivery worker, provider feedback handling and operational metrics. SMTP acknowledgement uncertainty would remain explicit. Source refresh jobs would track provenance, change detection and review holds. I would add embedding retrieval only if measured relevance or latency showed a need, while retaining source-backed explanations and user approval.

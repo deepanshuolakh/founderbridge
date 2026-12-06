@@ -19,7 +19,7 @@ The UI and evidence-based generator work without Ollama or Gmail setup. For a pr
 
 ## Use the tool
 
-1. Save your real background at `/profile`.
+1. Open `/profile`: upload a PDF/DOCX CV, review evidence and apply selected details, or enter your background manually. Set your job preferences and choose **Save background**.
 2. Explore `/matches`, inspect a founder's background, and check each relevance reason and source.
 3. Create a draft, review/edit it, and save. Every generation preserves its own context and original text.
 4. Optionally send a reviewed self-test to your configured Gmail inbox, then record the inbox outcome and notes in `/outreach`.
@@ -43,6 +43,12 @@ npm run ai:check
 
 The Apache-2.0 `qwen3:4b-instruct` model is about 2.5 GB. Its constrained plan selects actual supported facts/projects; factual wording is assembled and remains editable. AI failure is reported explicitly. The evidence-only generator is separately selectable. `ai:serve` binds to 127.0.0.1 with Ollama cloud disabled. See [drafting](docs/drafting.md) for provenance and trade-offs.
 
+## CV import
+
+At `/profile`, choose or drop one PDF/DOCX up to 5 MB. Local Qwen extracts editable suggestions, each with a source excerpt. Confirm your review, apply selected details, then save the background. Importing alone never writes your profile. Existing scalar details default to unchecked when they differ; compatible lists merge and preserve existing descriptions. Job preferences stay under your control.
+
+CV import requires the local AI setup above. The parser supports text-based PDFs (up to 20 pages) and DOCX, including headers, tables and embedded HTTP/HTTPS links. It rejects oversized, locked, damaged or unsupported files. Scanned PDFs need OCR first; complex layouts and AI can still miss information. The upload and raw extraction preview stay in memory. Applied details use the existing tab recovery; only explicit saving persists them. See [CV import](docs/cv-import.md).
+
 ## Optional Gmail self-test
 
 Privately set `GMAIL_USER` and `GMAIL_APP_PASSWORD` in `web/.env`. Use a Google-generated 16-character app password with [2-Step Verification enabled](https://support.google.com/accounts/answer/185833), never your normal account password. Restart the app after changing settings.
@@ -63,7 +69,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 134 tests, including fresh databases, evidence rules, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
+The current suite has 153 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 

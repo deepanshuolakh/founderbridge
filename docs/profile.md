@@ -13,7 +13,7 @@ Open http://127.0.0.1:3000/profile or choose **Your background** in the sidebar.
 - Field errors identify invalid input and focus the first affected control. Failed saves retain edits. Failed initial loads block an empty overwrite. Unsaved edits register the browser's leave-page warning (browser support and user interaction determine whether it is shown).
 - A revision check prevents an older tab from overwriting a newer saved version. A conflict provides an explicit **Load latest saved version (replaces your edits)** action.
 
-Manual entry satisfies the brief's CV-or-manual background requirement. CV parsing is not implemented. Matching is now available in Step 5; email generation and sending remain later steps; this screen sends no email and uses no model or paid service. The overview still contains labelled fictional preview fixtures.
+The background screen supports both manual entry and optional PDF/DOCX CV extraction with local AI and mandatory evidence review. Upload and apply do not save the profile; the existing Save background control and revision checks remain authoritative. Matching, drafting and self-only outreach are connected. The live overview uses real data; `/demo` contains labelled fictional fixtures. See [CV import](cv-import.md) for the current import flow.
 
 ## How to check
 
@@ -72,9 +72,13 @@ The local app's dev/start scripts bind to `127.0.0.1`. There is no multi-user au
 
 ## Connected matching flow
 
-Step 5 now uses the saved profile at /matches. After saving, the profile screen shows **Find founder matches**. Unsaved draft changes do not affect ranking. See docs/matching.md for the rules, evidence and founder detail views. The latest overall suite contains 71 passing tests.
+Step 5 now uses the saved profile at /matches. After saving, the profile screen shows **Find founder matches**. Unsaved draft changes do not affect ranking. See docs/matching.md for the rules, evidence and founder detail views. The Step 5 suite contained 71 passing tests; the current CV-inclusive suite contains 153.
 
 
 ## Manual refresh recovery confirmation (7 December 2026)
 
 The applicant reported that an unsaved Short headline edit survived refresh and Restore unsaved draft in their regular browser. This is user-reported manual verification, not a directly observed automated browser result. Read-only SHA-256 comparisons against the pre-test snapshot confirmed that the saved profile remained unchanged at revision 1, the saved email draft stayed unchanged and CURRENT, and the single self-test/inbox-confirmation history was unchanged. No temporary test edit was written to the database.
+
+## CV import added (7 December 2026)
+
+PDF/DOCX upload now appears above the manual form. Local AI proposes source-backed, editable facts; review confirmation and Apply selected details fill the unsaved form. Job preferences are never inferred. Differing scalar values are unchecked by default, compatible rows fill only blank fields, and existing descriptions are preserved. Applying uses the same tab recovery and original base revision. Save remains explicit. Current implementation and checks are documented in [CV import](cv-import.md).

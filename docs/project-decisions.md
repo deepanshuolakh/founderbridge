@@ -263,3 +263,11 @@ The user requested verification of the current project against the full brief. N
 - GitHub Actions runs installation, setup/migrations/catalog import, the source guard, lint, TypeScript, all 134 tests and the production build from a fresh Ubuntu checkout, with Gmail settings disabled. The Actions page is the authoritative hosted result; no real SMTP is used by CI.
 - The initial hosted Project checks run passed on source commit 7f8a3be, including fresh installation/setup, source inspection, all 134 tests, lint, TypeScript and build: https://github.com/deepanshuolakh/founderbridge/actions/runs/47682811192.
 - Source publication does not publish the local app, database or methodology as a Google Doc. The public Google Doc and previously documented manual/reference checks remain open.
+
+
+### Methodology Google Doc publication
+
+- User requested the next publication step. Imported the prepared DOCX into the active Google Drive account, then used Save as Google Docs to create a native document rather than sharing the uploaded Word file. Named the native file FounderBridge — Methodology.
+- Set general access to Anyone with the link and verified Viewer permission was saved. Public document: https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit. No recipient invitations or email notifications were sent.
+- Verified anonymous access without login cookies: the document page returned its title without an authentication redirect, and the public text export contained the methodology and self-test status. Exported the native Google Doc to PDF and inspected all five pages; required headings, tables, page numbers and source links survived conversion. Original Word upload remains private.
+- Removed obsolete Google-Doc-pending statements from the methodology before import. Updated current submission notes with both verified public links. Full manual dirty-refresh/restore verification, authenticated reference access and final form submission remain open; no final form was submitted.

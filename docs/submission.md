@@ -11,16 +11,16 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 - Live workspace and separately labelled fictional demo.
 - Portable setup, locked dependencies, migrations, automated checks and GitHub Actions.
 - Public source repository: [https://github.com/deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge).
-- Methodology draft using the brief's nine headings, plus an interview walkthrough.
+- Public methodology: [FounderBridge — Methodology](https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit), shared as Anyone with the link, Viewer. All nine headings and anonymous content access verified; all five converted pages inspected.
+- Technical interview walkthrough prepared.
 
 ## Required before final submission
 
 - Complete the manual dirty-refresh/recovery check, or retain that explicit verification limit.
 - Complete an eligible authenticated reference walkthrough, or retain the documented access limitation. Do not misrepresent account eligibility or bypass access restrictions.
-- Import the prepared methodology into Google Docs. Review it, set link access to Anyone with the link, Viewer, and check the resulting link signed out. A DOCX/Markdown file is not a substitute for the required Google Doc link.
 - Paste separate tool/source and Google Doc links into the form. Supply your own personal details, portfolio and honest hours spent; these are not invented by the project.
 
-The reviewed source has been pushed to the public GitHub repository linked above. Hosted [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) run installation, database setup, source inspection and verification from a fresh checkout, with Gmail disabled. Google Doc publication remains pending; a local DOCX is not a shared Google Doc.
+The reviewed source has been pushed to the public GitHub repository linked above. Hosted [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) run installation, database setup, source inspection and verification from a fresh checkout, with Gmail disabled. The separate native Google Doc linked above is published with viewer access; its content was checked without login cookies. The form has not been submitted.
 
 ## Short database and email-method note for the form
 

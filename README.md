@@ -69,7 +69,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 153 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
+The current suite has 170 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 

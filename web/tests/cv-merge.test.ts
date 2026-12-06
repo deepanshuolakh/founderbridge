@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { empty, type Draft } from "../src/components/profile/draft";
 import {
+  defaultCvSelection,
   mergeCvFacts,
   selectedByDefault,
 } from "../src/components/profile/cv/merge";
@@ -118,5 +119,72 @@ test("CV merge blocks capacity overflow and invalid user edits without truncatio
   assert.equal(
     mergeCvFacts(empty, [fact("skills", "Python, Ruby")]).errors.length,
     1,
+  );
+});
+
+test("education re-import recognizes degree punctuation and explicit institution aliases", () => {
+  const current: Draft = {
+    ...empty,
+    education: [
+      {
+        _key: "edu",
+        institution: "IIT Delhi",
+        degree: "B.Tech.",
+        fieldOfStudy: "Computing",
+      },
+    ],
+  };
+  const result = mergeCvFacts(current, [
+    fact("education", {
+      institution: "Indian Institute of Technology Delhi",
+      degree: "B.TECH",
+      fieldOfStudy: "",
+    }),
+  ]);
+  assert.equal(result.draft.education.length, 1);
+  assert.equal(result.draft.education[0].degree, "B.Tech.");
+  const different = mergeCvFacts(current, [
+    fact("education", {
+      institution: "IIT Bombay",
+      degree: "B.TECH",
+      fieldOfStudy: "",
+    }),
+  ]);
+  assert.equal(different.draft.education.length, 2);
+});
+test("default selection fits remaining capacity and requires explicit qualification replacement", () => {
+  const current: Draft = {
+    ...empty,
+    skills: Array.from({ length: 29 }, (_, i) => "Skill" + i).join(", "),
+  };
+  const incoming = [
+    fact("skills", "Extra1", "extra1"),
+    fact("skills", "Extra2", "extra2"),
+  ];
+  const defaults = defaultCvSelection(current, incoming);
+  assert.deepEqual([...defaults], ["extra1"]);
+  assert.equal(
+    mergeCvFacts(
+      current,
+      incoming.filter((f) => defaults.has(f.id)),
+    ).errors.length,
+    0,
+  );
+  const qualified = fact("skills", "Shell (basic familiarity)");
+  const existing = { ...empty, skills: "Shell" };
+  assert.equal(selectedByDefault(qualified, existing), false);
+  assert.equal(
+    mergeCvFacts(existing, [qualified]).draft.skills,
+    "Shell (basic familiarity)",
+  );
+});
+
+test("explicit skill aliases share identity without losing proficiency qualifiers", () => {
+  const existing = { ...empty, skills: "Scikit-learn, C, C++" };
+  const incoming = fact("skills", "SK-learn (basic familiarity)");
+  assert.equal(selectedByDefault(incoming, existing), false);
+  assert.equal(
+    mergeCvFacts(existing, [incoming]).draft.skills,
+    "SK-learn (basic familiarity), C, C++",
   );
 });

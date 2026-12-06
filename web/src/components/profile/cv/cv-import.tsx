@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { cvResultSchema, type CvFact, type CvResult } from "@/lib/cv/schema";
 import { MAX_CV_BYTES } from "@/lib/cv/limits";
 import type { Draft } from "../draft";
-import { mergeCvFacts, selectedByDefault } from "./merge";
+import { defaultCvSelection, mergeCvFacts, selectedByDefault } from "./merge";
 
 const labels: Record<CvFact["field"], string> = {
   name: "Name",
@@ -28,6 +28,28 @@ const fieldLabels: Record<string, string> = {
   name: "Project name",
   url: "Project URL",
 };
+const categories = [
+  "All",
+  "Personal details",
+  "Skills",
+  "Education",
+  "Experience",
+  "Projects",
+  "Interests",
+] as const;
+type Category = (typeof categories)[number];
+const categoryFor = (field: CvFact["field"]): Category =>
+  field === "skills"
+    ? "Skills"
+    : field === "education"
+      ? "Education"
+      : field === "experience"
+        ? "Experience"
+        : field === "projects"
+          ? "Projects"
+          : field === "interests"
+            ? "Interests"
+            : "Personal details";
 export function CvImport({
   draft,
   disabled,
@@ -48,6 +70,7 @@ export function CvImport({
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [dragging, setDragging] = useState(false);
+  const [category, setCategory] = useState<Category>("All");
   const input = useRef<HTMLInputElement>(null);
   const controller = useRef<AbortController | null>(null);
   const currentDraft = useRef(draft);
@@ -62,12 +85,16 @@ export function CvImport({
     return () => window.removeEventListener("beforeunload", warn);
   }, [result, busy]);
   const active = facts.filter((fact) => selected.has(fact.id));
+  const visibleFacts = facts.filter(
+    (fact) => category === "All" || categoryFor(fact.field) === category,
+  );
   const merge = mergeCvFacts(draft, active);
   async function extract(next: File) {
     if (busy || disabled) return;
     setError("");
     setNotice("");
     setReviewed(false);
+    setCategory("All");
     if (
       !/\.(pdf|docx)$/i.test(next.name) ||
       !next.size ||
@@ -99,13 +126,7 @@ export function CvImport({
       const parsed = cvResultSchema.parse(data.result);
       setResult(parsed);
       setFacts(parsed.facts);
-      setSelected(
-        new Set(
-          parsed.facts
-            .filter((fact) => selectedByDefault(fact, currentDraft.current))
-            .map((fact) => fact.id),
-        ),
-      );
+      setSelected(defaultCvSelection(currentDraft.current, parsed.facts));
     } catch (cause) {
       setError(
         abort.signal.aborted
@@ -280,28 +301,50 @@ export function CvImport({
           </div>
           <p className="cv-review-note">
             AI can miss or misread information. Check each selected detail
-            against its excerpt. Existing personal details are unchecked when
-            they differ; selecting them replaces those fields. Lists are merged,
-            with existing descriptions preserved.
+            against its excerpt. Differing personal details and skill
+            qualifications start unchecked. Suggestions beyond remaining list
+            capacity also start unchecked. Selecting replacements is explicit.
+            Lists are merged, with existing descriptions preserved.
           </p>
           {result.warnings.map((warning) => (
             <p key={warning} className="cv-warning" role="status">
               {warning}
             </p>
           ))}
+          <div
+            className="cv-categories"
+            role="group"
+            aria-label="Filter CV suggestions by category"
+          >
+            {categories.map((item) => {
+              const count = facts.filter(
+                (fact) => item === "All" || categoryFor(fact.field) === item,
+              ).length;
+              return (
+                <button
+                  type="button"
+                  key={item}
+                  aria-pressed={category === item}
+                  disabled={disabled || count === 0}
+                  onClick={() => setCategory(item)}
+                >
+                  {item} <span>{count}</span>
+                </button>
+              );
+            })}
+          </div>
+          <p className="cv-filter-note">
+            Showing {visibleFacts.length} of {facts.length} suggestions.
+            Selection and Apply include every category, including hidden
+            suggestions.
+          </p>
           <div className="cv-selection-tools">
             <span>{active.length} selected</span>
             <button
               type="button"
               disabled={disabled}
               onClick={() => {
-                setSelected(
-                  new Set(
-                    facts
-                      .filter((f) => selectedByDefault(f, draft))
-                      .map((f) => f.id),
-                  ),
-                );
+                setSelected(defaultCvSelection(draft, facts));
                 setReviewed(false);
               }}
             >
@@ -322,7 +365,7 @@ export function CvImport({
             <legend className="cv-visually-hidden">
               Extracted details to review
             </legend>
-            {facts.map((fact) => (
+            {visibleFacts.map((fact) => (
               <article
                 className={`cv-fact ${selected.has(fact.id) ? "is-selected" : ""}`}
                 key={fact.id}
@@ -388,6 +431,11 @@ export function CvImport({
                 <details className="cv-evidence" open>
                   <summary>Evidence · {fact.source.label}</summary>
                   <blockquote>{fact.source.quote}</blockquote>
+                  {fact.source.note && (
+                    <p className="cv-qualifier">
+                      CV footnote: {fact.source.note}
+                    </p>
+                  )}
                 </details>
               </article>
             ))}

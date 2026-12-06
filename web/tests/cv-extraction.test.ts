@@ -59,7 +59,7 @@ test("grounding checks each value against a quote in its referenced source", () 
   assert.equal(containsValue("Aarav Shah", "Aarav"), true);
   assert.equal(containsValue("algorithms", "AI"), false);
 });
-test("unsupported records, rewritten descriptions and invalid URLs are rejected", () => {
+test("unverified optional details are omitted while supported records are retained", () => {
   const result = groundCv(
     {
       ...output,
@@ -85,7 +85,11 @@ test("unsupported records, rewritten descriptions and invalid URLs are rejected"
     },
     document,
   );
-  assert.equal(result.facts.length, 2);
+  assert.equal(result.facts.length, 4);
+  const education = result.facts.find((f) => f.field === "education")!;
+  const project = result.facts.find((f) => f.field === "projects")!;
+  assert.equal(education.field === "education" && education.value.degree, "");
+  assert.equal(project.field === "projects" && project.value.description, "");
   assert.match(result.warnings[0], /2 suggestion/);
   assert.throws(
     () => groundCv(blank, document),
@@ -96,6 +100,18 @@ test("unsupported records, rewritten descriptions and invalid URLs are rejected"
     false,
   );
 });
+const modelPlan = {
+  name: { value: "Aarav Shah", lineId: "p1:l1" },
+  email: null,
+  headline: null,
+  location: null,
+  bio: null,
+  skills: [],
+  interests: [],
+  education: [],
+  experience: [],
+  projects: [],
+};
 test("local extraction uses constrained JSON and only loopback endpoints", async () => {
   const calls: string[] = [];
   const fetcher: typeof fetch = async (url, init) => {
@@ -108,15 +124,16 @@ test("local extraction uses constrained JSON and only loopback endpoints", async
     assert.equal(body.think, false);
     assert.equal(body.options.temperature, 0);
     assert.ok(body.format.properties.education);
+    assert.equal(body.format.properties.skills, undefined);
     assert.doesNotMatch(JSON.stringify(body.format), /maxLength/);
-    assert.match(body.messages[0].content, /UNTRUSTED/);
+    assert.match(body.messages[0].content, /untrusted/i);
     return Response.json({
       done: true,
-      message: { content: JSON.stringify(output) },
+      message: { content: JSON.stringify(modelPlan) },
     });
   };
   const result = await extractCv(document, undefined, fetcher);
-  assert.equal(result.facts.length, 2);
+  assert.equal(result.facts.length, 3);
   assert.equal(result.modelDigest, "sha256:test");
   assert.deepEqual(calls, [
     "http://127.0.0.1:11434/api/tags",
@@ -174,4 +191,118 @@ test("grouped model tags cannot overflow supported review capacities", () => {
   });
   assert.equal(result.facts.length, 30);
   assert.match(result.warnings[0], /30 suggestion/);
+});
+
+test("PDF list formatting never discards valid verbatim project bullets", () => {
+  const text =
+    "Clinic Simulator | Course Project\n• Built a typed interpreter.\n• Added a queue visualization.";
+  const result = groundCv(
+    {
+      ...blank,
+      projects: [
+        {
+          name: "Clinic Simulator",
+          description:
+            "Built a typed interpreter.\nAdded a queue visualization.",
+          url: "",
+          sourceId: "p1",
+          quote: text,
+        },
+      ],
+    },
+    { ...document, blocks: [{ id: "p1", label: "PDF page 1", text }] },
+  );
+  assert.equal(result.facts[0].field, "projects");
+  assert.equal(
+    typeof result.facts[0].value !== "string" &&
+      "description" in result.facts[0].value &&
+      result.facts[0].value.description,
+    "Built a typed interpreter.\nAdded a queue visualization.",
+  );
+  assert.equal(result.warnings.length, 0);
+  const unsupported = groundCv(
+    {
+      ...blank,
+      projects: [
+        {
+          name: "Clinic Simulator",
+          description: "Built a compiler.",
+          url: "",
+          sourceId: "p1",
+          quote: text,
+        },
+      ],
+    },
+    { ...document, blocks: [{ id: "p1", label: "PDF page 1", text }] },
+  );
+  assert.equal(
+    unsupported.facts[0].field === "projects" &&
+      unsupported.facts[0].value.description,
+    "",
+  );
+  assert.match(unsupported.warnings[0], /omitted/);
+});
+test("basic familiarity is retained in skill values and their footnote evidence", () => {
+  const text =
+    "Languages: C | C++ | Shell*\nTools: Parser*\n( * denotes basic familiarity )";
+  const result = groundCv(
+    {
+      ...blank,
+      skills: [
+        {
+          value: "C | C++ | Shell*",
+          sourceId: "p1",
+          quote: "Languages: C | C++ | Shell*",
+        },
+        { value: "Parser", sourceId: "p1", quote: "Parser*" },
+      ],
+    },
+    { ...document, blocks: [{ id: "p1", label: "PDF page 1", text }] },
+  );
+  assert.deepEqual(
+    result.facts.map((f) => f.value),
+    ["C", "C++", "Shell (basic familiarity)", "Parser (basic familiarity)"],
+  );
+  assert.match(result.facts[2].source.note!, /basic familiarity/);
+});
+test("unrelated course footnotes and distant definitions never invent proficiency", () => {
+  const text =
+    "Languages: Shell*\n( * marked courses have a laboratory component )";
+  const result = groundCv(
+    { ...blank, skills: [{ value: "Shell", sourceId: "p1", quote: "Shell*" }] },
+    { ...document, blocks: [{ id: "p1", label: "PDF page 1", text }] },
+  );
+  assert.equal(result.facts[0].value, "Shell*");
+  assert.equal(result.facts[0].source.note, undefined);
+  const distant =
+    "Shell*\n" + "x".repeat(2001) + "\n* denotes basic familiarity";
+  const far = groundCv(
+    {
+      ...blank,
+      skills: [{ value: "Shell*", sourceId: "p1", quote: "Shell*" }],
+    },
+    { ...document, blocks: [{ id: "p1", label: "PDF page 1", text: distant }] },
+  );
+  assert.equal(far.facts[0].value, "Shell*");
+});
+test("a copied identity header cannot become a personal summary", () => {
+  const header = "Sample Learner | 24AB00000\nB.Tech in Computing";
+  const result = groundCv(
+    {
+      ...blank,
+      name: { value: header, sourceId: "p1", quote: header },
+      bio: { value: header, sourceId: "p1", quote: header },
+      skills: [{ value: "TypeScript", sourceId: "p1", quote: "TypeScript" }],
+    },
+    {
+      ...document,
+      blocks: [
+        { id: "p1", label: "PDF page 1", text: header + "\nTypeScript" },
+      ],
+    },
+  );
+  assert.deepEqual(
+    result.facts.map((f) => f.field),
+    ["skills"],
+  );
 });

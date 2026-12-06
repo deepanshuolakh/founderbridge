@@ -92,6 +92,7 @@ const source = z
     id: z.string(),
     label: z.string(),
     quote: z.string().min(1).max(2000),
+    note: z.string().max(300).optional(),
   })
   .strict();
 const common = { id: z.string().min(1).max(40), source };

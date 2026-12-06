@@ -72,7 +72,7 @@ The local app's dev/start scripts bind to `127.0.0.1`. There is no multi-user au
 
 ## Connected matching flow
 
-Step 5 now uses the saved profile at /matches. After saving, the profile screen shows **Find founder matches**. Unsaved draft changes do not affect ranking. See docs/matching.md for the rules, evidence and founder detail views. The Step 5 suite contained 71 passing tests; the current CV-inclusive suite contains 153.
+Step 5 now uses the saved profile at /matches. After saving, the profile screen shows **Find founder matches**. Unsaved draft changes do not affect ranking. See docs/matching.md for the rules, evidence and founder detail views. The Step 5 suite contained 71 passing tests; the current CV-inclusive suite contains 170.
 
 
 ## Manual refresh recovery confirmation (7 December 2026)

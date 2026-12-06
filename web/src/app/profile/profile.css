@@ -851,3 +851,41 @@
     transition: none;
   }
 }
+.cv-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 8px;
+}
+.cv-categories button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 24px;
+  border: 1px solid #d7dece;
+  background: #fffef9;
+  color: #59694f;
+  font-size: 12px;
+  cursor: pointer;
+}
+.cv-categories button[aria-pressed="true"] {
+  background: #375640;
+  border-color: #375640;
+  color: white;
+}
+.cv-categories button span {
+  font-size: 10px;
+  opacity: 0.75;
+}
+.cv-filter-note,
+.cv-qualifier {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #69765f;
+}
+.cv-qualifier {
+  margin: 8px 0 0;
+  border-left: 2px solid #b5c4a8;
+  padding-left: 12px;
+}

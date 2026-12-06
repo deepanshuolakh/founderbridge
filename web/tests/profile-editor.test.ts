@@ -147,3 +147,35 @@ test("field errors use readable names and one-based entry numbers", () => {
   );
   assert.equal(profileFieldLabel("targetRole"), "Desired role");
 });
+
+test("placeholder-link guidance preserves loaded data and avoids lookalike domains", () => {
+  const current = {
+    ...draft,
+    projects: [
+      {
+        _key: "placeholder",
+        name: "Test project",
+        description: "Built a tool",
+        url: "https://example.com/demo",
+      },
+    ],
+  };
+  const warning = profileGuidance(current).find(
+    (tip) => tip.target === "projects.0.url",
+  );
+  assert.ok(warning);
+  assert.match(warning.text, /example-domain/);
+  assert.equal(current.projects[0].url, "https://example.com/demo");
+  assert.equal(
+    profileGuidance({
+      ...current,
+      projects: [
+        {
+          ...current.projects[0],
+          url: "https://example.com.real-project.test/demo",
+        },
+      ],
+    }).some((tip) => tip.target === "projects.0.url"),
+    false,
+  );
+});

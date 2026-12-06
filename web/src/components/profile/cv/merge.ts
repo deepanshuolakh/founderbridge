@@ -1,16 +1,33 @@
 import { cvFactSchema, type CvFact } from "@/lib/cv/schema";
 import { split, type Draft } from "../draft";
+import { institutionKey } from "@/lib/matching/normalise";
 
 const same = (a: string, b: string) =>
   a.trim().normalize("NFKC").toLowerCase() ===
   b.trim().normalize("NFKC").toLowerCase();
+const skillKey = (value: string) => {
+  const key = value
+    .replace(/\s*\(basic familiarity\)\s*$|\*\s*$/i, "")
+    .trim()
+    .normalize("NFKC")
+    .toLowerCase();
+  // Explicit library aliases only; keep unrelated technologies distinct.
+  return key === "sk-learn" || key === "sklearn" ? "scikit-learn" : key;
+};
+const degreeKey = (value: string) =>
+  value
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/\(\s*hons?\.?\s*\)/g, "")
+    .replace(/[.\s]+/g, "");
 export function selectedByDefault(fact: CvFact, draft: Draft) {
-  if (
-    typeof fact.value !== "string" ||
-    fact.field === "skills" ||
-    fact.field === "interests"
-  )
-    return true;
+  if (fact.field === "skills") {
+    const existing = split(draft.skills).find(
+      (value) => skillKey(value) === skillKey(fact.value),
+    );
+    return !existing || same(existing, fact.value);
+  }
+  if (typeof fact.value !== "string" || fact.field === "interests") return true;
   const existing =
     draft[fact.field as "name" | "email" | "headline" | "location" | "bio"];
   return !existing.trim() || same(existing, fact.value);
@@ -38,6 +55,18 @@ export function mergeCvFacts(current: Draft, facts: CvFact[]) {
       if (fact.field === "skills" || fact.field === "interests") {
         const items = split(draft[fact.field]);
         if (items.some((v) => same(v, fact.value as string))) continue;
+        const replacement =
+          fact.field === "skills"
+            ? items.findIndex(
+                (value) => skillKey(value) === skillKey(fact.value as string),
+              )
+            : -1;
+        if (replacement >= 0) {
+          items[replacement] = fact.value;
+          draft[fact.field] = items.join(", ");
+          changed++;
+          continue;
+        }
         if (items.length >= (fact.field === "skills" ? 30 : 20)) {
           errors.push(
             `Your ${fact.field} list is full. Deselect an import or remove an existing item first.`,
@@ -48,11 +77,7 @@ export function mergeCvFacts(current: Draft, facts: CvFact[]) {
         changed++;
       } else {
         const field = fact.field as
-          | "name"
-          | "email"
-          | "headline"
-          | "location"
-          | "bio";
+          "name" | "email" | "headline" | "location" | "bio";
         if (draft[field] !== fact.value) {
           draft[field] = fact.value;
           changed++;
@@ -78,11 +103,15 @@ export function mergeCvFacts(current: Draft, facts: CvFact[]) {
           : null;
     const row = rows.find(
       (r) =>
-        same(r[primary], value[primary]) &&
+        (field === "education"
+          ? institutionKey(r[primary]) === institutionKey(value[primary])
+          : same(r[primary], value[primary])) &&
         (!secondary ||
           !r[secondary].trim() ||
           !value[secondary].trim() ||
-          same(r[secondary], value[secondary])),
+          (field === "education"
+            ? degreeKey(r[secondary]) === degreeKey(value[secondary])
+            : same(r[secondary], value[secondary]))),
     );
     if (row) {
       let enriched = false;
@@ -111,4 +140,18 @@ export function mergeCvFacts(current: Draft, facts: CvFact[]) {
     errors: [...new Set(errors)],
     warnings: [...new Set(warnings)],
   };
+}
+
+/** Preserve current details and leave overflow unchecked, rather than blocking
+ * every useful suggestion because a pre-existing collection is nearly full. */
+export function defaultCvSelection(draft: Draft, facts: CvFact[]) {
+  const selected: CvFact[] = [];
+  for (const fact of facts) {
+    if (
+      selectedByDefault(fact, draft) &&
+      !mergeCvFacts(draft, [...selected, fact]).errors.length
+    )
+      selected.push(fact);
+  }
+  return new Set(selected.map((fact) => fact.id));
 }

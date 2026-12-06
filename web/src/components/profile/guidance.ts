@@ -17,6 +17,19 @@ export function profileGuidance(draft: Draft) {
       target: "targetRole",
       text: "Tell us the role you want so recommendations have direction.",
     });
+  draft.projects.forEach((project, index) => {
+    if (!URL.canParse(project.url)) return;
+    const host = new URL(project.url).hostname.replace(/\.$/, "");
+    if (
+      ["example.com", "example.org", "example.net"].some(
+        (domain) => host === domain || host.endsWith(`.${domain}`),
+      )
+    )
+      tips.push({
+        target: `projects.${index}.url`,
+        text: `Project ${index + 1} uses an example-domain link. Replace it with your real project URL or leave it blank.`,
+      });
+  });
   if (!draft.education.some((item) => item.institution.trim()))
     tips.push({
       target: "education",

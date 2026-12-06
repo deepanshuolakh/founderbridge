@@ -1,0 +1,73 @@
+{
+  "name": "proofr-outreach",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed",
+    "db:inspect": "tsx prisma/inspect.ts",
+    "db:setup": "npm run db:generate && npm run db:deploy && npm run db:seed && npm run email:import",
+    "test:db": "tsx --test tests/*.test.ts",
+    "prebuild": "npm run db:generate",
+    "pretypecheck": "npm run db:generate",
+    "db:prepare": "node --import tsx prisma/prepare.ts",
+    "predb:migrate": "npm run db:prepare",
+    "predb:deploy": "npm run db:prepare",
+    "predev": "npm run db:generate",
+    "pretest:db": "npm run db:generate",
+    "db:studio": "node --import tsx prisma/studio.ts",
+    "data:quality": "node --import tsx prisma/quality.ts",
+    "email:import": "node --import tsx prisma/email-import.ts",
+    "email:inspect": "node --import tsx prisma/email-inspect.ts",
+    "email:check-domains": "node --import tsx prisma/email-check.ts",
+    "email:cost": "node --import tsx prisma/email-cost.ts",
+    "test": "npm run test:db && npm run test:source",
+    "test:source": "node --test ../scripts/check-source.test.mjs",
+    "setup": "node --import tsx prisma/setup.ts && npm run db:setup",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "submission:check": "node ../scripts/check-source.mjs",
+    "ai:serve": "node --import tsx prisma/ai-serve.ts",
+    "ai:pull": "ollama pull qwen3:4b-instruct",
+    "ai:check": "node --import tsx prisma/ai-check.ts",
+    "email:verify-smtp": "node --import tsx prisma/mail-verify.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "dotenv": "^18.0.10",
+    "next": "16.5.0",
+    "nodemailer": "^10.6.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.0",
+    "prisma": "^7.10.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "type": "module",
+  "engines": { "node": ">=22.16.0 <23" },
+  "overrides": {
+    "@prisma/config": {
+      "effect": "3.22.1"
+    }
+  }
+}

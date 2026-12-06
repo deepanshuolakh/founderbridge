@@ -1,0 +1,2468 @@
+{
+  "version": 2,
+  "reviewedOn": "2026-12-05",
+  "scope": "India-connected technology product companies: small startups and explicitly labelled established product scale-ups. Sourced facts and editorial choices are separate; review holds are excluded from recommendation queries.",
+  "startups": [
+    {
+      "slug": "superkalam",
+      "name": "SuperKalam",
+      "website": "https://superkalam.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Education",
+      "topics": ["AI", "Education", "Personalised learning"],
+      "summary": "Builds an AI learning mentor for exam preparation.",
+      "selectionReason": "A focused consumer AI product where full-stack work connects learning content with personalised experiences.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "superkalam-aseem-gupta",
+          "name": "Aseem Gupta",
+          "role": "Founder / CTO",
+          "bio": "Co-founder and CTO; previously part of the early engineering team at Razorpay.",
+          "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Razorpay",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/superkalam",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "superkalam-vimal-singh-rathore",
+          "name": "Vimal Singh Rathore",
+          "role": "Founder / CEO",
+          "bio": "Previously founded Coursavy and was part of the founding team at Unacademy.",
+          "facts": [
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "Coursavy",
+              "detail": "Founded and bootstrapped the education company.",
+              "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Unacademy",
+              "detail": "Founding-team and growth experience described in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/superkalam",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/superkalam",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://superkalam.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "drdroid",
+      "name": "DrDroid",
+      "website": "https://drdroid.io",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Developer tools",
+      "topics": ["AI", "Developer tools", "Observability", "Open source"],
+      "summary": "Builds agents and open-source tools for infrastructure troubleshooting and on-call workflows.",
+      "selectionReason": "A small engineering-focused team with practical infrastructure problems and open-source projects to explore.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "drdroid-siddarth-jain",
+          "name": "Siddarth Jain",
+          "role": "Co-founder / CEO",
+          "bio": "Previously worked in investing at Accel and as a data scientist and chief of staff at Shadowfax; studied electrical engineering at IIT Delhi.",
+          "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Delhi",
+              "detail": "IIT Delhi is explicitly named on the company team page.",
+              "sourceUrl": "https://drdroid.io/about-us/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Accel",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Shadowfax",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Writing about startups",
+              "detail": "Company team page explicitly describes this interest.",
+              "sourceUrl": "https://drdroid.io/about-us/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/drdroid",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            },
+            {
+              "url": "https://drdroid.io/about-us/",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "background"],
+              "note": "Company team page confirms Siddarth Jain and IIT Delhi; explicitly mentions writing about startups."
+            }
+          ]
+        },
+        {
+          "id": "drdroid-dipesh-mittal",
+          "name": "Dipesh Mittal",
+          "role": "Co-founder",
+          "bio": "Co-founder and backend engineer; company profile lists IIT Delhi and an interest in making games.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Delhi",
+              "detail": "Institution named on the company team page.",
+              "sourceUrl": "https://drdroid.io/about-us/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Making games",
+              "detail": "Explicitly stated on the company team page.",
+              "sourceUrl": "https://drdroid.io/about-us/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://drdroid.io/about-us/",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Listed in the Founders section."
+            }
+          ],
+          "sourceUrl": "https://drdroid.io/about-us/",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/drdroid",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://drdroid.io/about-us/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "clueso",
+      "name": "Clueso",
+      "website": "https://clueso.io",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Video", "SaaS", "Customer education"],
+      "summary": "Turns product recordings into instructional videos and documentation.",
+      "selectionReason": "Combines an interactive product interface with AI-assisted content workflows.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "clueso-prajwal-prakash",
+          "name": "Prajwal Prakash",
+          "role": "Co-founder / CTO",
+          "bio": "Studied computer science at IIT Madras, built the Desklamp note-taking app and interned at Adobe AI. His profile mentions writing stand-up comedy.",
+          "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Madras",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Adobe",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "PROJECT",
+              "value": "Desklamp",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Stand-up comedy",
+              "detail": "Explicitly mentioned in the founder bio.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/clueso",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "clueso-neel-balar",
+          "name": "Neel Balar",
+          "role": "Co-founder / CBO",
+          "bio": "Studied engineering design and data science at IIT Madras; built a consumer note-taking app and led a student Hyperloop team.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Madras",
+              "detail": "Engineering design and data science are named in the founder biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "PROJECT",
+              "value": "Consumer note-taking app",
+              "detail": "Built and grew an app while in college; the biography does not name the app.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "PROJECT",
+              "value": "IIT Madras Hyperloop team",
+              "detail": "Led the student team; this is a project/leadership fact, not a claim of employment.",
+              "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/clueso",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/clueso",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.clueso.io/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "floworks",
+      "name": "Floworks",
+      "website": "https://floworks.ai",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Sales", "Workflow automation"],
+      "summary": "Builds AI assistants for sales and business workflows.",
+      "selectionReason": "Relevant to agent tools and workflow integrations, with a product domain close to our own outreach app.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "floworks-sudipta-biswas",
+          "name": "Sudipta Biswas",
+          "role": "Founder",
+          "bio": "IIT Kharagpur graduate who worked at Goldman Sachs, founded Engphile Labs and built tax products at ClearTax. His profile mentions physics and technology.",
+          "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Kharagpur",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Goldman Sachs",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "Engphile Labs",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "ClearTax",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Physics",
+              "detail": "Explicitly mentioned in the founder bio.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Technology",
+              "detail": "Explicitly mentioned in the founder bio.",
+              "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/floworks",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/floworks",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.floworks.ai/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "superapi",
+      "name": "SuperAPI",
+      "website": "https://trysuperapi.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Developer tools",
+      "topics": ["API", "Developer tools", "Caching"],
+      "summary": "Builds a programmable gateway for caching application APIs.",
+      "selectionReason": "A focused infrastructure product with concrete API performance and cache-invalidation problems.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "The page lists Adithya under Founders, not Active Founders. Detailed background is not attributed unambiguously, so education and prior organisations remain empty.",
+      "founders": [
+        {
+          "id": "superapi-adithya-kavuluru",
+          "name": "Adithya Kavuluru",
+          "role": "Founder",
+          "bio": "Listed as a founder of SuperAPI on its YC company profile.",
+          "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": "The page lists Adithya under Founders, not Active Founders. Detailed background is not attributed unambiguously, so education and prior organisations remain empty.",
+          "facts": [],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/superapi",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/superapi",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://trysuperapi.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "core",
+      "name": "CORE",
+      "website": "https://getcore.me",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Developer tools",
+      "topics": ["AI", "Open source", "Personal assistant", "SaaS"],
+      "summary": "Builds an open-source personal AI assistant that connects to user applications.",
+      "selectionReason": "An inspectable open-source product spanning memory, integrations and personal workflows.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "YC profile URL retains the former heysol slug. The displayed founding year and batch are inconsistent; we do not infer a founding date. Official website review returned no readable content or was inaccessible; no second-source corroboration is claimed.",
+      "founders": [
+        {
+          "id": "core-manoj-koncha",
+          "name": "Manoj Koncha",
+          "role": "Founder",
+          "bio": "Previously led data engineering and backend teams at Velocity and Emtropy Labs.",
+          "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": "YC profile URL retains the former heysol slug. The displayed founding year and batch are inconsistent; we do not infer a founding date.",
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Velocity",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Emtropy Labs",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/heysol",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "core-manik-aggarwal",
+          "name": "Manik Aggarwal",
+          "role": "Founder",
+          "bio": "Previously worked as a senior product manager at Velocity and a data scientist at American Express.",
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Velocity",
+              "detail": "Senior product-management work described in the profile.",
+              "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "American Express",
+              "detail": "Data-science work on credit-risk models described in the profile.",
+              "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/heysol",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/heysol",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        }
+      ]
+    },
+    {
+      "slug": "xpay",
+      "name": "xPay",
+      "website": "https://www.xpaycheckout.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Fintech",
+      "topics": ["Payments", "Billing", "SaaS", "Compliance"],
+      "summary": "Helps SaaS businesses handle international payments, billing and sales-tax operations.",
+      "selectionReason": "A small B2B team working on payments integrations and operational reliability.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "xpay-rakshit-bansal",
+          "name": "Rakshit Bansal",
+          "role": "Founder",
+          "bio": "Previously led technology teams at Observe.AI and Flipkart.",
+          "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Observe.AI",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Flipkart",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/xpay",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "xpay-aniket-gupta",
+          "name": "Aniket Gupta",
+          "role": "Founder / CEO",
+          "bio": "Previously founded the development studio DisruptX Labs and musician live-streaming platform ingig.",
+          "facts": [
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "DisruptX Labs",
+              "detail": "Founded the development studio described in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "ingig",
+              "detail": "Founded a musician live-streaming product.",
+              "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/xpay",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/xpay",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.xpaycheckout.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "yenmo",
+      "name": "Yenmo",
+      "website": "https://yenmo.in",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Fintech",
+      "topics": ["Lending", "Consumer finance", "Investing"],
+      "summary": "Builds a digital service for borrowing against investments.",
+      "selectionReason": "A consumer finance workflow where clear interfaces and reliable backend systems matter.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "yenmo-aryan-agarwal",
+          "name": "Aryan Agarwal",
+          "role": "Founder",
+          "bio": "Previously worked at BrowserStack before starting a capital-management company. His profile describes interests in finance and technology.",
+          "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "BrowserStack",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Finance",
+              "detail": "Explicitly mentioned in the founder bio.",
+              "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Technology",
+              "detail": "Explicitly mentioned in the founder bio.",
+              "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/yenmo",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/yenmo",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://yenmo.in/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "infinity",
+      "name": "Infinity",
+      "website": "https://www.infinityapp.in",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Fintech",
+      "topics": ["Payments", "Cross-border business", "Banking"],
+      "summary": "Builds banking and payments tools for cross-border businesses in India.",
+      "selectionReason": "Technically interesting payment flows, compliance integrations and business-facing software.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "infinity-sidharth-choraria",
+          "name": "Sidharth Choraria",
+          "role": "Founder / CTO",
+          "bio": "Previously worked at Amazon, Paytm Travel and MakeMyTrip. Studied computer science at Birla Institute of Technology and finance at Indian School of Business.",
+          "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "Birla Institute of Technology",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EDUCATION",
+              "value": "Indian School of Business",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Amazon",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Paytm",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "MakeMyTrip",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/infinity",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "infinity-sourav-choraria",
+          "name": "Sourav Choraria",
+          "role": "Founder / CEO",
+          "bio": "Previously co-founded ClinMD and led growth at Paytm Money.",
+          "facts": [
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "ClinMD",
+              "detail": "Co-founded a healthcare data-analytics company.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Paytm Money",
+              "detail": "Previously headed growth, according to the founder biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/infinity",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/infinity",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.infinityapp.in/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "rowboat-labs",
+      "name": "Rowboat Labs",
+      "website": "https://www.rowboatlabs.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Open source", "Productivity", "Knowledge graph"],
+      "summary": "Builds an open-source AI coworker with memory and application integrations.",
+      "selectionReason": "Offers a strong product-engineering overlap with knowledge graphs, local workflows and integrations.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": " Official website review returned no readable content or was inaccessible; no second-source corroboration is claimed.",
+      "founders": [
+        {
+          "id": "rowboat-labs-arjun-maheswaran",
+          "name": "Arjun Maheswaran",
+          "role": "Founder / CEO",
+          "bio": "Previously co-founded Agara AI, which was acquired by Coinbase, and worked at Twitter.",
+          "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "Agara AI",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Twitter",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/rowboat-labs",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/rowboat-labs",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        }
+      ]
+    },
+    {
+      "slug": "paasa",
+      "name": "Paasa",
+      "website": "https://paasa.com",
+      "location": "Gurugram, India",
+      "countryCode": "IN",
+      "sector": "Fintech",
+      "topics": ["Investing", "Consumer finance", "Cross-border business"],
+      "summary": "Builds software for Indians to access global investing and related workflows.",
+      "selectionReason": "A consumer-facing fintech product with cross-border onboarding and operational complexity.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "paasa-nitish-sahni",
+          "name": "Nitish Sahni",
+          "role": "Founder / CEO",
+          "bio": "Previously a software engineer at SoFi; studied electrical engineering and computer science at Berkeley.",
+          "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "University of California, Berkeley",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "SoFi",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/paasa",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Gurugram",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/paasa",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://paasa.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "bolna-ai",
+      "name": "Bolna AI",
+      "website": "https://bolna.ai",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Voice", "Infrastructure", "Conversational AI"],
+      "summary": "Builds infrastructure for enterprise voice agents in India.",
+      "selectionReason": "A developer-facing product with speech, orchestration and reliability challenges.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "bolna-ai-prateek-sachan",
+          "name": "Prateek Sachan",
+          "role": "Founder / CTO",
+          "bio": "Previously built products and systems at Zomato, Tata 1MG, BrowserStack and Atlassian.",
+          "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Zomato",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Tata 1MG",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "BrowserStack",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Atlassian",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/bolna-ai",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "bolna-ai-maitreya-wagh",
+          "name": "Maitreya Wagh",
+          "role": "Founder / CEO",
+          "bio": "Describes a background in engineering and consulting, with interests in sports and travel.",
+          "facts": [
+            {
+              "kind": "INTEREST",
+              "value": "Sports",
+              "detail": "Explicitly stated in the founder biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Travel",
+              "detail": "Explicitly stated in the founder biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/bolna-ai",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/bolna-ai",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.bolna.ai/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "frekil",
+      "name": "Frekil",
+      "website": "https://www.frekil.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Health tech",
+      "topics": ["AI", "Healthcare", "Data workflows", "B2B"],
+      "summary": "Builds workflows for analysing clinical data and generating real-world evidence.",
+      "selectionReason": "A small team applying software to complex data workflows with an emphasis on traceability.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "frekil-shivesh-gupta",
+          "name": "Shivesh Gupta",
+          "role": "Co-founder / CTO",
+          "bio": "IIT Bombay graduate; previously a systems software engineer at Sony Japan and a leader of the institute web and coding club.",
+          "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Sony",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/frekil",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "frekil-nikhil-tiwari",
+          "name": "Nikhil Tiwari",
+          "role": "Co-founder / CEO",
+          "bio": "IIT Bombay graduate with software-engineering experience and healthcare AI research; participated in a Geneva exchange.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Graduate institution named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EDUCATION",
+              "value": "University of Geneva",
+              "detail": "Semester exchange, not a claim of a completed degree.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Stripe",
+              "detail": "Software-engineering experience named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Amazon",
+              "detail": "Software-engineering experience named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Marsh & McLennan",
+              "detail": "Software-engineering experience named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "RESEARCH",
+              "value": "IIT Bombay",
+              "detail": "Healthcare AI research affiliation.",
+              "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/frekil",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/frekil",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.frekil.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "redapto",
+      "name": "Redapto",
+      "website": "https://www.redapto.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Workflow automation", "B2B"],
+      "summary": "Builds AI-agent orchestration for business operations.",
+      "selectionReason": "An early team tackling orchestration and execution across business systems.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "YC role label says Founder/CTO while the bio says CEO. Store Founder until the title is corroborated.",
+      "founders": [
+        {
+          "id": "redapto-anirudh-pupneja",
+          "name": "Anirudh Pupneja",
+          "role": "Founder",
+          "bio": "Previously built a generative AI platform at Coinbase.",
+          "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": "YC role label says Founder/CTO while the bio says CEO. Store Founder until the title is corroborated.",
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Coinbase",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/redapto",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "reviewReason": "Founder role label says CTO while the same directory bio says CEO. Keep the neutral Founder role and request corroboration.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/redapto",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.redapto.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "cardboard",
+      "name": "Cardboard",
+      "website": "https://cardboard.ai",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "Video", "Creative tools", "Web applications"],
+      "summary": "Builds an AI-assisted editor that turns existing footage into finished videos.",
+      "selectionReason": "A technically demanding interactive editor combining frontend performance with applied AI.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "cardboard-ishan-sharma",
+          "name": "Ishan Sharma",
+          "role": "Founder / CTO",
+          "bio": "Full-stack engineer who previously built high-performance browser products at HackerRank and created the Hotspoter Windows app.",
+          "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "HackerRank",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "PROJECT",
+              "value": "Hotspoter",
+              "detail": "Created the Windows app described in the founder biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/cardboard",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "cardboard-saksham-aggarwal",
+          "name": "Saksham Aggarwal",
+          "role": "Founder / CEO",
+          "bio": "Studied computer science at BITS Pilani; previously built products at Iterate AI and PYOR and worked in growth at Flint.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "BITS Pilani",
+              "detail": "Computer science education named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "Iterate AI",
+              "detail": "The company team description identifies him as co-founder and CTO.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "PYOR",
+              "detail": "First-engineer experience named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Flint",
+              "detail": "Growth work named in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/cardboard",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/cardboard",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.cardboard.ai/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "lab0",
+      "name": "Lab0",
+      "website": "https://lab0.ai",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Enterprise software",
+      "topics": [
+        "AI",
+        "Enterprise software",
+        "Integrations",
+        "Workflow automation"
+      ],
+      "summary": "Builds agents for enterprise software and ERP implementation workflows.",
+      "selectionReason": "An integration-heavy product with practical agent evaluation and deployment challenges.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "lab0-lakshya-gupta",
+          "name": "Lakshya Gupta",
+          "role": "Co-founder / CTO",
+          "bio": "Studied computer science at IIT Bombay and previously worked as a founding engineer at Emergent on integrations, evaluations and deployments.",
+          "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Emergent",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/lab0",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "lab0-onkar-borade",
+          "name": "Onkar Borade",
+          "role": "Founder / CEO",
+          "bio": "The published founder profile lists IIT Bombay computer science.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Profile lists IITB CSE; no degree date is inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/lab0",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        },
+        {
+          "id": "lab0-sujay-srivastava",
+          "name": "Sujay Srivastava",
+          "role": "Co-founder",
+          "bio": "The published founder profile lists quantum computing studies at IIT Madras.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Madras",
+              "detail": "Profile describes a quantum computing graduate background.",
+              "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/lab0",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/lab0",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://lab0.ai/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "waybill",
+      "name": "Waybill",
+      "website": "https://www.waybill.to",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "Logistics",
+      "topics": ["AI", "Procurement", "Inventory", "Logistics"],
+      "summary": "Builds procurement and inventory workflows for hardware and deep-tech teams.",
+      "selectionReason": "A small team connecting software automation with tangible supply-chain problems.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "waybill-tushar-goyal",
+          "name": "Tushar Goyal",
+          "role": "Founder / CTO",
+          "bio": "Studied computer science at Plaksha University and previously built AI and software at WareIQ.",
+          "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "Plaksha University",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "WareIQ",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/waybill",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "waybill-rishi-laddha",
+          "name": "Rishi Laddha",
+          "role": "Founder / CEO",
+          "bio": "Studied computer science and AI at Plaksha University; worked in operations at LAT Aerospace and built AI trade assistants at INDmoney.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "Plaksha University",
+              "detail": "Computer science and AI degree is named in the profile.",
+              "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "LAT Aerospace",
+              "detail": "Operations and supply-chain work described in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "INDmoney",
+              "detail": "Built and scaled AI trade assistants, as described in the biography.",
+              "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/waybill",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/waybill",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.waybill.to/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official website reviewed for company identity and product description. This does not corroborate every founder fact or the India office."
+        }
+      ]
+    },
+    {
+      "slug": "kailash-labs",
+      "name": "Kailash Labs",
+      "website": "https://www.kailashlabs.com",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI infrastructure",
+      "topics": [
+        "AI",
+        "Computer vision",
+        "Deep learning",
+        "Model optimisation"
+      ],
+      "summary": "Develops specialised small models for video understanding.",
+      "selectionReason": "A research-oriented team working on efficient models and practical video applications.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "Prior organisations include research affiliations; they must not all be described as employers.",
+      "founders": [
+        {
+          "id": "kailash-labs-shubham-sharma",
+          "name": "Shubham Sharma",
+          "role": "Founder / CEO",
+          "bio": "Studied aerospace engineering at IIT Bombay; researched robot learning at KAIST and offline reinforcement learning at Tsinghua.",
+          "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": "Prior organisations include research affiliations; they must not all be described as employers.",
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "RESEARCH",
+              "value": "KAIST",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "RESEARCH",
+              "value": "Tsinghua University",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/kailash-labs",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "reviewReason": "Official website now emphasises deployed robot stations, while YC describes specialised video models. Product scope requires reconciliation before personalised recommendations.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/kailash-labs",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://www.kailashlabs.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity"],
+          "note": "Company branding confirmed. Official product description differs from directory evidence; product corroboration is unresolved and the company is on review hold."
+        }
+      ]
+    },
+    {
+      "slug": "ressl-ai",
+      "name": "Ressl AI",
+      "website": "https://ressl.ai",
+      "location": "Bengaluru, India",
+      "countryCode": "IN",
+      "sector": "AI infrastructure",
+      "topics": ["AI", "Agent evaluation", "B2B", "Operations"],
+      "summary": "Builds a platform to train, benchmark and deploy autonomous agents.",
+      "selectionReason": "A small team working on the practical gap between agent prototypes and reliable systems.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": null,
+      "founders": [
+        {
+          "id": "ressl-ai-abhishek-e",
+          "name": "Abhishek E",
+          "role": "Founder / CTO",
+          "bio": "Co-founder and CTO; the YC profile lists IIT Bombay.",
+          "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "IIT Bombay",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/ressl-ai",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "ressl-ai-arushi-gandhi",
+          "name": "Arushi Gandhi",
+          "role": "Founder / CEO",
+          "bio": "Co-founder of Ressl AI; the published profile mentions prior Microsoft experience.",
+          "facts": [
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Microsoft",
+              "detail": "The profile says ex-MSFT; no specific title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/ressl-ai",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Explicit founder biography in the individually reviewed YC profile."
+            }
+          ],
+          "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ],
+      "city": "Bengaluru",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "reviewReason": "Official website emphasises workflow AI teammates while YC describes agent training and benchmarking. Possible product evolution; resolve before personalisation.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/ressl-ai",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        },
+        {
+          "url": "https://ressl.ai/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity"],
+          "note": "Company branding confirmed. Official product description differs from directory evidence; product corroboration is unresolved and the company is on review hold."
+        }
+      ]
+    },
+    {
+      "slug": "solari-ai",
+      "name": "Solari AI",
+      "website": "https://www.usesolari.ai",
+      "location": "Mumbai, India",
+      "countryCode": "IN",
+      "sector": "AI tools",
+      "topics": ["AI", "No-code", "Workflow automation", "Team collaboration"],
+      "summary": "Builds ready-to-use agents for non-technical team members.",
+      "selectionReason": "A product focused on making automation accessible, combining thoughtful UX with integrations.",
+      "sourceStatus": "Active",
+      "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": " Official website review returned no readable content or was inaccessible; no second-source corroboration is claimed.",
+      "founders": [
+        {
+          "id": "solari-ai-sahil-sinha",
+          "name": "Sahil Sinha",
+          "role": "Founder / CEO",
+          "bio": "Studied at Claremont McKenna College and participated in Intuit’s rotational product-management programme.",
+          "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null,
+          "facts": [
+            {
+              "kind": "EDUCATION",
+              "value": "Claremont McKenna College",
+              "detail": "Institution named in the published founder biography; degree and dates are not inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Intuit",
+              "detail": "Relationship described in the founder bio. No job title or dates are inferred.",
+              "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+              "sourceKind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/solari-ai",
+              "kind": "ACCELERATOR",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Published founder biography. Missing details remain unknown."
+            }
+          ]
+        }
+      ],
+      "city": "Mumbai",
+      "indiaConnection": "LISTED_LOCATION",
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/solari-ai",
+          "kind": "ACCELERATOR",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product", "indiaPresence"],
+          "note": "Public directory profile. India location and company description are reported by the source, not independently audited."
+        }
+      ]
+    },
+    {
+      "slug": "frappe",
+      "name": "Frappe",
+      "website": "https://frappe.io",
+      "city": "Mumbai",
+      "location": "Mumbai, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "Enterprise software",
+      "topics": ["Open source", "ERP", "Business software"],
+      "summary": "Builds open-source business applications and the Frappe application framework.",
+      "selectionReason": "An established Indian product company with public code, developer tooling and enterprise workflows to study.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://frappe.io/about",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "An established bootstrapped software company, included for technology-product fit rather than an early-stage label. Global scale and office presence do not imply current vacancies.",
+      "sources": [
+        {
+          "url": "https://frappe.io/about",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://frappe.io/contact",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact, registered company address or company history establishes the named India location; this is not a claim that global headquarters are in India."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "frappe-rushabh-mehta",
+          "name": "Rushabh Mehta",
+          "role": "Founder",
+          "bio": "Built the Frappe Framework and ERP software; his company profile discusses open-source community building and reading.",
+          "facts": [
+            {
+              "kind": "PROJECT",
+              "value": "Frappe Framework",
+              "detail": "Started building the framework and ERP software for a family business.",
+              "sourceUrl": "https://frappe.io/about/rushabh-mehta",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "INTEREST",
+              "value": "Reading fiction",
+              "detail": "Company profile explicitly mentions fiction and science fiction.",
+              "sourceUrl": "https://frappe.io/about/rushabh-mehta",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://frappe.io/about/rushabh-mehta",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://frappe.io/about/rushabh-mehta",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    },
+    {
+      "slug": "rocketlane",
+      "name": "Rocketlane",
+      "website": "https://www.rocketlane.com",
+      "city": "Chennai",
+      "location": "Chennai, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "Enterprise software",
+      "topics": ["SaaS", "Customer onboarding", "Professional services", "AI"],
+      "summary": "Builds software for customer onboarding and professional-services delivery.",
+      "selectionReason": "An India-connected SaaS team with workflow, integration and collaborative-product engineering problems.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://www.rocketlane.com/",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "Chennai presence is supported by the official store’s registered company contact address; no claim about global headquarters.",
+      "sources": [
+        {
+          "url": "https://www.rocketlane.com/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://store.rocketlane.com/policies/contact-information",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact, registered company address or company history establishes the named India location; this is not a claim that global headquarters are in India."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "rocketlane-srikrishnan-ganesan",
+          "name": "Srikrishnan Ganesan",
+          "role": "Co-founder / CEO",
+          "bio": "Previously built Konotor and worked at Freshworks, as described in Rocketlane’s founder-authored origin story.",
+          "facts": [
+            {
+              "kind": "FOUNDED_COMPANY",
+              "value": "Konotor",
+              "detail": "Co-built the company acquired by Freshworks.",
+              "sourceUrl": "https://www.rocketlane.com/blogs/rocketlane-the-origin-story",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Freshworks",
+              "detail": "Founder-authored origin story describes years working at Freshworks.",
+              "sourceUrl": "https://www.rocketlane.com/blogs/rocketlane-the-origin-story",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.rocketlane.com/authors/srikrishnan",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://www.rocketlane.com/authors/srikrishnan",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    },
+    {
+      "slug": "keka",
+      "name": "Keka",
+      "website": "https://www.keka.com",
+      "city": "Hyderabad",
+      "location": "Hyderabad, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "HR technology",
+      "topics": ["SaaS", "HR", "Payroll", "Business software"],
+      "summary": "Builds HR, payroll and people-management software.",
+      "selectionReason": "An established technology product team tackling business-critical workflows and integrations outside the AI-only sample.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://www.keka.com/about-keka",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "Included as an established product scale-up rather than a small early-stage team.",
+      "sources": [
+        {
+          "url": "https://www.keka.com/about-keka",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://www.keka.com/contact-us",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact, registered company address or company history establishes the named India location; this is not a claim that global headquarters are in India."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "keka-vijay-yalamanchili",
+          "name": "Vijay Yalamanchili",
+          "role": "Founder / CEO",
+          "bio": "Named as founder and CEO on the company’s about page. Additional education and employment facts have not been established.",
+          "facts": [],
+          "sources": [
+            {
+              "url": "https://www.keka.com/about-keka",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://www.keka.com/about-keka",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    },
+    {
+      "slug": "surveysparrow",
+      "name": "SurveySparrow",
+      "website": "https://surveysparrow.com",
+      "city": "Kochi",
+      "location": "Kochi, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "Enterprise software",
+      "topics": ["SaaS", "Customer experience", "Feedback", "Analytics"],
+      "summary": "Builds customer- and employee-experience feedback software.",
+      "selectionReason": "A software product company with an evidenced Kochi office and engineering problems in feedback, analytics and integrations.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://surveysparrow.com/about-us/",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "Kochi is an India office, not a claim about global headquarters. Historical third-party education and email listings have not been imported as current facts.",
+      "sources": [
+        {
+          "url": "https://surveysparrow.com/about-us/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://surveysparrow.com/contact-us/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact, registered company address or company history establishes the named India location; this is not a claim that global headquarters are in India."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "surveysparrow-shihab-muhammed",
+          "name": "Shihab Muhammed",
+          "role": "Founder / CEO",
+          "bio": "Named as founder and CEO in the company’s published origin account.",
+          "facts": [],
+          "sources": [
+            {
+              "url": "https://surveysparrow.com/about-us/",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://surveysparrow.com/about-us/",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    },
+    {
+      "slug": "facilio",
+      "name": "Facilio",
+      "website": "https://facilio.com",
+      "city": "Chennai",
+      "location": "Chennai, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "Property technology",
+      "topics": [
+        "SaaS",
+        "Building operations",
+        "Energy",
+        "Workflow automation"
+      ],
+      "summary": "Builds software for building maintenance, operations and connected facilities.",
+      "selectionReason": "A product team combining enterprise workflows with physical-building operations and efficiency.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://facilio.com/about/",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "The official contact page confirms Chennai and Bengaluru offices and identifies New York as global HQ. Our location refers to an Indian office.",
+      "sources": [
+        {
+          "url": "https://facilio.com/about/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://facilio.com/contact/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact page explicitly lists India offices in Chennai and Bengaluru; global HQ is separately listed in New York."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "facilio-prabhu-ramachandran",
+          "name": "Prabhu Ramachandran",
+          "role": "Co-founder / CEO",
+          "bio": "Named as co-founder and CEO on the official leadership page.",
+          "facts": [],
+          "sources": [
+            {
+              "url": "https://facilio.com/about/",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://facilio.com/about/",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    },
+    {
+      "slug": "kovai-co",
+      "name": "Kovai.co",
+      "website": "https://www.kovai.co",
+      "city": "Coimbatore",
+      "location": "Coimbatore, India",
+      "countryCode": "IN",
+      "indiaConnection": "INDIA_OFFICE",
+      "sector": "Enterprise software",
+      "topics": [
+        "SaaS",
+        "Developer tools",
+        "Knowledge management",
+        "Cloud operations"
+      ],
+      "summary": "Builds enterprise SaaS products including documentation and cloud-operation tools.",
+      "selectionReason": "A bootstrapped product scale-up with an explicitly documented Coimbatore engineering presence.",
+      "sourceStatus": "Official website observed",
+      "sourceUrl": "https://www.kovai.co/our-story/",
+      "reviewedOn": "2026-12-05",
+      "sourceNotes": "An established bootstrapped product company with UK and India operations; not labelled a small early-stage startup.",
+      "sources": [
+        {
+          "url": "https://www.kovai.co/our-story/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["identity", "product"],
+          "note": "Official company product or about page."
+        },
+        {
+          "url": "https://www.kovai.co/our-story/",
+          "kind": "COMPANY",
+          "reviewedOn": "2026-12-05",
+          "supports": ["indiaPresence"],
+          "note": "Official contact, registered company address or company history establishes the named India location; this is not a claim that global headquarters are in India."
+        }
+      ],
+      "reviewStatus": "READY",
+      "reviewReason": null,
+      "founders": [
+        {
+          "id": "kovai-co-saravana-kumar",
+          "name": "Saravana Kumar",
+          "role": "Founder / CEO",
+          "bio": "Built BizTalk360 after consulting work; the leadership page describes prior work with Accenture, Fidelity and Microsoft.",
+          "facts": [
+            {
+              "kind": "PROJECT",
+              "value": "BizTalk360",
+              "detail": "Created the product after identifying gaps in BizTalk tooling.",
+              "sourceUrl": "https://www.kovai.co/leadership/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Accenture",
+              "detail": "Worked as a BizTalk consultant; this is not a claim of permanent employment.",
+              "sourceUrl": "https://www.kovai.co/leadership/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Fidelity",
+              "detail": "Worked as a consultant, according to the company leadership biography.",
+              "sourceUrl": "https://www.kovai.co/leadership/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            },
+            {
+              "kind": "EMPLOYMENT",
+              "value": "Microsoft",
+              "detail": "Brief consulting work described on the leadership page.",
+              "sourceUrl": "https://www.kovai.co/leadership/",
+              "sourceKind": "COMPANY",
+              "reviewedOn": "2026-12-05"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.kovai.co/leadership/",
+              "kind": "COMPANY",
+              "reviewedOn": "2026-12-05",
+              "supports": ["founderIdentity", "founderRole", "background"],
+              "note": "Company-published founder profile; only explicitly stated background is represented."
+            }
+          ],
+          "sourceUrl": "https://www.kovai.co/leadership/",
+          "reviewedOn": "2026-12-05",
+          "sourceNotes": null
+        }
+      ]
+    }
+  ],
+  "selectionCriteria": {
+    "userPreference": "Mostly technology startups, as stated by the user.",
+    "rationale": "Prioritise software products, inspectable technical work and India engineering presence; diversify product domains and source publishers rather than inflate company count.",
+    "personalRolePreferencesKnown": false
+  }
+}

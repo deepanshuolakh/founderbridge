@@ -1,0 +1,88 @@
+# Proofr Outreach
+
+A local workspace for discovering Indian startup founders, understanding shared background, writing evidence-based introductions, and testing an email only in your own inbox.
+
+## Run locally
+
+Use Node 22 (tested with 22.16.0) and npm. Git is needed for source-package checks and their regression tests. Clone or extract this repository, then run from its root:
+
+```bash
+cd web
+npm ci
+npm run setup
+npm run dev
+```
+
+Open [the workspace](http://127.0.0.1:3000). Setup creates a private `.env` only if one does not exist, applies five versioned migrations, and imports the sourced catalog/email research. Existing private settings and personal data are preserved. SQLite is created locally; no hosted database or API key is needed.
+
+The UI and evidence-based generator work without Ollama or Gmail setup. For a production preview, run `npm run build` then `npm start` instead of the development server. Both bind to loopback. Do not expose this single-user app publicly without authentication and deployment changes.
+
+## Use the tool
+
+1. Save your real background at `/profile`.
+2. Explore `/matches`, inspect a founder's background, and check each relevance reason and source.
+3. Create a draft, review/edit it, and save. Every generation preserves its own context and original text.
+4. Optionally send a reviewed self-test to your configured Gmail inbox, then record the inbox outcome and notes in `/outreach`.
+
+The homepage displays live progress. `/demo` preserves the separately labelled fictional design sample; its example people are not database records.
+
+## Optional local AI
+
+Install [Ollama](https://ollama.com/) for your platform. On macOS, `brew install ollama` is supported. From `web/`, keep this running in another terminal:
+
+```bash
+npm run ai:serve
+```
+
+Then download once and check the model:
+
+```bash
+npm run ai:pull
+npm run ai:check
+```
+
+The Apache-2.0 `qwen3:4b-instruct` model is about 2.5 GB. Its constrained plan selects actual supported facts/projects; factual wording is assembled and remains editable. AI failure is reported explicitly. The evidence-only generator is separately selectable. `ai:serve` binds to 127.0.0.1 with Ollama cloud disabled. See [drafting](docs/drafting.md) for provenance and trade-offs.
+
+## Optional Gmail self-test
+
+Privately set `GMAIL_USER` and `GMAIL_APP_PASSWORD` in `web/.env`. Use a Google-generated 16-character app password with [2-Step Verification enabled](https://support.google.com/accounts/answer/185833), never your normal account password. Restart the app after changing settings.
+
+```bash
+npm run email:verify-smtp
+```
+
+This command checks authentication without sending. The reviewed send control fixes sender and sole recipient to that account; founder contact addresses are never used. Gmail acceptance is distinct from inbox receipt. Retried requests reuse durable reservations; uncertain sends never automatically resend. See [outreach](docs/outreach.md) for setup, limits and failure handling.
+
+## Verify
+
+From `web/`:
+
+```bash
+npm run check
+npm run data:quality
+npm run email:cost
+```
+
+The current suite has 134 tests, including fresh databases, evidence rules, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions is prepared with Gmail disabled; a hosted CI run is not claimed before publication.
+
+`npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
+
+## Data and implementation
+
+The catalog contains 26 India-connected companies, 39 founders and 89 typed background facts across ten sectors and seven cities. Three company review holds withhold four founders; 35 are currently eligible. Email research contains eight public contacts across seven domains, with attribution and published purposes preserved. DNS routing checks do not verify a mailbox. The sample is Bengaluru/AI weighted and does not establish hiring availability.
+
+Next.js/React/TypeScript, Zod and Prisma/SQLite provide the app. Profile, catalog, matching, drafting, workspace and outreach modules keep validation and persistence separate from the UI. Matching uses six bounded, source-backed categories; points explain order, not hiring probability. SQLite transactions preserve context/revisions; model/SMTP calls run outside write transactions.
+
+## Submission status
+
+Local implementation, tests, browser checks, real local-model inference and Gmail authentication have passed. The applicant saved their real background, reviewed a local-AI draft and sent one self-test. Gmail accepted it, and the applicant confirmed Inbox receipt on 6 December 2026; that observation is saved in the tracker. Full dirty-refresh/restore interaction and the authenticated reference walkthrough retain explicit verification limits. No founder has been emailed.
+
+Source is prepared locally. GitHub publication and the required public Google Doc remain separate gates; no public links are invented. The importable methodology document and source archive are local artifacts, not substitutes for those links. Deadline from the brief: **7 December 2026, 6 PM IST**.
+
+- [Submission checklist and form note](docs/submission.md)
+- [Methodology with the required nine headings](docs/methodology.md)
+- [Interview walkthrough](docs/interview.md)
+- [Source register](docs/data-sourcing.md) and [email research/costs](docs/email-research.md)
+- [Matching](docs/matching.md), [background](docs/profile.md) and [project decisions](docs/project-decisions.md)
+
+Private `.env` files, SQLite databases, generated clients, dependencies, local artifacts and the third-party assignment PDF are excluded from the publishable source. Keep credentials out of code and do not upload your local database.

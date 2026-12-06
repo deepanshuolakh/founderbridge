@@ -1,0 +1,256 @@
+{
+  "performedAt": "2026-12-05T17:51:08.832Z",
+  "elapsedMs": 1046,
+  "uniqueDomains": 7,
+  "method": "DNS only; no SMTP connections or messages; mailbox existence and catch-all behaviour remain unknown.",
+  "results": [
+    {
+      "address": "founders@drdroid.io",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+      "domain": "drdroid.io",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt3.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "alt4.aspmx.l.google.com",
+          "priority": 10
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:07.866Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "siddarth@drdroid.io",
+      "kind": "FOUNDER",
+      "attribution": "EXPLICIT",
+      "sourceUrl": "https://drdroid.io/events",
+      "domain": "drdroid.io",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt3.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "alt4.aspmx.l.google.com",
+          "priority": 10
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:07.866Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "founders@infinityapp.in",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+      "domain": "infinityapp.in",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "smtp.google.com",
+          "priority": 1
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:07.962Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "shubham@kailashlabs.com",
+      "kind": "FOUNDER",
+      "attribution": "NAME_MATCH",
+      "sourceUrl": "https://www.kailashlabs.com/",
+      "domain": "kailashlabs.com",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "smtp.google.com",
+          "priority": 1
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:08.038Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "care@rocketlane.com",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://www.rocketlane.com/authors/srikrishnan",
+      "domain": "rocketlane.com",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt3.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "alt4.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "inbound-smtp.us-east-1.amazonaws.com",
+          "priority": 10
+        },
+        {
+          "exchange": "zmyise7rtc7vcxavtcg5vwviuhbfo4gcpigqyrirbxsmevbq3gwa.mx-verification.google.com",
+          "priority": 15
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:08.308Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "founders@trysuperapi.com",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+      "domain": "trysuperapi.com",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt3.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "alt4.aspmx.l.google.com",
+          "priority": 10
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:08.434Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "support@surveysparrow.com",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://surveysparrow.com/contact-us/",
+      "domain": "surveysparrow.com",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "aspmx2.googlemail.com",
+          "priority": 10
+        },
+        {
+          "exchange": "aspmx3.googlemail.com",
+          "priority": 10
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:08.727Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    },
+    {
+      "address": "support@yenmo.in",
+      "kind": "SHARED",
+      "attribution": "SHARED",
+      "sourceUrl": "https://yenmo.in/",
+      "domain": "yenmo.in",
+      "status": "MX_PRESENT",
+      "records": [
+        {
+          "exchange": "aspmx.l.google.com",
+          "priority": 1
+        },
+        {
+          "exchange": "alt1.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt2.aspmx.l.google.com",
+          "priority": 5
+        },
+        {
+          "exchange": "alt3.aspmx.l.google.com",
+          "priority": 10
+        },
+        {
+          "exchange": "alt4.aspmx.l.google.com",
+          "priority": 10
+        }
+      ],
+      "checkedAt": "2026-12-05T17:51:08.786Z",
+      "error": null,
+      "mailboxStatus": "NOT_CHECKED",
+      "saved": true
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum EmailStatus {
+  UNKNOWN
+  PUBLICLY_LISTED
+  INFERRED
+  VERIFIED
+}
+
+model Startup {
+  slug             String    @id
+  name             String
+  website          String    @unique
+  domain           String?   @unique
+  city             String?
+  indiaConnection  String    @default("LISTED_LOCATION")
+  location         String
+  countryCode      String    @default("IN")
+  sector           String
+  topics           Json
+  summary          String
+  selectionReason  String
+  sourceStatus     String
+  sourceUrl        String
+  sourceReviewedAt DateTime
+  sourceNotes      String?
+  sources          Json      @default("[]")
+  reviewStatus     String    @default("READY")
+  reviewReason     String?
+  factsHash        String?
+  founders         Founder[]
+  emailCandidates  EmailCandidate[]
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  @@index([sector])
+  @@index([countryCode])
+  @@index([city, sector])
+  @@index([reviewStatus])
+}
+
+model Founder {
+  id                     String      @id
+  startupSlug            String
+  startup                Startup     @relation(fields: [startupSlug], references: [slug], onDelete: Restrict)
+  name                   String
+  role                   String
+  bio                    String
+  education              Json
+  priorOrganizations     Json
+  interests              Json
+  sourceUrl              String
+  sourceReviewedAt       DateTime
+  sourceNotes            String?
+  sources                Json        @default("[]")
+  factsHash              String?
+  drafts                 EmailDraft[]
+  facts                  FounderFact[]
+  emailCandidates        EmailCandidate[]
+  email                  String?
+  emailStatus            EmailStatus @default(UNKNOWN)
+  emailSourceUrl         String?
+  emailCheckedAt         DateTime?
+  emailVerificationNotes String?
+  createdAt              DateTime    @default(now())
+  updatedAt              DateTime    @updatedAt
+
+  @@index([startupSlug])
+  @@index([emailStatus])
+  @@unique([id, startupSlug])
+}
+
+model FounderFact {
+  id               String   @id
+  founderId        String
+  founder          Founder  @relation(fields: [founderId], references: [id], onDelete: Restrict)
+  kind             String
+  value            String
+  detail           String
+  sourceUrl        String
+  sourceKind       String
+  sourceReviewedAt DateTime
+  managedBy        String   @default("manual")
+
+  @@index([founderId, kind])
+  @@index([kind, value])
+}
+
+// Discovery, ownership attribution and mail-domain checks are independent.
+// A domain check never establishes mailbox existence or consent to contact.
+model EmailCandidate {
+  id                   String   @id
+  startupSlug          String
+  startup              Startup  @relation(fields: [startupSlug], references: [slug], onDelete: Restrict)
+  founderId            String?
+  founder              Founder? @relation(fields: [founderId, startupSlug], references: [id, startupSlug], onDelete: Restrict)
+  address              String
+  domain               String
+  contactKind          String
+  discoveryStatus      String
+  attributionStatus    String
+  attributionNote      String
+  attributionSourceUrl String?
+  sourceUrl            String
+  sourceReviewedAt     DateTime
+  sourcePublishedOn    DateTime?
+  purpose              String
+  discoveryHash        String?
+  mxStatus             String   @default("NOT_CHECKED")
+  mxRecords            Json     @default("[]")
+  dnsCheckedAt         DateTime?
+  dnsError             String?
+  mailboxStatus        String   @default("NOT_CHECKED")
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  @@unique([startupSlug, address])
+  @@index([founderId])
+  @@index([domain])
+  @@index([mxStatus])
+}
+
+// One manually entered profile for the approved single-user local workspace.
+model Profile {
+  drafts             EmailDraft[]
+  id                 String   @id
+  name               String
+  email              String
+  headline           String
+  location           String
+  bio                String
+  targetRole         String
+  workMode           String
+  skills             Json
+  interests          Json
+  preferredSectors   Json
+  preferredLocations Json
+  education          Json
+  experience         Json
+  projects           Json
+  revision           Int      @default(1)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
+
+
+// Each generation is a separate saved draft. Regeneration never overwrites edits.
+model EmailDraft {
+  id                String   @id
+  founderId         String
+  founder           Founder  @relation(fields: [founderId], references: [id], onDelete: Restrict)
+  profileId         String
+  profile           Profile  @relation(fields: [profileId], references: [id], onDelete: Restrict)
+  profileRevision   Int
+  subject           String
+  body              String
+  generatedSubject  String
+  generatedBody     String
+  tone              String
+  generator         String
+  generatorVersion  String
+  model             String?
+  modelDigest       String?
+  contextHash       String
+  snapshot          Json
+  revision          Int      @default(1)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  sendAttempts      SendAttempt[]
+
+  @@index([founderId, createdAt])
+  @@index([profileId, updatedAt])
+}
+
+// Immutable tested content. An active dispatch key prevents re-sending a revision.
+model SendAttempt {
+  id            String @id
+  draftId       String
+  draft         EmailDraft @relation(fields: [draftId], references: [id], onDelete: Restrict)
+  draftRevision Int
+  dispatchKey   String? @unique
+  founderName   String
+  companyName   String
+  sender        String
+  recipient     String
+  subject       String
+  body          String
+  contextHash   String
+  messageId     String @unique
+  status        String @default("SENDING")
+  errorCode     String?
+  outcome       String @default("NOT_RECORDED")
+  notes         String @default("")
+  revision      Int @default(1)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  finishedAt    DateTime?
+  events        OutreachEvent[]
+
+  @@index([draftId, createdAt])
+  @@index([createdAt])
+}
+
+model OutreachEvent {
+  id        Int @id @default(autoincrement())
+  attemptId String
+  attempt   SendAttempt @relation(fields: [attemptId], references: [id], onDelete: Restrict)
+  kind      String
+  outcome   String?
+  notes     String?
+  createdAt DateTime @default(now())
+
+  @@index([attemptId, createdAt])
+}

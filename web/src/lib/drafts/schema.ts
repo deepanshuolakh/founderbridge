@@ -9,6 +9,7 @@ import {
 export const draftIdSchema = z.uuid();
 export const modelStatusSchema = z.object({
   available: z.boolean(),
+  busy: z.boolean().default(false),
   model: z.string(),
   digest: z.string().nullable(),
   message: z.string(),

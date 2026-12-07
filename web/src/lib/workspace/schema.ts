@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { contextStatusSchema } from "../drafts/schema";
 import { attemptStatusSchema, outcomeSchema } from "../outreach/schema";
 
 const count = z.number().int().nonnegative();
@@ -17,13 +18,17 @@ export const workspaceSchema = z.object({
     eligible: count,
     withheld: count,
     sharedMatches: count,
+    identityOnly: count,
   }),
   drafts: z.object({
     total: count,
+    current: count,
+    needsReview: count,
     recent: z.array(
       z.object({
         id: z.uuid(),
         subject: z.string(),
+        contextStatus: contextStatusSchema,
         revision: z.number().int().positive(),
         updatedAt: z.iso.datetime(),
       }),

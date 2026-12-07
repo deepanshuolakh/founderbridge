@@ -39,9 +39,9 @@ Installed model digest: `0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c
 
 The local model produces a structured plan: opening/subject/closing choices, up to two supported connection categories, whether to highlight skills, and an existing project index. It does not supply unrestricted factual prose. The server validates every selection against the captured profile and matching evidence, then assembles short factual sentences. This is intentionally constrained AI-assisted drafting, not a claim that arbitrary model prose has been fact-checked.
 
-The prompt receives bounded role, skill, project and supported-connection data. User email is excluded. All requests go to the fixed loopback Ollama endpoint, with no tools, streaming disabled, a 4K context, bounded output and a 60-second timeout. Untrusted strings are labelled as data; unsupported categories/projects and malformed outputs are rejected. AI failure does not silently become an AI-labelled template.
+The prompt receives bounded role, skill, project and supported-connection data. User email is excluded. All requests go to the fixed loopback Ollama endpoint, with no tools, streaming disabled, an 8K context, bounded output and a 60-second timeout. Untrusted strings are labelled as data; unsupported categories/projects and malformed outputs are rejected. AI failure does not silently become an AI-labelled template.
 
-Personalisation uses supported institutions, previous organisations and interests. Company fit remains distinct from personal overlap. An exploratory introduction does not invent a shared connection. The generator does not invent graduation, cohorts, overlapping employment, hiring announcements, skill levels or work arrangements. Project names and skills come from the user's self-reported background and remain labelled as such in the evidence panel. User edits remain the user's responsibility to review.
+Personalisation uses supported institutions, previous organisations and interests. Company fit remains distinct from personal overlap. An exploratory introduction does not invent a shared connection. The generator does not invent graduation, cohorts, overlapping employment, hiring announcements, skill levels or work arrangements. The evidence-only planner ranks all ten supported projects and skills against company topics. The AI planner can select any of those ten projects. When a complete bounded description sentence is available, the renderer includes it verbatim and records it among the used facts; it does not invent or paraphrase achievements. Project names and skills come from the user's self-reported background and remain labelled as such in the evidence panel. User edits remain the user's responsibility to review.
 
 ## Saved drafts and context
 
@@ -72,9 +72,9 @@ The editor includes plain-text preview, copy-current-text feedback, original-sug
 - `src/components/drafts/`: generation controls, editor/recovery and saved list.
 - `readMatchingSnapshot` is reused so drafting and matching share one eligibility/evidence policy. Existing matching APIs still return only their intended fields.
 
-`GET /api/ai/status` reports local model availability. `GET /api/drafts` accepts optional founderId and bounded page. `POST /api/drafts` accepts requestId, founderId, expectedProfileRevision, tone and LOCAL_AI/EVIDENCE mode. `GET /api/drafts/[id]` reads saved text/snapshot/status. `PUT /api/drafts/[id]` accepts only subject/body/expectedRevision. Clients cannot replace snapshot, founder, model or original suggestion fields.
+`GET /api/ai/status` reports local model availability and whether the process-wide inference slot is busy. CV import and draft planning cannot run inference simultaneously in the same process. Cancel request aborts pending inference; cancellation before persistence creates no draft. A completed draft may already exist, so retries retain the request UUID. `GET /api/drafts` accepts optional founderId and bounded page. `POST /api/drafts` accepts requestId, founderId, expectedProfileRevision, tone and LOCAL_AI/EVIDENCE mode. `GET /api/drafts/[id]` reads saved text/snapshot/status. `PUT /api/drafts/[id]` accepts only subject/body/expectedRevision. Clients cannot replace snapshot, founder, model or original suggestion fields.
 
-All personal endpoints retain local-origin checks and private/no-store headers. Request bodies are byte-bounded. Expected errors include 400/413/415 for malformed requests, 422 for invalid fields or missing background, 404 for unknown/unavailable records, 409 for conflicts and 503 for unavailable/invalid model generation.
+All personal endpoints retain local-origin checks and private/no-store headers. Request bodies are byte-bounded. Expected errors include 400/413/415 for malformed requests, 422 for invalid fields or missing background, 404 for unknown/unavailable records, 409 for conflicts 408 for cancellation, 429 for a busy local model, and 503 for unavailable/invalid model generation.
 
 ## Verification
 
@@ -110,3 +110,8 @@ No SMTP client, recipient field or sending action was introduced. Step 7 must ad
 ## Manual draft recovery confirmation (7 December 2026)
 
 The applicant reported success after adding an unsaved subject tag, refreshing in their regular browser and using Restore edits. Read-only checksum comparisons confirmed that the saved draft and profile were unchanged, the draft remained at revision 1, no temporary subject tag was persisted and no extra test email was created. This closes the draft-editor interaction by user report; it does not claim direct automated observation or manual verification of the separate profile form.
+
+
+## Current bottleneck review (7 December 2026)
+
+See [the end-to-end audit](bottleneck-review.md) for the latest changes and 181-test verification. Earlier Step 6 counts and empty-database observations above are historical. The current workspace counts drafts against the latest profile revision, eligible founder and evidence fingerprint; historical tests do not mark stale drafts ready.

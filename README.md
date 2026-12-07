@@ -24,7 +24,7 @@ The UI and evidence-based generator work without Ollama or Gmail setup. For a pr
 3. Create a draft, review/edit it, and save. Every generation preserves its own context and original text.
 4. Optionally send a reviewed self-test to your configured Gmail inbox, then record the inbox outcome and notes in `/outreach`.
 
-The homepage displays live progress. `/demo` preserves the separately labelled fictional design sample; its example people are not database records.
+The homepage separates current drafts from drafts needing updated background or evidence, while preserving test history. It displays live progress. `/demo` preserves the separately labelled fictional design sample; its example people are not database records.
 
 ## Optional local AI
 
@@ -69,7 +69,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 170 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
+The current suite has 181 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 
@@ -87,6 +87,7 @@ Source is published at [deepanshuolakh/founderbridge](https://github.com/deepans
 
 - [Submission checklist and form note](docs/submission.md)
 - [Methodology with the required nine headings](docs/methodology.md)
+- [Bottleneck review and verification](docs/bottleneck-review.md)
 - [Interview walkthrough](docs/interview.md)
 - [Source register](docs/data-sourcing.md) and [email research/costs](docs/email-research.md)
 - [Matching](docs/matching.md), [background](docs/profile.md) and [project decisions](docs/project-decisions.md)

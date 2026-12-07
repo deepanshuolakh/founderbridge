@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { withLocalModelTask, LocalModelTaskError } from "../src/lib/ai/runtime";
+import { extractCv } from "../src/lib/cv/model";
 import { profileSchema } from "../src/lib/profile/schema";
 import { scoreFounder } from "../src/lib/matching/rank";
 import type { Candidate } from "../src/lib/matching/schema";
@@ -165,47 +167,71 @@ test("AI plans must use shared background when both personal overlap and company
     company: {
       ...person.company,
       topics: ["Developer tools"],
-      sources: [{
-        url: "https://example.com/product",
-        reviewedAt: "2026-12-05T00:00:00.000Z",
-        note: "Published product description",
-        supports: ["product"],
-        kind: "COMPANY",
-        fresh: true,
-      }],
+      sources: [
+        {
+          url: "https://example.com/product",
+          reviewedAt: "2026-12-05T00:00:00.000Z",
+          note: "Published product description",
+          supports: ["product"],
+          kind: "COMPANY",
+          fresh: true,
+        },
+      ],
     },
   };
   const mixed = scoreFounder(background, candidate);
   const plan = defaultPlan(background, mixed);
   assert.ok(mixed.reasons.some((reason) => reason.category === "TOPIC"));
   assert.throws(
-    () => validatePlan({ ...plan, reasonCategories: ["TOPIC"] }, background, mixed),
+    () =>
+      validatePlan({ ...plan, reasonCategories: ["TOPIC"] }, background, mixed),
     /omitted available shared background/,
   );
   const accepted = validatePlan(
-    { ...plan, reasonCategories: ["EDUCATION", "TOPIC"] }, background, mixed,
+    { ...plan, reasonCategories: ["EDUCATION", "TOPIC"] },
+    background,
+    mixed,
   );
-  const content = generateEvidenceDraft(background, mixed, "PROFESSIONAL", accepted);
+  const content = generateEvidenceDraft(
+    background,
+    mixed,
+    "PROFESSIONAL",
+    accepted,
+  );
   assert.match(content.body, /IIT Delhi/);
-  assert.ok(content.usedFacts.some((fact) => fact.origin === "SHARED_BACKGROUND"));
+  assert.ok(
+    content.usedFacts.some((fact) => fact.origin === "SHARED_BACKGROUND"),
+  );
 
   // A fit-only founder must remain usable without fabricating personal overlap.
   const fitOnly = scoreFounder(background, { ...candidate, facts: [] });
   const fitPlan = validatePlan(
-    { ...plan, reasonCategories: ["TOPIC"] }, background, fitOnly,
+    { ...plan, reasonCategories: ["TOPIC"] },
+    background,
+    fitOnly,
   );
-  const fitDraft = generateEvidenceDraft(background, fitOnly, "PROFESSIONAL", fitPlan);
+  const fitDraft = generateEvidenceDraft(
+    background,
+    fitOnly,
+    "PROFESSIONAL",
+    fitPlan,
+  );
   assert.ok(!fitDraft.body.includes("IIT Delhi"));
-  assert.ok(!fitDraft.usedFacts.some((fact) => fact.origin === "SHARED_BACKGROUND"));
+  assert.ok(
+    !fitDraft.usedFacts.some((fact) => fact.origin === "SHARED_BACKGROUND"),
+  );
 });
 test("model status distinguishes an offline server from missing downloaded weights", async () => {
   const status = await modelStatus((async () =>
-    Response.json({ models: [{ name: "another-model", digest: "digest" }] })
-  ) as typeof fetch);
+    Response.json({
+      models: [{ name: "another-model", digest: "digest" }],
+    })) as typeof fetch);
   assert.equal(status.available, false);
   assert.equal(status.digest, null);
   assert.match(status.message, /ollama pull qwen3:4b-instruct/);
-  const offline = await modelStatus((async () => { throw new Error("offline"); }) as typeof fetch);
+  const offline = await modelStatus((async () => {
+    throw new Error("offline");
+  }) as typeof fetch);
   assert.match(offline.message, /npm run ai:serve/);
 });
 test("local model request contains bounded facts, excludes email and has no remote endpoint or tools", async () => {
@@ -233,21 +259,34 @@ test("local model request contains bounded facts, excludes email and has no remo
   assert.equal(payload.think, false);
   assert.equal(payload.tools, undefined);
   assert.deepEqual(payload.format.properties.projectIndex.enum, [-1, 0]);
-  assert.deepEqual(payload.format.properties.reasonCategories.items.enum, ["EDUCATION"]);
+  assert.deepEqual(payload.format.properties.reasonCategories.items.enum, [
+    "EDUCATION",
+  ]);
   assert.ok(!String(calls[1].init?.body).includes("private@example.com"));
 });
 test("structured decoding forbids project and connection choices absent from this background", async () => {
   const background = { ...prepared.context.profile, projects: [] };
-  const exploratory = scoreFounder({ ...profile, education: [] }, { ...person, facts: [] });
-  let payload: { format: { properties: Record<string, { enum?: unknown[]; maxItems?: number }> } };
+  const exploratory = scoreFounder(
+    { ...profile, education: [] },
+    { ...person, facts: [] },
+  );
+  let payload: {
+    format: {
+      properties: Record<string, { enum?: unknown[]; maxItems?: number }>;
+    };
+  };
   const fetcher = (async (url, init) => {
-    if (String(url).endsWith("/tags")) return Response.json({
-      models: [{ name: "qwen3:4b-instruct", digest: "digest" }],
-    });
+    if (String(url).endsWith("/tags"))
+      return Response.json({
+        models: [{ name: "qwen3:4b-instruct", digest: "digest" }],
+      });
     payload = JSON.parse(String(init?.body));
-    return Response.json({ done: true, message: {
-      content: JSON.stringify(defaultPlan(background, exploratory)),
-    } });
+    return Response.json({
+      done: true,
+      message: {
+        content: JSON.stringify(defaultPlan(background, exploratory)),
+      },
+    });
   }) as typeof fetch;
   await planWithOllama(background, exploratory, fetcher);
   assert.deepEqual(payload!.format.properties.projectIndex.enum, [-1]);
@@ -302,4 +341,117 @@ test("editor recovery retains incomplete text and stale revision, and clears onl
   clearEditorRecovery(storage, "id");
   assert.equal(readEditorRecovery(storage, "id"), null);
   assert.equal(storage.getItem("unrelated"), "keep");
+});
+
+test("personalisation selects relevant later projects and preserves a complete factual contribution", () => {
+  const projects = Array.from({ length: 6 }, (_, i) => ({
+    name: "Sample " + i,
+    description: "Built a portfolio page.",
+    url: "",
+  }));
+  projects[5] = {
+    name: "Queue analytics",
+    description:
+      "Built queue analytics that reduced latency by 2.5%. Kept detailed benchmarks.",
+    url: "",
+  };
+  const background = {
+    ...prepared.context.profile,
+    skills: ["CSS", "C++", "Analytics (basic familiarity)"],
+    projects,
+  };
+  const relevant = {
+    ...match,
+    founder: {
+      ...match.founder,
+      company: {
+        ...match.founder.company,
+        summary: "Queue analytics software",
+        topics: ["Queue analytics"],
+      },
+    },
+  };
+  const plan = defaultPlan(background, relevant);
+  assert.equal(plan.projectIndex, 5);
+  assert.equal(validatePlan(plan, background, relevant).projectIndex, 5);
+  const draft = generateEvidenceDraft(
+    background,
+    relevant,
+    "PROFESSIONAL",
+    plan,
+  );
+  assert.match(
+    draft.body,
+    /Built queue analytics that reduced latency by 2\.5%\./,
+  );
+  assert.ok(
+    draft.usedFacts.some(
+      (f) => f.label === "Your project" && f.text.includes("2.5%"),
+    ),
+  );
+  assert.match(draft.body, /Analytics \(basic familiarity\)/);
+  assert.ok(draft.body.split(/\s+/).length <= 220);
+});
+test("local planner can choose all ten available projects instead of silently ignoring the last five", async () => {
+  const background = {
+    ...prepared.context.profile,
+    projects: Array.from({ length: 10 }, (_, i) => ({
+      name: "Project " + i,
+      description: "Built a tool.",
+      url: "",
+    })),
+  };
+  let payload: { format: { properties: { projectIndex: { enum: number[] } } } };
+  const fetcher: typeof fetch = async (url, init) => {
+    if (String(url).endsWith("/tags"))
+      return Response.json({
+        models: [{ name: "qwen3:4b-instruct", digest: "test" }],
+      });
+    payload = JSON.parse(String(init?.body));
+    return Response.json({
+      done: true,
+      message: {
+        content: JSON.stringify({
+          ...defaultPlan(background, match),
+          projectIndex: 9,
+        }),
+      },
+    });
+  };
+  const result = await planWithOllama(background, match, fetcher);
+  assert.equal(result.plan.projectIndex, 9);
+  assert.deepEqual(
+    payload!.format.properties.projectIndex.enum,
+    [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  );
+});
+
+test("draft planning and CV extraction honor the same lock before contacting Ollama", async () => {
+  let calls = 0;
+  const fetcher: typeof fetch = async () => {
+    calls++;
+    throw new Error("unexpected model call");
+  };
+  await withLocalModelTask("CV_IMPORT", async () => {
+    await assert.rejects(
+      planWithOllama(prepared.context.profile, match, fetcher),
+      (e) => e instanceof LocalModelTaskError && e.status === 429,
+    );
+  });
+  await withLocalModelTask("DRAFT", async () => {
+    await assert.rejects(
+      extractCv(
+        {
+          format: "PDF",
+          pages: 1,
+          blocks: [{ id: "p1", label: "PDF page 1", text: "Fictional CV" }],
+          warnings: [],
+        },
+        undefined,
+        fetcher,
+      ),
+      (e) => e instanceof LocalModelTaskError && e.status === 429,
+    );
+  });
+  assert.equal(calls, 0);
 });

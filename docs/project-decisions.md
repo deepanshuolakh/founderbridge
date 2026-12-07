@@ -95,15 +95,16 @@ The user requested a substantial UI/UX redesign before continuing to Step 3.
 - [x] Ranked founder results show role, company and supported relevance explanations.
 - [x] Founder detail views include available experience and background.
 - [x] Short personalised drafts use supported facts and remain editable.
-- [ ] A real test email reaches the user's own inbox; real founders cannot receive assignment sends.
+- [x] A real test email reaches the user's own inbox; real founders cannot receive assignment sends.
 - [x] Outreach status and notes persist (self-test transport states and user-recorded inbox observations).
 - [x] Founder-email discovery method distinguishes found, inferred and verified addresses.
 - [x] Verification limitations and costs per 1,000 founders are documented.
-- [ ] Free tools or open-source models are used and credentials are excluded from source control.
-- [ ] Full flow passes on a real sample.
-- [ ] GitHub source and reproducible setup README are ready.
-- [ ] Separate Google Doc is accessible to anyone with the link and follows the brief's heading order.
-- [ ] Submission includes database size, data sources and email methodology.
+- [x] Free tools or open-source models are used and credentials are excluded from source control.
+- [x] Full flow passes on a real sample (including applicant-confirmed inbox receipt).
+- [x] GitHub source and reproducible setup README are ready.
+- [x] Separate Google Doc is accessible to anyone with the link and follows the brief's heading order.
+- [x] Submission answers are prepared with database size, data sources and email methodology.
+- [ ] Applicant completes personal answers, reviews their attestation and submits the form.
 
 Deadline in the assignment: 7 December 2026, 6 PM IST.
 
@@ -305,3 +306,15 @@ The user requested verification of the current project against the full brief. N
 - Added category filters, conservative default selection fitting remaining collection capacity, explicit qualification replacement, known skill aliases, institution aliases and degree punctuation/honours comparison. Existing descriptions and preferences remain protected. Added non-destructive guidance for example-domain project links; this does not retroactively invalidate stored profiles.
 - Final local checks passed 170 tests, lint, TypeScript and production build. Browser testing verified category counts, source excerpts and basic-familiarity footnotes, blocked capacity overflow, restored safe defaults, mandatory review, apply without automatic saving, preservation of existing fields, duplicate prevention and explicit save/reload in QA. No console warnings/errors were captured. Local inference latency improved substantially on this supplied document; a single-document observation is not a broad performance or accuracy benchmark.
 - The normal saved background, email draft and email/event history were preserved and are checked against the pre-review hash/count snapshot. No new email was sent. All new regression fixtures use invented records. The assignment submission/reference-access limitations remain as previously documented.
+
+
+### End-to-end bottleneck review (7 December 2026)
+
+- User authorized finding bottlenecks, applying improvements sequentially, checking the complete flow and then moving to the next step. Retained the approved local architecture and free tools; no migration or dependency change. See [bottleneck-review.md](bottleneck-review.md) for priorities, reasoning and remaining limits.
+- Implemented a shared process-wide model slot across CV/draft route bundles, busy feedback, draft cancellation and cancellation-before-write checks with idempotent retries. Real production contention returned 429/Retry-After while evidence-only drafting remained available.
+- Both planners now consider all ten projects. The evidence-only planner ranks project/skill topic overlap; bounded complete contribution sentences remain verbatim and traceable. Generated fixture output retained proficiency qualifiers and a project beyond the first five.
+- Workspace readiness uses current profile revisions and evidence fingerprints; old drafts and inbox observations stay historical. Catalog coverage now exposes the four eligible founders with identity/role evidence only. CV preflight bounds schema/source-line overhead before inference and reserves output context without truncating source input.
+- Passed lint, TypeScript, 181 tests and production build. The isolated production flow passed the supplied CV (36 reviewable facts, all four projects; approximately 34 seconds), real AI drafting, concurrency, evidence generation, retry, profile-change invalidation and eight page routes. The supplied CV/extracted facts stayed in memory and were not published. These observations are not a broad latency/accuracy benchmark.
+- Browser checks verified busy-model controls, literal project contribution and source evidence, stale dashboard/draft warnings, blocked stale sending, Cancel request, successful retry and current-versus-stale dashboard counts. Inspected desktop layout; no console warnings/errors were captured. No new responsive-layout claim is made for this logic-focused change.
+- Read-only checksums confirmed the normal saved profile and draft are unchanged, with one real self-test and three existing events. No real email was sent. Five workspace reads after changes took approximately 48 ms initially and 9–13 ms warm on this machine. Static catalog quality and illustrative email-cost commands passed; known sourcing gaps remain explicit.
+- Updated submission/interview/setup documentation and corrected historical acceptance-checkbox drift. Next step is the applicant's background/project-link review and final submission preparation; personal form answers and attestation remain theirs.

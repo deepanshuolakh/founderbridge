@@ -1,7 +1,11 @@
 "use client";
-import { useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { draftResponseSchema, modelStatusSchema, type SavedDraft } from "@/lib/drafts/schema";
+import {
+  draftResponseSchema,
+  modelStatusSchema,
+  type SavedDraft,
+} from "@/lib/drafts/schema";
 import { useResource } from "../matching/use-resource";
 
 export function CreateDraft({
@@ -18,12 +22,18 @@ export function CreateDraft({
   const router = useRouter();
   const controlId = useId();
   const [statusRefresh, setStatusRefresh] = useState(0);
-  const status = useResource("/api/ai/status", modelStatusSchema, statusRefresh);
+  const status = useResource(
+    "/api/ai/status",
+    modelStatusSchema,
+    statusRefresh,
+  );
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const [mode, setMode] = useState("LOCAL_AI"),
     [tone, setTone] = useState("PROFESSIONAL");
   const pending = useRef<{ intent: string; id: string } | null>(null);
+  const controller = useRef<AbortController | null>(null);
+  useEffect(() => () => controller.current?.abort(), []);
   async function create() {
     if (!profileRevision || busy || disabled) return;
     const intent = JSON.stringify({ founderId, profileRevision, mode, tone });
@@ -31,9 +41,12 @@ export function CreateDraft({
       pending.current = { intent, id: crypto.randomUUID() };
     setBusy(true);
     setError("");
+    const abort = new AbortController();
+    controller.current = abort;
     try {
       const response = await fetch("/api/drafts", {
         method: "POST",
+        signal: abort.signal,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           requestId: pending.current!.id,
@@ -50,11 +63,15 @@ export function CreateDraft({
       router.push(`/drafts/${result.draft.id}`);
     } catch (error) {
       setError(
-        error instanceof Error
-          ? error.message
-          : "Could not create a draft. Try again.",
+        abort.signal.aborted
+          ? "Request cancelled. A draft that already finished remains in Saved drafts; retrying this request will reuse it."
+          : error instanceof Error
+            ? error.message
+            : "Could not create a draft. Try again.",
       );
       setBusy(false);
+    } finally {
+      controller.current = null;
     }
   }
   return (
@@ -101,29 +118,45 @@ export function CreateDraft({
               : status.error
                 ? "Could not check the local model. Check that the app is running."
                 : status.data?.message}
-            {!status.loading && !status.data?.available &&
+            {!status.loading &&
+              (!status.data?.available || status.data?.busy) &&
               " You can also select evidence-based drafting above."}
           </p>
-          {!status.loading && !status.data?.available && (
-            <button
-              type="button"
-              className="draft-text-button"
-              disabled={busy}
-              onClick={() => setStatusRefresh((value) => value + 1)}
-            >
-              Check model again
-            </button>
-          )}
+          {!status.loading &&
+            (!status.data?.available || status.data?.busy) && (
+              <button
+                type="button"
+                className="draft-text-button"
+                disabled={busy}
+                onClick={() => setStatusRefresh((value) => value + 1)}
+              >
+                Check model again
+              </button>
+            )}
         </div>
       )}
       <button
         type="button"
         className="match-primary"
-        disabled={busy || disabled || !profileRevision}
+        disabled={
+          busy ||
+          disabled ||
+          !profileRevision ||
+          (mode === "LOCAL_AI" && status.data?.busy)
+        }
         onClick={() => void create()}
       >
         {busy ? "Preparing your draft…" : "Create a draft →"}
       </button>
+      {busy && (
+        <button
+          type="button"
+          className="draft-text-button"
+          onClick={() => controller.current?.abort()}
+        >
+          Cancel request
+        </button>
+      )}
       {!profileRevision && (
         <p>
           <a href="/profile">Save your background</a> to create a personalised

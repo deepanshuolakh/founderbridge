@@ -17,6 +17,8 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 
 ## Required before final submission
 
+- Review the saved background and replace or clear example-domain project links. Creating a fresh draft after a profile change is required before another self-test.
+
 - Complete an eligible authenticated reference walkthrough, or retain the documented access limitation. Do not misrepresent account eligibility or bypass access restrictions.
 - Paste separate tool/source and Google Doc links into the form. Supply your own personal details, portfolio and honest hours spent; these are not invented by the project.
 
@@ -52,7 +54,7 @@ I used Codex to plan the architecture, implement modules, debug and review chang
 
 ### Tech stack
 
-Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 170 tests and production build with Gmail disabled.
+Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 181 tests and production build with Gmail disabled.
 
 ### Beyond the product (optional)
 

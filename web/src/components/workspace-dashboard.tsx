@@ -1,7 +1,8 @@
 "use client";
 /* eslint-disable @next/next/no-html-link-for-pages */
 import { useState } from "react";
-import { workspaceSchema, type Workspace } from "@/lib/workspace/schema";
+import { workspaceSchema } from "@/lib/workspace/schema";
+import { workspaceNextAction } from "@/lib/workspace/progress";
 import { modelStatusSchema } from "@/lib/drafts/schema";
 import { sendingStatusSchema } from "@/lib/outreach/schema";
 import { useResource } from "./matching/use-resource";
@@ -9,31 +10,6 @@ import { dateLabel } from "./matching/shared";
 import { statusLabels, outcomeLabels } from "./outreach/shared";
 import { Icon } from "./icon";
 
-function nextAction(data: Workspace) {
-  if (!data.profile)
-    return {
-      href: "/profile",
-      label: "Add your background",
-      note: "Start with your real skills and interests. Your background makes the ranking personal.",
-    };
-  if (!data.drafts.total)
-    return {
-      href: "/matches",
-      label: "Find your common ground",
-      note: `${data.catalog.sharedMatches} founders have supported shared background with your saved profile. Explore every reason and its source.`,
-    };
-  if (!data.tests.total)
-    return {
-      href: "/drafts",
-      label: "Review a saved draft",
-      note: "Your drafts are ready to review. Save your wording before a test to your own inbox.",
-    };
-  return {
-    href: "/outreach",
-    label: "Review your test results",
-    note: "Check your inbox and record what happened. Gmail acceptance and inbox receipt are tracked separately.",
-  };
-}
 export function WorkspaceDashboard() {
   const [refresh, setRefresh] = useState(0);
   const workspace = useResource("/api/workspace", workspaceSchema, refresh);
@@ -59,7 +35,7 @@ export function WorkspaceDashboard() {
       </div>
     );
   const data = workspace.data,
-    next = nextAction(data);
+    next = workspaceNextAction(data);
   const steps = [
     {
       title: "Your background",
@@ -77,19 +53,19 @@ export function WorkspaceDashboard() {
         : `${data.catalog.eligible} sourced founders to explore`,
       href: "/matches",
       icon: "spark" as const,
-      done: data.drafts.total > 0,
+      done: data.drafts.current > 0,
     },
     {
       title: "Your words",
-      text: `${data.drafts.total} saved ${data.drafts.total === 1 ? "draft" : "drafts"}, each with its original evidence`,
+      text: `${data.drafts.current} current; ${data.drafts.needsReview} need updated context`,
       href: "/drafts",
       icon: "mail" as const,
-      done: data.drafts.total > 0,
+      done: data.drafts.current > 0,
     },
     {
       title: "A safe first test",
       text: data.tests.inboxConfirmed
-        ? `${data.tests.inboxConfirmed} inbox ${data.tests.inboxConfirmed === 1 ? "receipt" : "receipts"} confirmed by you`
+        ? `History: ${data.tests.inboxConfirmed} inbox ${data.tests.inboxConfirmed === 1 ? "receipt" : "receipts"} confirmed by you`
         : data.tests.total
           ? "Review test results and check your inbox"
           : "Send only to yourself after reviewing",
@@ -165,12 +141,12 @@ export function WorkspaceDashboard() {
           [
             data.catalog.eligible,
             "Eligible founders",
-            `${data.catalog.founders} sourced; ${data.catalog.withheld} withheld for review`,
+            `${data.catalog.founders} sourced; ${data.catalog.withheld} withheld; ${data.catalog.identityOnly} have identity/role evidence only`,
           ],
           [
             data.drafts.total,
             "Saved drafts",
-            "Original context kept with every version",
+            `${data.drafts.current} current; ${data.drafts.needsReview} need updated context`,
           ],
           [
             data.tests.accepted,
@@ -212,7 +188,10 @@ export function WorkspaceDashboard() {
                     <span>
                       <strong>{draft.subject}</strong>
                       <small>
-                        Revision {draft.revision} · Saved{" "}
+                        {draft.contextStatus === "CURRENT"
+                          ? "Current context"
+                          : "Needs updated context"}{" "}
+                        · Revision {draft.revision} · Saved{" "}
                         {dateLabel(draft.updatedAt)}
                       </small>
                     </span>
@@ -285,7 +264,9 @@ export function WorkspaceDashboard() {
                 : model.error
                   ? "Local AI status unavailable"
                   : model.data?.available
-                    ? "Local model available"
+                    ? model.data.busy
+                      ? "Local model is busy"
+                      : "Local model available"
                     : "Local model needs attention"}
             </strong>
             <span>

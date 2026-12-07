@@ -1,4 +1,6 @@
 import type { PrismaClient } from "../../generated/prisma/client";
+import { generationContext } from "../drafts/context";
+import { draftContextStatus } from "../drafts/repository";
 import { readMatchingSnapshot } from "../matching/repository";
 import { INTERRUPTED_AFTER_MS, isInterruptedSend } from "../outreach/status";
 import { workspaceSchema } from "./schema";
@@ -12,10 +14,22 @@ export function createWorkspaceRepository(
       const now = clock();
       return client.$transaction(async (tx) => {
         const state = await readMatchingSnapshot(tx, now);
+        const currentContexts = state.profileRecord
+          ? state.ranked.map((match) => ({
+              founderId: match.founder.id,
+              profileRevision: state.profileRecord!.revision,
+              contextHash: generationContext(
+                state.profileRecord!,
+                match,
+                state.algorithmVersion,
+              ).hash,
+            }))
+          : [];
         const [
           companies,
           facts,
           totalDrafts,
+          currentDrafts,
           recentDrafts,
           sendBuckets,
           interruptedCount,
@@ -26,12 +40,16 @@ export function createWorkspaceRepository(
             where: { founder: { startup: { countryCode: "IN" } } },
           }),
           tx.emailDraft.count(),
+          tx.emailDraft.count({ where: { OR: currentContexts } }),
           tx.emailDraft.findMany({
             orderBy: [{ updatedAt: "desc" }, { id: "asc" }],
             take: 3,
             select: {
               id: true,
               subject: true,
+              founderId: true,
+              profileRevision: true,
+              contextHash: true,
               revision: true,
               updatedAt: true,
             },
@@ -83,14 +101,22 @@ export function createWorkspaceRepository(
             founders: state.ranked.length + state.excluded,
             eligible: state.ranked.length,
             withheld: state.excluded,
+            identityOnly: state.ranked.filter(
+              (match) => !match.founder.facts.some((fact) => fact.fresh),
+            ).length,
             sharedMatches: state.ranked.filter(
               (match) => match.sharedPoints > 0,
             ).length,
           },
           drafts: {
             total: totalDrafts,
+            current: currentDrafts,
+            needsReview: totalDrafts - currentDrafts,
             recent: recentDrafts.map((row) => ({
-              ...row,
+              id: row.id,
+              subject: row.subject,
+              revision: row.revision,
+              contextStatus: draftContextStatus(row, state),
               updatedAt: row.updatedAt.toISOString(),
             })),
           },

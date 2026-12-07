@@ -1,3 +1,4 @@
+import { modelTaskErrorResponse } from "../ai/runtime";
 import { isLocalRequest, privateJson } from "../http/local";
 import { CvImportError } from "./error";
 import { MAX_CV_REQUEST_BYTES } from "./limits";
@@ -96,6 +97,8 @@ export function createCvImportHandler(
         }),
       });
     } catch (error) {
+      const modelFailure = modelTaskErrorResponse(error);
+      if (modelFailure) return modelFailure;
       return error instanceof CvImportError
         ? privateJson({ error: error.message }, error.status)
         : privateJson(

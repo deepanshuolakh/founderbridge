@@ -359,3 +359,49 @@ test("concurrent retries for one generation request create a single saved draft"
     1,
   );
 });
+
+test("cancelled generation propagates the request signal and does not persist an unfinished draft", async () => {
+  const current = (await createProfileRepository(client).get())!;
+  const intent = { ...input(current.revision), mode: "LOCAL_AI" };
+  let began!: () => void, release!: () => void;
+  const started = new Promise<void>((r) => (began = r)),
+    gate = new Promise<void>((r) => (release = r));
+  let observed: AbortSignal | undefined;
+  const cancellable = createDraftRepository(client, {
+    clock: now,
+    planner: async (p, m, _fetcher, signal) => {
+      observed = signal;
+      began();
+      await gate;
+      return {
+        plan: defaultPlan(p, m),
+        generator: "OLLAMA_PLAN",
+        generatorVersion: "test",
+        model: "test",
+        modelDigest: "test",
+      };
+    },
+  });
+  const handlers = createDraftHandlers(cancellable);
+  const abort = new AbortController();
+  const before = await client.emailDraft.count();
+  const pending = handlers.POST(
+    new Request("http://localhost:3000/api/drafts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(intent),
+      signal: abort.signal,
+    }),
+  );
+  await started;
+  abort.abort();
+  release();
+  assert.equal((await pending).status, 408);
+  assert.equal(observed?.aborted, true);
+  assert.equal(await client.emailDraft.count(), before);
+  const retry = await handlers.POST(request(intent));
+  assert.equal(retry.status, 200);
+  const again = await handlers.POST(request(intent));
+  assert.equal(again.status, 200);
+  assert.equal(await client.emailDraft.count(), before + 1);
+});

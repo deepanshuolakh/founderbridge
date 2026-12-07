@@ -1,5 +1,7 @@
 import { z } from "zod";
+import { localModelActivity, withLocalModelTask } from "../ai/runtime";
 import type { RankedFounder } from "../matching/schema";
+import { projectContribution, relevantSkills } from "./personalise";
 import { planSchema, validatePlan, type DraftProfile } from "./plan";
 
 const BASE = "http://127.0.0.1:11434";
@@ -9,6 +11,7 @@ const tagsSchema = z.object({
   models: z.array(z.object({ name: z.string(), digest: z.string() })),
 });
 export async function modelStatus(fetcher: typeof fetch = fetch) {
+  const activity = localModelActivity();
   try {
     const response = await fetcher(`${BASE}/api/tags`, {
       signal: AbortSignal.timeout(2000),
@@ -19,35 +22,42 @@ export async function modelStatus(fetcher: typeof fetch = fetch) {
     const model = tags.models.find((entry) => entry.name === LOCAL_MODEL);
     return {
       available: Boolean(model),
+      busy: activity.busy,
       model: LOCAL_MODEL,
       digest: model?.digest ?? null,
       message: model
-        ? "Local model is ready"
+        ? activity.busy
+          ? "Local AI is busy with another task. Wait, then check again, or use evidence-based drafting."
+          : "Local model is ready"
         : "Download the local model with ollama pull qwen3:4b-instruct.",
     };
   } catch {
     return {
       available: false,
+      busy: activity.busy,
       model: LOCAL_MODEL,
       digest: null,
       message: "Start the local model server with npm run ai:serve.",
     };
   }
 }
-export async function planWithOllama(
+async function planWithOllamaUnlocked(
   profile: DraftProfile,
   match: RankedFounder,
   fetcher: typeof fetch = fetch,
+  signal?: AbortSignal,
 ) {
   const status = await modelStatus(fetcher);
   if (!status.available) throw new ModelUnavailableError(status.message);
-  const categories = [...new Set(match.reasons.map((reason) => reason.category))];
+  const categories = [
+    ...new Set(match.reasons.map((reason) => reason.category)),
+  ];
   const format = z.toJSONSchema(planSchema);
   // Constrain decoding to this request's actual options, not the global limits.
   // In particular, a background with no projects must only allow -1.
   format.properties!.projectIndex = {
     type: "integer",
-    enum: [-1, ...profile.projects.slice(0, 5).map((_, index) => index)],
+    enum: [-1, ...profile.projects.slice(0, 10).map((_, index) => index)],
   };
   format.properties!.reasonCategories = {
     type: "array",
@@ -60,7 +70,7 @@ export async function planWithOllama(
   };
   const facts = {
     targetRole: profile.targetRole,
-    skills: profile.skills.slice(0, 6),
+    skills: relevantSkills(profile.skills, match).slice(0, 6),
     company: {
       name: match.founder.company.name,
       summary: match.founder.company.summary.slice(0, 350),
@@ -71,26 +81,27 @@ export async function planWithOllama(
       userFact: reason.userFact,
       catalogFact: reason.catalogFact,
     })),
-    projects: profile.projects
-      .slice(0, 5)
-      .map((project, index) => ({
-        index,
-        name: project.name,
-        description: project.description.slice(0, 160),
-      })),
+    projects: profile.projects.slice(0, 10).map((project, index) => ({
+      index,
+      name: project.name,
+      description: projectContribution(project.description),
+    })),
   };
   try {
     const response = await fetcher(`${BASE}/api/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      signal: AbortSignal.timeout(60000),
+      signal: AbortSignal.any([
+        AbortSignal.timeout(60000),
+        ...(signal ? [signal] : []),
+      ]),
       body: JSON.stringify({
         model: LOCAL_MODEL,
         stream: false,
         think: false,
         keep_alive: "5m",
         format,
-        options: { temperature: 0.2, num_ctx: 4096, num_predict: 256, seed: 7 },
+        options: { temperature: 0.2, num_ctx: 8192, num_predict: 256, seed: 7 },
         messages: [
           {
             role: "system",
@@ -124,11 +135,24 @@ export async function planWithOllama(
       model: LOCAL_MODEL,
       modelDigest: status.digest,
       generator: "OLLAMA_PLAN" as const,
-      generatorVersion: "ollama-evidence-plan-v2",
+      generatorVersion: "ollama-evidence-plan-v3",
     };
   } catch {
     throw new ModelUnavailableError(
       "The local model could not produce a valid draft plan. Try again or choose evidence-based drafting.",
     );
   }
+}
+
+export function planWithOllama(
+  profile: DraftProfile,
+  match: RankedFounder,
+  fetcher: typeof fetch = fetch,
+  signal?: AbortSignal,
+) {
+  return withLocalModelTask(
+    "DRAFT",
+    () => planWithOllamaUnlocked(profile, match, fetcher, signal),
+    signal,
+  );
 }

@@ -1,3 +1,4 @@
+import { modelTaskErrorResponse } from "../ai/runtime";
 import { isLocalRequest, privateJson } from "../http/local";
 import { JsonRequestError, readJsonBody } from "../http/json";
 import { DraftError, type createDraftRepository } from "./repository";
@@ -18,6 +19,8 @@ export function createDraftHandlers(
       403,
     );
   function failure(error: unknown) {
+    const modelFailure = modelTaskErrorResponse(error);
+    if (modelFailure) return modelFailure;
     if (error instanceof DraftError || error instanceof JsonRequestError)
       return privateJson({ error: error.message }, error.status);
     if (error instanceof ModelUnavailableError)
@@ -66,7 +69,9 @@ export function createDraftHandlers(
         const input = generateDraftSchema.parse(
           await readJsonBody(request, 32 * 1024),
         );
-        return privateJson({ draft: await repository.generate(input) });
+        return privateJson({
+          draft: await repository.generate(input, request.signal),
+        });
       } catch (error) {
         return failure(error);
       }

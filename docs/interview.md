@@ -31,6 +31,8 @@ flowchart LR
 | Curated small database | Quality and provenance matter more than size. It is still biased and does not prove hiring availability. |
 | Explainable matching | Six bounded categories keep order reproducible and source-backed. Points are not probabilities. |
 | Constrained local AI | The model chooses actual evidence/projects; fixed rendering prevents invented claims. Wording has less variety. |
+| Shared local-model slot | CV extraction and drafting cannot compete for inference memory in one process. Busy requests retry explicitly; public multi-process deployment needs a durable queue. |
+| Current workspace readiness | Count drafts against current profile/evidence fingerprints; retain historical sends without treating them as readiness for changed content. |
 | SQLite and Prisma | Easy local setup and transactional persistence. Public multi-user deployment needs identity and storage changes. |
 | Snapshot each generation | Old drafts preserve the exact background/evidence used. Regeneration never replaces manual edits. |
 | Optimistic revisions | A stale browser cannot silently overwrite newer text or notes. The user resolves conflicts explicitly. |
@@ -45,6 +47,8 @@ flowchart LR
 
 
 - Next.js normalized loopback hostnames, causing valid saves from 127.0.0.1 to fail origin checks. Compare the original strictly local Host with Origin and retain a regression test.
+- CV and draft inference could compete for local-model memory. A shared runtime slot rejects competing inference before model calls; evidence-only drafting stays available.
+- Raw CV character length ignored schema/source-line overhead. Bound the full prompt before inference and reserve output space; reject oversized input explicitly.
 - The local model selected a project index when none existed. Restrict decoding to actual project indices and supported categories, then validate semantics again.
 - Initial-load retries could clear tab recovery. Offer existing edits on a successful retry; keep the form visible on failed refreshes.
 - Audit events shared a timestamp, so random UUID order could reverse the story. Autoincrement event IDs preserve insertion order.

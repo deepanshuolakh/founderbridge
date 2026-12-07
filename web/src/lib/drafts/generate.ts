@@ -1,12 +1,13 @@
 import type { RankedFounder } from "../matching/schema";
 import type { UsedFact } from "./schema";
+import { projectContribution, relevantSkills } from "./personalise";
 import {
   defaultPlan,
   validatePlan,
   type DraftPlan,
   type DraftProfile,
 } from "./plan";
-export const GENERATOR_VERSION = "evidence-template-v1";
+export const GENERATOR_VERSION = "evidence-template-v2";
 
 export function generateEvidenceDraft(
   profile: DraftProfile,
@@ -68,7 +69,7 @@ export function generateEvidenceDraft(
         )
         .map((reason) => reason.userFact),
     );
-    const skills = profile.skills
+    const skills = relevantSkills(profile.skills, match)
       .filter((skill) => !alreadyUsed.has(skill))
       .slice(0, 3);
     if (skills.length)
@@ -84,11 +85,12 @@ export function generateEvidenceDraft(
   }
   if (plan.projectIndex >= 0) {
     const project = profile.projects[plan.projectIndex];
+    const contribution = projectContribution(project.description);
     blocks.push({
-      text: `One project I can share is ${project.name}.`,
+      text: `One project I can share is ${project.name}.${contribution ? ` ${contribution}${/[.!?…]$/.test(contribution) ? "" : "."}` : ""}`,
       fact: {
         label: "Your project",
-        text: project.name,
+        text: contribution ? `${project.name}: ${contribution}` : project.name,
         origin: "PROFILE",
         sources: [],
       },

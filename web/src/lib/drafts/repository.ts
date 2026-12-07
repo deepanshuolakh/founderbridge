@@ -28,7 +28,7 @@ export class DraftError extends Error {
   }
 }
 export function draftContextStatus(
-  row: EmailDraft,
+  row: Pick<EmailDraft, "founderId" | "profileRevision" | "contextHash">,
   state: State,
 ): SavedDraft["contextStatus"] {
   if (!state.profileRecord) return "PROFILE_MISSING";
@@ -96,7 +96,9 @@ export function createDraftRepository(
   }
   return {
     get: existing,
-    async generate(raw: unknown) {
+    async generate(raw: unknown, signal?: AbortSignal) {
+      if (signal?.aborted)
+        throw new DraftError("Draft request cancelled.", 408);
       const input = generateDraftSchema.parse(raw);
       const prior = await client.emailDraft.findUnique({
         where: { id: input.requestId },
@@ -133,7 +135,7 @@ export function createDraftRepository(
       );
       const generation =
         input.mode === "LOCAL_AI"
-          ? await planner(prepared.context.profile, match)
+          ? await planner(prepared.context.profile, match, undefined, signal)
           : {
               plan: defaultPlan(prepared.context.profile, match),
               generator: "EVIDENCE_TEMPLATE" as const,
@@ -191,6 +193,8 @@ export function createDraftRepository(
             "Your background or source evidence changed during generation. Refresh and try again.",
             409,
           );
+        if (signal?.aborted)
+          throw new DraftError("Draft request cancelled.", 408);
         const row = await tx.emailDraft.create({
           data: {
             id: input.requestId,

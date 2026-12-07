@@ -14,6 +14,7 @@ import { createDraftRepository } from "../src/lib/drafts/repository";
 import { createOutreachRepository } from "../src/lib/outreach/repository";
 import { createWorkspaceRepository } from "../src/lib/workspace/repository";
 import { createWorkspaceHandler } from "../src/lib/workspace/http";
+import { workspaceNextAction } from "../src/lib/workspace/progress";
 import { prepareEnvironment } from "../src/lib/setup/environment";
 let directory: string,
   client: ReturnType<typeof createDatabaseClient>,
@@ -48,8 +49,11 @@ test("an empty personal workspace shows the real catalog and no fictional progre
     eligible: 35,
     withheld: 4,
     sharedMatches: 0,
+    identityOnly: 4,
   });
   assert.equal(data.drafts.total, 0);
+  assert.equal(data.drafts.current, 0);
+  assert.equal(data.drafts.needsReview, 0);
   assert.deepEqual(data.drafts.recent, []);
   assert.equal(data.tests.total, 0);
   assert.equal(data.tests.inboxConfirmed, 0);
@@ -102,6 +106,8 @@ test("live progress separates SMTP acceptance from manual receipt and returns bo
   assert.equal(data.profile?.name, "QA learner");
   assert.equal(data.catalog.sharedMatches, 2);
   assert.equal(data.drafts.total, 4);
+  assert.equal(data.drafts.current, 4);
+  assert.equal(data.drafts.needsReview, 0);
   assert.equal(data.drafts.recent.length, 3);
   assert.equal(data.tests.accepted, 1);
   assert.equal(data.tests.inboxConfirmed, 0);
@@ -144,6 +150,17 @@ test("overview uses the same interrupted-send and source-hold rules as the track
   assert.equal(data.catalog.eligible, 33);
   assert.equal(data.catalog.withheld, 6);
   assert.equal(data.catalog.sharedMatches, 0);
+  assert.equal(data.drafts.current, 0);
+  assert.equal(data.drafts.needsReview, data.drafts.total);
+  assert.ok(
+    data.drafts.recent.every(
+      (draft) => draft.contextStatus === "FOUNDER_UNAVAILABLE",
+    ),
+  );
+  assert.equal(
+    workspaceNextAction(data).label,
+    "Create an updated introduction",
+  );
 });
 test("workspace summaries stay local/private and unexpected errors do not leak details", async () => {
   const handler = createWorkspaceHandler(repository());
@@ -194,4 +211,56 @@ test("setup creates a private environment once and never overwrites existing cre
   } finally {
     await rm(folder, { recursive: true, force: true });
   }
+});
+
+test("profile and evidence changes revoke readiness without erasing past inbox confirmation", async () => {
+  await client.startup.update({
+    where: { slug: "drdroid" },
+    data: { reviewStatus: "READY", reviewReason: null },
+  });
+  const profiles = createProfileRepository(client);
+  const profile = (await profiles.get())!;
+  const draft = await createDraftRepository(client, { clock }).generate({
+    requestId: randomUUID(),
+    founderId: "drdroid-dipesh-mittal",
+    expectedProfileRevision: profile.revision,
+    mode: "EVIDENCE",
+  });
+  let data = await repository().get();
+  assert.ok(data.drafts.current > 0);
+  await profiles.save({
+    ...profile.data,
+    headline: "Changed background",
+    expectedRevision: profile.revision,
+  });
+  data = await repository().get();
+  assert.equal(data.drafts.current, 0);
+  assert.equal(data.drafts.needsReview, data.drafts.total);
+  assert.equal(workspaceNextAction(data).href, "/matches");
+  const current = (await profiles.get())!;
+  currentTime = new Date(currentTime.getTime() + 1000);
+  await createDraftRepository(client, { clock }).generate({
+    requestId: randomUUID(),
+    founderId: "drdroid-dipesh-mittal",
+    expectedProfileRevision: current.revision,
+    mode: "EVIDENCE",
+  });
+  data = await repository().get();
+  assert.equal(data.drafts.current, 1);
+  const fact = await client.founderFact.findFirstOrThrow({
+    where: { founderId: "drdroid-dipesh-mittal" },
+  });
+  await client.founderFact.update({
+    where: { id: fact.id },
+    data: { detail: fact.detail + " Reviewed update." },
+  });
+  data = await repository().get();
+  assert.equal(data.drafts.current, 0);
+  assert.equal(data.drafts.recent[0].contextStatus, "EVIDENCE_CHANGED");
+  assert.ok(await client.emailDraft.findUnique({ where: { id: draft.id } }));
+  const history = { ...data, tests: { ...data.tests, inboxConfirmed: 1 } };
+  assert.equal(
+    workspaceNextAction(history).label,
+    "Create an updated introduction",
+  );
 });

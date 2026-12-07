@@ -20,6 +20,22 @@ export async function readContacts(directory = defaultDirectory()) {
     throw error;
   }
 }
+
+// A clean checkout has usable source-listed contacts without the private PDF.
+// An explicit private import takes precedence; malformed imports still fail
+// visibly rather than silently showing a different dataset.
+export async function readContactLibrary(
+  directory = defaultDirectory(),
+  samplePath = resolve(process.cwd(), "data/company-contacts-sample.json"),
+) {
+  const imported = await readContacts(directory);
+  if (imported) return imported;
+  if ((await stat(samplePath)).size > 8 * 1024 * 1024)
+    throw new Error("Contact sample exceeds the local limit");
+  return contactFileSchema.parse(
+    JSON.parse(await readFile(samplePath, "utf8")),
+  );
+}
 export async function importContacts(
   raw: unknown,
   directory = defaultDirectory(),

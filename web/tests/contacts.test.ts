@@ -132,3 +132,77 @@ test("contact endpoints enforce local access, private headers, bounded filters a
   assert.equal(error.status, 500);
   assert.ok(!(await error.text()).includes("PRIVATE_PATH_OR_PERSON"));
 });
+
+test("the published contact sample has 200 distinct business-email contacts without phone or alumni fields", async () => {
+  const { resolve } = await import("node:path");
+  const file = contactFileSchema.parse(
+    JSON.parse(
+      await readFile(resolve("data/company-contacts-sample.json"), "utf8"),
+    ),
+  );
+  assert.equal(file.visibility, "PUBLIC_SAMPLE");
+  assert.equal(file.records.length, 200);
+  assert.equal(
+    new Set(file.records.map((r) => new URL(r.linkedin).pathname.toLowerCase()))
+      .size,
+    200,
+  );
+  assert.equal(
+    new Set(file.records.map((r) => r.emails[0].toLowerCase())).size,
+    200,
+  );
+  assert.equal(new Set(file.records.map((r) => r.companyLinkedin)).size, 200);
+  for (const row of file.records) {
+    assert.equal(row.emails.length, 1);
+    assert.equal(new URL(row.linkedin).search, "");
+    assert.equal(new URL(row.companyLinkedin).search, "");
+    assert.ok(
+      !/(?:gmail|yahoo|hotmail|outlook|live|icloud|aol|protonmail|rediffmail)\./i.test(
+        row.emails[0].split("@")[1],
+      ),
+    );
+    assert.deepEqual(
+      Object.keys(row).sort(),
+      [
+        "company",
+        "companyLinkedin",
+        "person",
+        "role",
+        "linkedin",
+        "emails",
+        "page",
+        "notes",
+      ].sort(),
+    );
+  }
+  assert.equal(queryContacts(file, {}).dataset, "PUBLIC_SAMPLE");
+});
+
+test("a fresh checkout uses the public sample while private imports take precedence and corruption remains visible", async () => {
+  const { resolve } = await import("node:path");
+  const { readContactLibrary } = await import("../src/lib/contacts/store");
+  const dir = await mkdtemp(join(tmpdir(), "founderbridge-public-sample-"));
+  const samplePath = resolve("data/company-contacts-sample.json");
+  try {
+    const read = () => readContactLibrary(dir, samplePath);
+    const handle = createContactsHandler(read);
+    const initial = await handle(new Request("http://localhost/api/contacts"));
+    const data = await initial.json();
+    assert.equal(initial.status, 200);
+    assert.equal(data.contacts, 200);
+    assert.equal(data.companies, 200);
+    assert.equal(data.items.length, 20);
+    assert.equal(data.totalPages, 10);
+    assert.equal(data.dataset, "PUBLIC_SAMPLE");
+    await importContacts(fixture(), dir);
+    assert.equal((await read())!.records.length, 1);
+    assert.equal(queryContacts(await read(), {}).dataset, "PRIVATE_IMPORT");
+    await writeFile(join(dir, "contacts.json"), "{damaged");
+    assert.equal(
+      (await handle(new Request("http://localhost/api/contacts"))).status,
+      500,
+    );
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});

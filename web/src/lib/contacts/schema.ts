@@ -39,6 +39,7 @@ export const contactFileSchema = z
     sourceName: text(180),
     sourceSha256: z.string().regex(/^[a-f0-9]{64}$/),
     importedOn: z.iso.date(),
+    visibility: z.enum(["PUBLIC_SAMPLE", "PRIVATE_IMPORT"]).optional(),
     records: z.array(contactSchema).min(1).max(10000),
   })
   .strict();
@@ -65,6 +66,7 @@ export function queryContacts(file: ContactFile | null, raw: unknown) {
           .includes(needle)),
   );
   return {
+    dataset: file?.visibility ?? "PRIVATE_IMPORT",
     source: file
       ? { name: file.sourceName, importedOn: file.importedOn }
       : null,
@@ -83,6 +85,7 @@ export function queryContacts(file: ContactFile | null, raw: unknown) {
   };
 }
 export const contactListSchema = z.object({
+  dataset: z.enum(["PUBLIC_SAMPLE", "PRIVATE_IMPORT"]),
   source: z.object({ name: z.string(), importedOn: z.string() }).nullable(),
   status: z.literal("USER_SUPPLIED_UNVERIFIED"),
   companies: z.number(),

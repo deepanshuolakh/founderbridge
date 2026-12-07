@@ -18,15 +18,15 @@ export function ContactList() {
     <>
       <header className="matches-heading">
         <div>
-          <p className="eyebrow">YOUR PRIVATE RESEARCH LIBRARY</p>
+          <p className="eyebrow">YOUR COMPANY CONTACT LIBRARY</p>
           <h1>
             A person behind
             <br />
             <span>every company.</span>
           </h1>
           <p>
-            Search imported company contacts and their listed roles. Every entry
-            needs identity and mailbox checks before real use.
+            Search company contacts and their listed roles. Every entry needs
+            identity and mailbox checks before real use.
           </p>
         </div>
       </header>
@@ -89,6 +89,11 @@ export function ContactList() {
       )}
       {result.data && (
         <>
+          <p className="contact-source">
+            {result.data.dataset === "PUBLIC_SAMPLE"
+              ? "Bundled public sample · 200 source-listed contacts are ready to explore. You can also import your own private list."
+              : "Private import · Your imported list takes precedence over the bundled public sample."}
+          </p>
           <p className="contact-summary">
             {result.data.companies} companies · {result.data.contacts} POCs ·{" "}
             {result.data.emailEntries} email entries. {result.data.total} match

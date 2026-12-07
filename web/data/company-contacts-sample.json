@@ -1,0 +1,2409 @@
+{
+  "version": 1,
+  "sourceSha256": "9f0e678d22a1586808098ae045721277b5c07948fea6141bad3c2815bc031e64",
+  "importedOn": "2026-12-07",
+  "sourceName": "User-supplied company list — public 200-contact sample",
+  "visibility": "PUBLIC_SAMPLE",
+  "records": [
+    {
+      "company": "20 Microns Ltd",
+      "companyLinkedin": "https://www.linkedin.com/company/20-microns-limited/",
+      "person": "Ajita Singh",
+      "role": "Assistant Manager- HR",
+      "linkedin": "https://www.linkedin.com/in/ajita-singh-54945326/",
+      "emails": [
+        "ajita@20microns.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "3i Infotech",
+      "companyLinkedin": "https://www.linkedin.com/company/3i-infotech/",
+      "person": "Akshay Kathara",
+      "role": "Senior Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/hr-akshaykathara/",
+      "emails": [
+        "akshay.kathara@3i-infotech.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "3s Synergy Capital Advisors",
+      "companyLinkedin": "https://www.linkedin.com/company/3s-synergy-capital-advisors/",
+      "person": "Sharad Saraf",
+      "role": "Managing Director",
+      "linkedin": "https://www.linkedin.com/in/sharad-saraf/",
+      "emails": [
+        "sharadsaraf@3ssynergy.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "5C Network",
+      "companyLinkedin": "https://www.linkedin.com/company/5c-network/",
+      "person": "Anu Priya",
+      "role": "HR Executive",
+      "linkedin": "https://www.linkedin.com/in/anu-priya-19812524a/",
+      "emails": [
+        "anupriya@5cnetwork.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Aabhar Corporate Services",
+      "companyLinkedin": "https://www.linkedin.com/company/aabharcorporateservicesltd/",
+      "person": "Amit Singh",
+      "role": "Associate,Investment Banking",
+      "linkedin": "https://www.linkedin.com/in/amit-singh-652022130/",
+      "emails": [
+        "amit.singh@aabharcorp.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Access Asset Managers",
+      "companyLinkedin": "https://www.linkedin.com/company/access-asset-managers-private-ltd/",
+      "person": "Nilesh Mehta",
+      "role": "Co-Founder and Managing Partner",
+      "linkedin": "https://www.linkedin.com/in/nilesh-mehta-348244/",
+      "emails": [
+        "nilesh@accesspe.in"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Acquisory Consulting",
+      "companyLinkedin": "https://www.linkedin.com/company/acquisory/",
+      "person": "Jasmeet Kaur",
+      "role": "Executive Assistant",
+      "linkedin": "https://www.linkedin.com/in/jasmeet-kaur-532478131/",
+      "emails": [
+        "jasmeet.kaur@acquisory.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Adani Green Energy Ltd.",
+      "companyLinkedin": "https://www.linkedin.com/company/adani-green-energy-ltd/",
+      "person": "Bhagyaraj Chauhan",
+      "role": "Core Team Lead",
+      "linkedin": "https://www.linkedin.com/in/bhagyaraj-chauhan-960b40118/",
+      "emails": [
+        "bhagyaraj.chauhan@adani.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AECOM",
+      "companyLinkedin": "https://www.linkedin.com/company/aecom/",
+      "person": "Amitabha Mukherjee",
+      "role": "Vice President",
+      "linkedin": "https://www.linkedin.com/in/amitabhamukherjee/",
+      "emails": [
+        "amitabha.mukherjee@aecom.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AGCO Corporation",
+      "companyLinkedin": "https://www.linkedin.com/company/agco-corporation/",
+      "person": "Dr. -Ing. Satyam Raikwar",
+      "role": "Robotics Engineer_Autonomous Driving",
+      "linkedin": "https://www.linkedin.com/in/dr-ing-satyam-raikwar-04399171/",
+      "emails": [
+        "ing.raikwar@agcocorp.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AgNext",
+      "companyLinkedin": "https://www.linkedin.com/company/agnextworld/",
+      "person": "Taranjeet Singh Bhamra",
+      "role": "Founder and CEO",
+      "linkedin": "https://www.linkedin.com/in/taranjeetsingh/",
+      "emails": [
+        "taranjeet.bhamra@agnext.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ahaguru",
+      "companyLinkedin": "https://www.linkedin.com/company/ahaguru/",
+      "person": "Ananth SN",
+      "role": "Head- Operations",
+      "linkedin": "https://www.linkedin.com/in/ananth-datanet/",
+      "emails": [
+        "ananth@ahaguru.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Air BNB",
+      "companyLinkedin": "https://www.linkedin.com/company/airbnb/",
+      "person": "Abhishek Sethi",
+      "role": "Recruiting Lead",
+      "linkedin": "https://www.linkedin.com/in/abhishek-sethi-486a85a9/",
+      "emails": [
+        "abhishek.sethi@airbnb.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AjnaLens",
+      "companyLinkedin": "https://www.linkedin.com/company/ajnalens/",
+      "person": "Pankaj Raut",
+      "role": "Co-founder, CEO",
+      "linkedin": "https://www.linkedin.com/in/pankajrautofficial/",
+      "emails": [
+        "pankaj@ajnalens.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AKAMAI TECH",
+      "companyLinkedin": "https://www.linkedin.com/company/akamai-technologies/",
+      "person": "Tanmaya Chandra",
+      "role": "Engineering Manager",
+      "linkedin": "https://www.linkedin.com/in/tanmayac/",
+      "emails": [
+        "tanmayachandra@akamai.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Allegro Microsystems",
+      "companyLinkedin": "https://www.linkedin.com/company/allegro-microsystems/",
+      "person": "Madhavi Donepudi",
+      "role": "Human Resources and Operations",
+      "linkedin": "https://www.linkedin.com/in/madhavi-donepudi-391a5179/",
+      "emails": [
+        "mdonepudi@allegromicro.com"
+      ],
+      "page": 13,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AlphaMERS Ltd (Engineer Design Team)",
+      "companyLinkedin": "https://www.linkedin.com/company/alphamers-pvt-ltd/",
+      "person": "Abiram M N",
+      "role": "Accounts Manager",
+      "linkedin": "https://www.linkedin.com/in/abiram-m-n-a87275203/",
+      "emails": [
+        "abiram@alphamers.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Amadeus Lab",
+      "companyLinkedin": "https://www.linkedin.com/company/amadeuslabsind/",
+      "person": "Sadhna Kumari",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/sadhna-kumari-506676156/",
+      "emails": [
+        "sadhna.kumari@amadeus.com"
+      ],
+      "page": 13,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ambev",
+      "companyLinkedin": "https://www.linkedin.com/company/ambev/",
+      "person": "Lisa Cardoso",
+      "role": "People Business Service Manager",
+      "linkedin": "https://www.linkedin.com/in/lisa-cardoso/",
+      "emails": [
+        "lisa.cardoso@ambev.com.br"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Amicus Services",
+      "companyLinkedin": "https://www.linkedin.com/company/amicus-recruitment/",
+      "person": "David Lawrence",
+      "role": "CEO and Technical Recruiter",
+      "linkedin": "https://www.linkedin.com/in/davidlawrenceamicus/",
+      "emails": [
+        "david.lawrence@amicusjobs.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "AMNIC",
+      "companyLinkedin": "https://www.linkedin.com/company/amnic/",
+      "person": "Bhargava Sai Deepak Mathukumalli",
+      "role": "Software Engineer",
+      "linkedin": "https://www.linkedin.com/in/mbsdeepak/",
+      "emails": [
+        "bhargava@amnic.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ashok Leyland Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/ashok-leyland/",
+      "person": "Apurv Bhattacharya",
+      "role": "Head of Human Resources",
+      "linkedin": "https://www.linkedin.com/in/apurv-bhattacharya-9b9882124/",
+      "emails": [
+        "apurv.bhattacharya@ashokleyland.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "attentions.ai",
+      "companyLinkedin": "https://www.linkedin.com/company/attentions/",
+      "person": "Ankit Agrahari",
+      "role": "Co Founder",
+      "linkedin": "https://www.linkedin.com/in/ankit-agrahari/",
+      "emails": [
+        "ankit@attentions.ai"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Attentive Ai",
+      "companyLinkedin": "https://www.linkedin.com/company/attentive.ai/",
+      "person": "Ankita Jha",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/ankita-jha-28ba801a0/",
+      "emails": [
+        "ankita@attentive.ai"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Avataar",
+      "companyLinkedin": "https://www.linkedin.com/company/avataar-/",
+      "person": "Amreeta Mazumdar",
+      "role": "Vice President and Head of HR",
+      "linkedin": "https://www.linkedin.com/in/amreeta-mazumdar-6220863/",
+      "emails": [
+        "amreeta.mazumdar@avataar.ai"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Avendus Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/avendus/",
+      "person": "Ranu Vohra",
+      "role": "Co-founder, MD and CEO, Avendus Capital",
+      "linkedin": "https://www.linkedin.com/in/ranu-vohra-713b4/",
+      "emails": [
+        "ranu.vohra@avendus.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Bajaj Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/bajaj-capital-ltd/",
+      "person": "Aman Aggarwal",
+      "role": "Assistant Manager - HR",
+      "linkedin": "https://www.linkedin.com/in/aman-aggarwal-b12a9b157/",
+      "emails": [
+        "aman.aggarwal@bajajcapital.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Barclays IB",
+      "companyLinkedin": "https://www.linkedin.com/company/barclays-investmentbank/",
+      "person": "Animesh Srivastava",
+      "role": "Vice President",
+      "linkedin": "https://www.linkedin.com/in/animeshsrivastava1/",
+      "emails": [
+        "animesh.srivastava@barclays.com"
+      ],
+      "page": 8,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "BBC News",
+      "companyLinkedin": "https://www.linkedin.com/company/bbc-news/",
+      "person": "Yogesh Yadav",
+      "role": "Senior Bureau Manager",
+      "linkedin": "https://www.linkedin.com/in/yogeshyadav1771/",
+      "emails": [
+        "yogesh.yadav@bbc.co.uk"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "BEML",
+      "companyLinkedin": "https://www.linkedin.com/company/beml-ltd./",
+      "person": "Debi Prasad Satpathy",
+      "role": "Director (HR)",
+      "linkedin": "https://www.linkedin.com/in/debi-prasad-satpathy-01735620/",
+      "emails": [
+        "debi.satpathy@bemlindia.in"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "BHARAT RASAYAN LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/bharat-rasayan-limited/",
+      "person": "Kumar Patel",
+      "role": "Assistant Manager -HR",
+      "linkedin": "https://www.linkedin.com/in/kumar-patel-95797840/",
+      "emails": [
+        "kumar.patel@bharatgroup.co.in"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Biddano",
+      "companyLinkedin": "https://www.linkedin.com/company/biddano/",
+      "person": "Mahesh Kshirsagar",
+      "role": "Head of Logistics",
+      "linkedin": "https://www.linkedin.com/in/maheshkshirsagar34/",
+      "emails": [
+        "mahesh.kshirsagar@biddano.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Bitgo",
+      "companyLinkedin": "https://www.linkedin.com/company/bitgo-inc/",
+      "person": "Ankit Jain",
+      "role": "Managing Director of India",
+      "linkedin": "https://www.linkedin.com/in/ankit-jain-b6049019/",
+      "emails": [
+        "ankitjain@bitgo.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Bloomberg News",
+      "companyLinkedin": "https://www.linkedin.com/company/bloomberg-news/",
+      "person": "Nasreen Seria",
+      "role": "Team Leader",
+      "linkedin": "https://www.linkedin.com/in/nasreen-seria-04787156/",
+      "emails": [
+        "nseria@bloomberg.net"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "bluCognition Private Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/blucognition/",
+      "person": "Chaitali Mitkari",
+      "role": "Recruitment - Human Resources",
+      "linkedin": "https://www.linkedin.com/in/chaitali-mitkari/",
+      "emails": [
+        "chaitali.mitkari@blucognition.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Blue Tokai Coffee Roasters",
+      "companyLinkedin": "https://www.linkedin.com/company/bluetokaicoffeeroasters/",
+      "person": "Nakul Anand",
+      "role": "National Sales Head",
+      "linkedin": "https://www.linkedin.com/in/nakul-anand-568950156/",
+      "emails": [
+        "nakul@bluetokaicoffee.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Insider Business",
+      "companyLinkedin": "https://www.linkedin.com/company/businessinsider/",
+      "person": "Andre Scheluchin",
+      "role": "Head of People at Business Insider",
+      "linkedin": "https://www.linkedin.com/in/andre-scheluchin-8026043/",
+      "emails": [
+        "ascheluchin@insider.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Calderys India",
+      "companyLinkedin": "https://www.linkedin.com/company/calderys/",
+      "person": "Arunendu Basu",
+      "role": "Country Human Resources Head - India",
+      "linkedin": "https://www.linkedin.com/in/arunendu/",
+      "emails": [
+        "arunendu.basu@calderys.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Camp K12",
+      "companyLinkedin": "https://www.linkedin.com/company/campk12/",
+      "person": "Anshul Bhagi",
+      "role": "CEO",
+      "linkedin": "https://www.linkedin.com/in/anshulbhagi/",
+      "emails": [
+        "anshul@campk12.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Canonical",
+      "companyLinkedin": "https://www.linkedin.com/company/canonical/",
+      "person": "Angela Lazova",
+      "role": "Talent Scientist",
+      "linkedin": "https://www.linkedin.com/in/angelalazova/",
+      "emails": [
+        "angela.lazova@canonical.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Captain Tractors Pvt. Ltd.",
+      "companyLinkedin": "https://www.linkedin.com/company/captaintractors/",
+      "person": "Abdul Taiyab",
+      "role": "Sr. Manager- HR",
+      "linkedin": "https://www.linkedin.com/in/abdul-taiyab-5a82a613/",
+      "emails": [
+        "hrm@captaintractors.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Care Ratings",
+      "companyLinkedin": "https://www.linkedin.com/company/careratingsafrica/",
+      "person": "Pooja Ashna Appadoo",
+      "role": "Group Head (Credit Rating) & DMLRO",
+      "linkedin": "https://www.linkedin.com/in/pooja-ashna-appadoo-fcca-452888192/",
+      "emails": [
+        "pooja.appadoo@careratingsafrica.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CBRE",
+      "companyLinkedin": "https://www.linkedin.com/company/cbre/",
+      "person": "Jagadeesh Kumar R",
+      "role": "Manager Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/jagadeesh-kumar-r-41184424/",
+      "emails": [
+        "jagadeesh.kumar@cbre.co.in"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CELIGO",
+      "companyLinkedin": "https://www.linkedin.com/company/celigo-inc/",
+      "person": "Bhanukrishna Alapaka",
+      "role": "Staff Software Engineer",
+      "linkedin": "https://www.linkedin.com/in/bhanukrishna/",
+      "emails": [
+        "bhanukrishna.alapaka@celigo.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ceramat Private Limited, Vasai (East)",
+      "companyLinkedin": "https://www.linkedin.com/company/ceramat-private-limited/",
+      "person": "Sabyasachi Roy",
+      "role": "CEO and MD",
+      "linkedin": "https://www.linkedin.com/in/sabyasachi-roy-3072789a/",
+      "emails": [
+        "sroy@ceramat.com.mx"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CEREBRI AI",
+      "companyLinkedin": "https://www.linkedin.com/company/cerebri-ai-inc-/",
+      "person": "Jean Belanger",
+      "role": "Co-founder & CEO",
+      "linkedin": "https://www.linkedin.com/in/jeanbelanger/",
+      "emails": [
+        "jean@cerebri.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cherian Varkey Construction Company",
+      "companyLinkedin": "https://www.linkedin.com/company/cherian-varkey-constructions/",
+      "person": "Cherian Varkey",
+      "role": "Director",
+      "linkedin": "https://www.linkedin.com/in/cherianvarkey/",
+      "emails": [
+        "bijucc@cherianvarkey.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Chrys Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/chryscapital/",
+      "person": "Abhishek Gupta",
+      "role": "Vice President",
+      "linkedin": "https://www.linkedin.com/in/abhishek-gupta-1790/",
+      "emails": [
+        "abhishek@chryscapital.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cigniti technologies",
+      "companyLinkedin": "https://www.linkedin.com/company/cigniti-inc/",
+      "person": "Mannan Sheik",
+      "role": "Manager - Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/mannan-sheik-07488816/",
+      "emails": [
+        "mannan@cigniti.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Citi",
+      "companyLinkedin": "https://www.linkedin.com/company/citi/",
+      "person": "Akash Roy",
+      "role": "India IBD",
+      "linkedin": "https://www.linkedin.com/in/akash-roy-b3742b166/",
+      "emails": [
+        "akash.roy@citigroup.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CLAAS",
+      "companyLinkedin": "https://www.linkedin.com/company/claas/",
+      "person": "Bhawish Awasthy",
+      "role": "Chief Human Resources Officer",
+      "linkedin": "https://www.linkedin.com/in/bhawish-awasthy05/",
+      "emails": [
+        "bhawish.awasthy@claas.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CLAIRVOLEX",
+      "companyLinkedin": "https://www.linkedin.com/company/clairvolex/",
+      "person": "Abha Jaiswal",
+      "role": "Sr. Vice President - IP Management Services & Operations",
+      "linkedin": "https://www.linkedin.com/in/abha-jaiswal-3a8a546/",
+      "emails": [
+        "abha@clairvolex.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ClearSpot.ai",
+      "companyLinkedin": "https://www.linkedin.com/company/clearspot-ai/",
+      "person": "Abhijeet Mazumdar",
+      "role": "CTO",
+      "linkedin": "https://www.linkedin.com/in/abhimazu/",
+      "emails": [
+        "abhijeet@clearspot.ai"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Clovia",
+      "companyLinkedin": "https://www.linkedin.com/company/clovia-lingerie/",
+      "person": "Pankaj Vermani",
+      "role": "Co-founder",
+      "linkedin": "https://www.linkedin.com/in/pankajvermani/",
+      "emails": [
+        "pankaj@clovia.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CNBC",
+      "companyLinkedin": "https://www.linkedin.com/company/cnbc/",
+      "person": "Gemma Mansfield",
+      "role": "Senior Vice President Global Human Resources",
+      "linkedin": "https://www.linkedin.com/in/gemmamansfield/",
+      "emails": [
+        "gemma.mansfield@cnbc.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CodeNicely Software Services LLP",
+      "companyLinkedin": "https://www.linkedin.com/company/codenicely/",
+      "person": "Amreen Khan",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/amreen-khan-482b4620a/",
+      "emails": [
+        "amreen.khan@codenicely.in"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cognisite Technologies Private Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/cognisite-technologies-pvt-ltd/",
+      "person": "Sukumar Rangachari",
+      "role": "Director",
+      "linkedin": "https://www.linkedin.com/in/sukumar-rangachari-a96667a/",
+      "emails": [
+        "sukumar@cognisite.in"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cogos Technologies",
+      "companyLinkedin": "https://www.linkedin.com/company/cogostechnologiespvtltd/",
+      "person": "Aruna H K",
+      "role": "Assistant General Manager - HR",
+      "linkedin": "https://www.linkedin.com/in/aruna-h-k-2307d2606s/",
+      "emails": [
+        "arunak@cogostech.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Coincent [1]",
+      "companyLinkedin": "https://www.linkedin.com/company/coincent-ai/",
+      "person": "Ramu Das",
+      "role": "Business Development Executive",
+      "linkedin": "https://www.linkedin.com/in/ramu-das-23054623a/",
+      "emails": [
+        "rdas@coincent.ai"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Colliers",
+      "companyLinkedin": "https://www.linkedin.com/company/colliers/",
+      "person": "Eman H.",
+      "role": "Senior Talent Acquisition Advisor",
+      "linkedin": "https://www.linkedin.com/in/eman-hab/",
+      "emails": [
+        "eman.habtom@colliers.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "COMPUMATRICE",
+      "companyLinkedin": "https://www.linkedin.com/company/compumatrice/",
+      "person": "Geetanjali Pendharkar",
+      "role": "HR Recruiter",
+      "linkedin": "https://www.linkedin.com/in/geetanjali-pendharkar-964b7319/",
+      "emails": [
+        "geetanjali@compumatrice.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Concentrix",
+      "companyLinkedin": "https://www.linkedin.com/company/concentrix/",
+      "person": "Gopika M Vinod",
+      "role": "L2 Technical Support Advisor",
+      "linkedin": "https://www.linkedin.com/in/gopika-vinod-manjamattathil/",
+      "emails": [
+        "gopika.vinod@concentrix.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Continental",
+      "companyLinkedin": "https://www.linkedin.com/company/continental/",
+      "person": "Anil Gayathri",
+      "role": "Intellectual Property Attorney",
+      "linkedin": "https://www.linkedin.com/in/anilgayathri/",
+      "emails": [
+        "anil.gayathri@continental-corporation.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Coralogix",
+      "companyLinkedin": "https://www.linkedin.com/company/coralogix/",
+      "person": "Richard Campbell",
+      "role": "VP commercial",
+      "linkedin": "https://www.linkedin.com/in/richard-campbell-b6475625/",
+      "emails": [
+        "richard.campbell@coralogix.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Corizo",
+      "companyLinkedin": "https://www.linkedin.com/company/corizo-edutech/",
+      "person": "Amisha Sinha",
+      "role": "Talent Acquisition Associate",
+      "linkedin": "https://www.linkedin.com/in/amisha-sinha-082143227/",
+      "emails": [
+        "amisha@corizo.in"
+      ],
+      "page": 8,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Coromandel International Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/coromandel-international-limited/",
+      "person": "Nagarajan V .",
+      "role": "Vice President - Human Resources",
+      "linkedin": "https://www.linkedin.com/in/nagarajanv1234india/",
+      "emails": [
+        "vn@coromandel.murugappa.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cover it Up",
+      "companyLinkedin": "https://www.linkedin.com/company/coveritup/",
+      "person": "Rounak Sarda",
+      "role": "Founder",
+      "linkedin": "https://www.linkedin.com/in/ronak-sarda/",
+      "emails": [
+        "ronak@coveritup.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Credgenics",
+      "companyLinkedin": "https://www.linkedin.com/company/credgenics/",
+      "person": "Anand Agrawal",
+      "role": "Co founder",
+      "linkedin": "https://www.linkedin.com/in/anandagrawal3/",
+      "emails": [
+        "anand@credgenics.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "TRANSUNION CIBIL LIMITED",
+      "companyLinkedin": "https://www.linkedin.com/company/credit-information-bureau-india-limited/",
+      "person": "Aanchal Chopra",
+      "role": "Head HR TransUnion CIBIL",
+      "linkedin": "https://www.linkedin.com/in/aanchal-chopra-9a005b5/",
+      "emails": [
+        "aanchal.chopra@transunioncibil.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Credit Wise Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/creditwisecapital/",
+      "person": "Aalesh Avlani",
+      "role": "Executive Director",
+      "linkedin": "https://www.linkedin.com/in/aalesh-avlani-759a29a6/",
+      "emails": [
+        "aalesh.avlani@creditwisecapital.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Crudcook",
+      "companyLinkedin": "https://www.linkedin.com/company/crudcook/",
+      "person": "Akshima Sood",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/hr-crudcook/",
+      "emails": [
+        "akshima@crudcook.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CSM Technologies",
+      "companyLinkedin": "https://www.linkedin.com/company/csmtechnologies/",
+      "person": "Ranjan Mohanty",
+      "role": "Senior VP, Resource and Capability Management",
+      "linkedin": "https://www.linkedin.com/in/ranjan-mohanty-2a2192aa/",
+      "emails": [
+        "ranjan.mohanty@csm.tech"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Cvent",
+      "companyLinkedin": "https://www.linkedin.com/company/cvent/",
+      "person": "Kamlesh Lalwani",
+      "role": "VP Engineering",
+      "linkedin": "https://www.linkedin.com/in/kamleshlalwani/",
+      "emails": [
+        "klalwani@cvent.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DCM SHRIRAM",
+      "companyLinkedin": "https://www.linkedin.com/company/dcmshriramltd/",
+      "person": "Aditya Shriram",
+      "role": "Deputy Managing Director",
+      "linkedin": "https://www.linkedin.com/in/aditya-shriram-8a65107/",
+      "emails": [
+        "adityashriram@dcmshriram.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DECISION MINDS",
+      "companyLinkedin": "https://www.linkedin.com/company/decision-minds/",
+      "person": "Anil Reddy",
+      "role": "Diirector - Operations",
+      "linkedin": "https://www.linkedin.com/in/ranilk/",
+      "emails": [
+        "areddy@decisionminds.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DELL EMC",
+      "companyLinkedin": "https://www.linkedin.com/company/delltechnologies/",
+      "person": "Dr. Soumyo Maity",
+      "role": "Distinguished Member of Technical Staff",
+      "linkedin": "https://www.linkedin.com/in/soumyam/",
+      "emails": [
+        "soumyo_maity@dell.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DeltaX",
+      "companyLinkedin": "https://www.linkedin.com/company/deltax/",
+      "person": "Karan Aggarwal",
+      "role": "Co-Founder",
+      "linkedin": "https://www.linkedin.com/in/karanxlri/",
+      "emails": [
+        "aggarwal@deltax.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DHANUKA AGRITECH LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/dhanuka-agritech-ltd./",
+      "person": "Pankaj Pradeep",
+      "role": "Chief Human Resources Officer & Vice President -Human Resources",
+      "linkedin": "https://www.linkedin.com/in/pankaj-pradeep-4465543/",
+      "emails": [
+        "pankajpradeep@dhanuka.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DHL",
+      "companyLinkedin": "https://www.linkedin.com/company/dhl/",
+      "person": "Beena Mathen Jacob",
+      "role": "Vice President Human Resources",
+      "linkedin": "https://www.linkedin.com/in/beena-mathen-jacob-6199098/",
+      "emails": [
+        "beena.jacob@dhl.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DirectI",
+      "companyLinkedin": "https://www.linkedin.com/company/directi/",
+      "person": "Amy Rose",
+      "role": "Talent Acquisition Coordinator",
+      "linkedin": "https://www.linkedin.com/in/amy-rose-6a3814106/",
+      "emails": [
+        "amy.r@directi.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "DMG MORI India",
+      "companyLinkedin": "https://www.linkedin.com/company/dmgmori/",
+      "person": "Rene Thierry",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/renethierry/",
+      "emails": [
+        "rene.thierry@dmgmori.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Drewry",
+      "companyLinkedin": "https://www.linkedin.com/company/drewry/",
+      "person": "Captain Hemant Gupta",
+      "role": "Deputy Director",
+      "linkedin": "https://www.linkedin.com/in/captain-hemant-gupta-fni-a4326722/",
+      "emails": [
+        "fni@drewry.co.uk"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Dupont",
+      "companyLinkedin": "https://www.linkedin.com/company/dupont/",
+      "person": "Charishma Mullangi",
+      "role": "HR Executive",
+      "linkedin": "https://www.linkedin.com/in/charishma-mullangi-69921769/",
+      "emails": [
+        "charishma.mullangi@dupont.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "EarnWealth",
+      "companyLinkedin": "https://www.linkedin.com/company/earnwealth/",
+      "person": "AK Yadav",
+      "role": "Head of sales marketing",
+      "linkedin": "https://www.linkedin.com/in/ankit-yadav-474585296/",
+      "emails": [
+        "a@earnwealth.in"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Easebuzz",
+      "companyLinkedin": "https://www.linkedin.com/company/easebuzz/",
+      "person": "Amala Baby",
+      "role": "Senior Executive HR",
+      "linkedin": "https://www.linkedin.com/in/amala-baby-7a7190186/",
+      "emails": [
+        "amala.baby@easebuzz.in"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "The Economic Times",
+      "companyLinkedin": "https://www.linkedin.com/company/economictimes/",
+      "person": "Apeksha Kaushik",
+      "role": "Senior Manager-Content & Community",
+      "linkedin": "https://www.linkedin.com/in/apeksha-kaushik-66235315/",
+      "emails": [
+        "apeksha.kaushik@timesgroup.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "EDELWEISS SECURITIES LIMITED",
+      "companyLinkedin": "https://www.linkedin.com/company/edelweissfin/",
+      "person": "Pooja Gulati",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/pooja-gulati-b451888/",
+      "emails": [
+        "pooja.gulati@edelweissfin.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Eight roads",
+      "companyLinkedin": "https://www.linkedin.com/company/eight-roads/",
+      "person": "Bambina Chatterjee",
+      "role": "Business HR",
+      "linkedin": "https://www.linkedin.com/in/bambinachatterjee/",
+      "emails": [
+        "bambina.chatterjee@eightroads.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ELASTICRUN",
+      "companyLinkedin": "https://www.linkedin.com/company/elasticrun/",
+      "person": "Abhijit Joshi",
+      "role": "Talent Acquisition Specialist- Leadership Hiring",
+      "linkedin": "https://www.linkedin.com/in/abhijit-joshi-8bb79136/",
+      "emails": [
+        "abhijit.joshi@elastic.run"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ELEATION",
+      "companyLinkedin": "https://www.linkedin.com/company/eleation/",
+      "person": "Apoorv Bapat",
+      "role": "Founder & CEO at ELEATION",
+      "linkedin": "https://www.linkedin.com/in/apoorv-bapat-01364934/",
+      "emails": [
+        "apoorvbapat@eleation.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ElectricPe",
+      "companyLinkedin": "https://www.linkedin.com/company/electricpe/",
+      "person": "AkshayaLakshmi",
+      "role": "Assistant Manager- Corporate HR",
+      "linkedin": "https://www.linkedin.com/in/c-akshayalakshmi/",
+      "emails": [
+        "akshaya@electricpe.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Emirates",
+      "companyLinkedin": "https://www.linkedin.com/company/emirates/",
+      "person": "Abdul Rahman",
+      "role": "Human Resources Coordinator",
+      "linkedin": "https://www.linkedin.com/in/abdul-rahman-770438166/",
+      "emails": [
+        "abdulrahman@emirates.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ENVESTNET|YODLEE",
+      "companyLinkedin": "https://www.linkedin.com/company/envestnet/",
+      "person": "Anjana S",
+      "role": "Associate Lead-HR",
+      "linkedin": "https://www.linkedin.com/in/anjana-s-02/",
+      "emails": [
+        "anjana.s@yodlee.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ETG DIGITAL",
+      "companyLinkedin": "https://www.linkedin.com/company/etgdigital/",
+      "person": "Arudra Marrapu",
+      "role": "HR Executive",
+      "linkedin": "https://www.linkedin.com/in/arudra-marrapu-b0238831/",
+      "emails": [
+        "arudra.m@etg.digital"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Evalueserve",
+      "companyLinkedin": "https://www.linkedin.com/company/evalueserve-india/",
+      "person": "Lagan Saluja",
+      "role": "Associate Manager TA",
+      "linkedin": "https://www.linkedin.com/in/lagan-saluja-39657445/",
+      "emails": [
+        "lagan.saluja@evalueserve.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "EXCEL CROP CARE LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/excel-crop-care-limited/",
+      "person": "Nikhil Joshi",
+      "role": "Sr.Manager HR & ADMIN",
+      "linkedin": "https://www.linkedin.com/in/nikhil-joshi-0873a347/",
+      "emails": [
+        "nikhil.joshi@excelcropcare.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "FieldKing",
+      "companyLinkedin": "https://www.linkedin.com/company/fieldking/",
+      "person": "Ajay Himanshu",
+      "role": "A VP & Group Head - HR Admin Legal & IT",
+      "linkedin": "https://www.linkedin.com/in/ajay-himanshu-501870124/",
+      "emails": [
+        "ajay.himanshu@fieldking.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Fieldproxy",
+      "companyLinkedin": "https://www.linkedin.com/company/fieldproxy/",
+      "person": "Balakrishna Balasubramian",
+      "role": "Co founder",
+      "linkedin": "https://www.linkedin.com/in/balakrishna-balasubramanian-a624a8106/",
+      "emails": [
+        "balakrishna@fieldproxy.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Flash.co",
+      "companyLinkedin": "https://www.linkedin.com/company/flashmonk/",
+      "person": "Monika Shindey",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/monikashindey/",
+      "emails": [
+        "monika@flash.tech"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Flydubai",
+      "companyLinkedin": "https://www.linkedin.com/company/flydubai/",
+      "person": "Arthur Rodrigues",
+      "role": "Manager Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/arthur-rodrigues-765ab45a/",
+      "emails": [
+        "arthur.rodrigues@flydubai.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Forbes Magazine",
+      "companyLinkedin": "https://www.linkedin.com/company/forbes-magazine/",
+      "person": "Ali Intres",
+      "role": "Chief Human Resources Officer",
+      "linkedin": "https://www.linkedin.com/in/ali-debiasi-intres-5277283/",
+      "emails": [
+        "aintres@forbes.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "FORCE MOTORS LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/force-motors/",
+      "person": "DEEPAK PRAJAPATI",
+      "role": "Assistant Manager",
+      "linkedin": "https://www.linkedin.com/in/deepak-prajapati-312576203/",
+      "emails": [
+        "dprajapati@forcemotors.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Freudenberg",
+      "companyLinkedin": "https://www.linkedin.com/company/freudenberg-group/",
+      "person": "PRANAY PATIL",
+      "role": "Director Human Resources - India",
+      "linkedin": "https://www.linkedin.com/in/pranay-patil-289824a/",
+      "emails": [
+        "pranay.patil@freudenberg-filter.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Fristine Infotech",
+      "companyLinkedin": "https://www.linkedin.com/company/fristine-infotech/",
+      "person": "Shubham Kumar Raj",
+      "role": "Head of Managed Services",
+      "linkedin": "https://www.linkedin.com/in/shubham-kumar-raj-735896191/",
+      "emails": [
+        "shubham@fristinetech.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "General catalyst",
+      "companyLinkedin": "https://www.linkedin.com/company/general-catalyst/",
+      "person": "Deep Nishar",
+      "role": "Managing Director",
+      "linkedin": "https://www.linkedin.com/in/deepnishar/",
+      "emails": [
+        "dnishar@generalcatalyst.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "GIC",
+      "companyLinkedin": "https://www.linkedin.com/company/gic/",
+      "person": "Aman Choudhary",
+      "role": "Associate",
+      "linkedin": "https://www.linkedin.com/in/amanchoudhary/",
+      "emails": [
+        "amanchoudhary@gic.com.sg"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Global logic",
+      "companyLinkedin": "https://www.linkedin.com/company/globallogic/",
+      "person": "Dharmendra Sethi",
+      "role": "Global Talent Head",
+      "linkedin": "https://www.linkedin.com/in/sethidharmendra/",
+      "emails": [
+        "dharmendra.sethi@globallogic.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Godrej Agrovet",
+      "companyLinkedin": "https://www.linkedin.com/company/godrej-agrovet-ltd/",
+      "person": "Joy Tilaak Deb",
+      "role": "Associate Vice President (Sales & Field Marketing) - National Sales Manager",
+      "linkedin": "https://www.linkedin.com/in/joy-t-deb/",
+      "emails": [
+        "joy.deb@godrejagrovet.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "GPS Renewables",
+      "companyLinkedin": "https://www.linkedin.com/company/gps-renewables-pvt-ltd/",
+      "person": "Mohit Gupta",
+      "role": "COO",
+      "linkedin": "https://www.linkedin.com/in/mohit-gupta-72958648/",
+      "emails": [
+        "mohit@gpsrenewables.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "GramCover",
+      "companyLinkedin": "https://www.linkedin.com/company/gramcover/",
+      "person": "Himanshu Diwakar",
+      "role": "HR Business Partner",
+      "linkedin": "https://www.linkedin.com/in/himanshu-diwakar-52115715a/",
+      "emails": [
+        "himanshu@gramcover.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Habitat",
+      "companyLinkedin": "https://www.linkedin.com/company/habitat_2/",
+      "person": "Cecillon Paul Henri",
+      "role": "Head of Retail",
+      "linkedin": "https://www.linkedin.com/in/cecillon-paul-henri-61ab88/",
+      "emails": [
+        "paul-henri.cecillon@habitat.fr"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Haqdarshak",
+      "companyLinkedin": "https://www.linkedin.com/company/haqdarshak/",
+      "person": "Shruti Girde",
+      "role": "Talent Acquisition Associate",
+      "linkedin": "https://www.linkedin.com/in/shrutigirde03/",
+      "emails": [
+        "shruti.girde@haqdarshak.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Hashed emergent",
+      "companyLinkedin": "https://www.linkedin.com/company/hashedem/",
+      "person": "Karthik Selvaraj",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/karthikselvaraj11/",
+      "emails": [
+        "karthik@hashedem.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Hashnode",
+      "companyLinkedin": "https://www.linkedin.com/company/hashnode/",
+      "person": "Sandeep Panda",
+      "role": "Co-Founder",
+      "linkedin": "https://www.linkedin.com/in/sandeep92/",
+      "emails": [
+        "sandeep@hashnode.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Hector Beverages",
+      "companyLinkedin": "https://www.linkedin.com/company/hector-beverages-pvt-ltd/",
+      "person": "Sarvesh Ghatnekar",
+      "role": "Chief Human Resources Officer",
+      "linkedin": "https://www.linkedin.com/in/sarveshghatnekar/",
+      "emails": [
+        "sarvesh.g@hectorbeverages.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Henkel",
+      "companyLinkedin": "https://www.linkedin.com/company/henkel/",
+      "person": "Gabrielle Ng",
+      "role": "Partner Talent Aquisition Projects and Excellence, CoE South Asia (SEA & ANZ)",
+      "linkedin": "https://www.linkedin.com/in/gabrielleng/",
+      "emails": [
+        "gabrielle.ng@henkel.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Heranba Industries",
+      "companyLinkedin": "https://www.linkedin.com/company/heranba-industries-ltd/",
+      "person": "Akshaata Khankal",
+      "role": "Human Resources Executive",
+      "linkedin": "https://www.linkedin.com/in/akshaata-khankal-hr-operations-specialist-2791926a/",
+      "emails": [
+        "akshaata@heranba.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "HETERO LABS LIMITED",
+      "companyLinkedin": "https://www.linkedin.com/company/hetero-labs-limited---india/",
+      "person": "DURGA SRINIVAS MUNTA",
+      "role": "Senior Manager - Human Resources",
+      "linkedin": "https://www.linkedin.com/in/durga-srinivas-munta-09b5b124/",
+      "emails": [
+        "durga@heteroworld.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "HOLACHEF HOSPITALITY PVT. LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/holachef/",
+      "person": "Maur Patel",
+      "role": "Manager-Operations and Analytics",
+      "linkedin": "https://www.linkedin.com/in/mayur-patel-072b3837/",
+      "emails": [
+        "mayur@holachef.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Hudson River Trading",
+      "companyLinkedin": "https://www.linkedin.com/company/hudson-river-trading/",
+      "person": "LoriBeth Manzolillo",
+      "role": "People Operations Chief of Staff",
+      "linkedin": "https://www.linkedin.com/in/loribethmanzolillo/",
+      "emails": [
+        "lb@hudson-trading.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "(updated name = Hyundai Mobis IN)",
+      "companyLinkedin": "https://www.linkedin.com/company/hyundaimobisin/",
+      "person": "Amit Bagga",
+      "role": "Head - Warehouse / Logistics",
+      "linkedin": "https://www.linkedin.com/in/amit-bagga-07b5a412/",
+      "emails": [
+        "amitbagga@gmobis.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "IBSFINtech",
+      "companyLinkedin": "https://www.linkedin.com/company/ibsfintech-india/",
+      "person": "CM Grover",
+      "role": "MD,CEO",
+      "linkedin": "https://www.linkedin.com/in/cmgrover/",
+      "emails": [
+        "cmgrover@ibsfintech.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ID TECH SOLUTIONS (P) LTD",
+      "companyLinkedin": "https://www.linkedin.com/company/id-tech/",
+      "person": "James Wu",
+      "role": "Associate Chief Revenue Officer",
+      "linkedin": "https://www.linkedin.com/in/james-wu-9a21954b/",
+      "emails": [
+        "jamesw@idtechproducts.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "IFFCO",
+      "companyLinkedin": "https://www.linkedin.com/company/iffco/",
+      "person": "Lilian Youssef, SPHRi",
+      "role": "HR and Administration Manager",
+      "linkedin": "https://www.linkedin.com/in/lilian-youssef-sphri-6aa6b459/",
+      "emails": [
+        "lyoussef@iffco.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nimit",
+      "companyLinkedin": "https://www.linkedin.com/company/ifm/",
+      "person": "Alina Radulescu",
+      "role": "Human Resources Manager",
+      "linkedin": "https://www.linkedin.com/in/alina-radulescu-9297a9123/",
+      "emails": [
+        "alina.radulescu@ifm.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "IHS Markit",
+      "companyLinkedin": "https://www.linkedin.com/company/ihsmarkit/",
+      "person": "Ankit Singhal",
+      "role": "Integration Consultant Associate Director",
+      "linkedin": "https://www.linkedin.com/in/ankit-singhal-58325b16/",
+      "emails": [
+        "ankit.singhal@ihsmarkit.com"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Imagimake",
+      "companyLinkedin": "https://www.linkedin.com/company/imagimake/",
+      "person": "Ravi Jalan",
+      "role": "Co-founder",
+      "linkedin": "https://www.linkedin.com/in/ravi-jalan-14415b3/",
+      "emails": [
+        "ravi@imagimake.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "IMS Health",
+      "companyLinkedin": "https://www.linkedin.com/company/ims-health/",
+      "person": "Anupama Rammohan",
+      "role": "Director - HR",
+      "linkedin": "https://www.linkedin.com/in/anupama-rammohan-0a5789116/",
+      "emails": [
+        "anupama.rammohan@us.imshealth.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "INAPP",
+      "companyLinkedin": "https://www.linkedin.com/company/inapp/",
+      "person": "Hanima Chandran",
+      "role": "HR Executive",
+      "linkedin": "https://www.linkedin.com/in/hanima-chandran-0290a0209/",
+      "emails": [
+        "hchandran@inapp.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "INC42",
+      "companyLinkedin": "https://www.linkedin.com/company/inc42/",
+      "person": "Utkarsh Agarwal",
+      "role": "Founder",
+      "linkedin": "https://www.linkedin.com/in/utkarsh42/",
+      "emails": [
+        "utkarsh@inc42.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "INDIAMART",
+      "companyLinkedin": "https://www.linkedin.com/company/indiamart-intermesh-limited/",
+      "person": "Amit Jain",
+      "role": "Sr. Vice President",
+      "linkedin": "https://www.linkedin.com/in/amitjain5/",
+      "emails": [
+        "amit.jain@indiamart.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Infocrest",
+      "companyLinkedin": "https://www.linkedin.com/company/infocrest-finweb-llp/",
+      "person": "Bhavika Bilal",
+      "role": "Product Head",
+      "linkedin": "https://www.linkedin.com/in/bhavika-bilala-8525a710b/",
+      "emails": [
+        "bhavika@infocrest.in"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "INFOOBJECTS INC",
+      "companyLinkedin": "https://www.linkedin.com/company/infoobjects/",
+      "person": "Ayushi Rathore",
+      "role": "Senior Human Resources Executive",
+      "linkedin": "https://www.linkedin.com/in/ayushi-rathore-63159618a/",
+      "emails": [
+        "arathore@infoobjects.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "InnAccel",
+      "companyLinkedin": "https://www.linkedin.com/company/innaccel/",
+      "person": "Vibhav Joshi",
+      "role": "Co-founder",
+      "linkedin": "https://www.linkedin.com/in/vibhav-joshi-22893025/",
+      "emails": [
+        "vibhav@innaccel.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Interesting Engineering",
+      "companyLinkedin": "https://www.linkedin.com/company/interestingengineering/",
+      "person": "Ahmad Dimachkie",
+      "role": "Head of Operations",
+      "linkedin": "https://www.linkedin.com/in/adimachkie/",
+      "emails": [
+        "ahmad@interestingengineering.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "INTRACT",
+      "companyLinkedin": "https://www.linkedin.com/company/intract-io/",
+      "person": "Abhishek Anita",
+      "role": "Co-Founder",
+      "linkedin": "https://www.linkedin.com/in/abhishekanita/",
+      "emails": [
+        "abhishek@intract.io"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ivalua",
+      "companyLinkedin": "https://www.linkedin.com/company/ivalua/",
+      "person": "Amit Helkar",
+      "role": "APAC HR Business Partner",
+      "linkedin": "https://www.linkedin.com/in/amit-helkar-a26813221/",
+      "emails": [
+        "amit.helkar@ivalua.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Jaggaer",
+      "companyLinkedin": "https://www.linkedin.com/company/jaggaer/",
+      "person": "Adrianna Ratsihorimanana",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/mina-rajkovi%C4%87-2519478a/",
+      "emails": [
+        "mrajkovic@jaggaer.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "John Deere India Pvt. Ltd. (JDTCI)",
+      "companyLinkedin": "https://www.linkedin.com/company/john-deere-india-pvt-ltd/",
+      "person": "Dinesh Khatri",
+      "role": "MBD Engineer",
+      "linkedin": "https://www.linkedin.com/in/dinesh-khatri-dsmmbd/",
+      "emails": [
+        "khatridinesh@johndeere.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "SUPERSET",
+      "companyLinkedin": "https://www.linkedin.com/company/joinsuperset/",
+      "person": "Dapinder Kaur Sekhon",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/dapinderkaur/",
+      "emails": [
+        "dapinder.kaur@joinsuperset.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Kale Logistics",
+      "companyLinkedin": "https://www.linkedin.com/company/kale-logistics-solutions-private-ltd/",
+      "person": "Rahim Bhimani",
+      "role": "Sr. Vice President",
+      "linkedin": "https://www.linkedin.com/in/rahim-bhimani-78265117/",
+      "emails": [
+        "rahim.bhimani@kalelogistics.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Kenvue",
+      "companyLinkedin": "https://www.linkedin.com/company/kenvue/",
+      "person": "Angelica Pinto",
+      "role": "Global Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/angelica-pinto-16531933/",
+      "emails": [
+        "apinto26@kenvue.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "KeyCorp (KeyBanc Capital Markets)",
+      "companyLinkedin": "https://www.linkedin.com/company/keybanc-capital-markets/",
+      "person": "Gregory Berman",
+      "role": "Director Investment Banking",
+      "linkedin": "https://www.linkedin.com/in/gregory-berman-mba-7223bb16/",
+      "emails": [
+        "gregory.berman@keybanccm.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Kickdrum",
+      "companyLinkedin": "https://www.linkedin.com/company/kickdrum/",
+      "person": "Chaitra Palakshappa",
+      "role": "Human Resources Manager",
+      "linkedin": "https://www.linkedin.com/in/chaitra-palakshappa-1903a073/",
+      "emails": [
+        "chaitra.palakshappa@kickdrum.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Kirana King",
+      "companyLinkedin": "https://www.linkedin.com/company/kirana-king/",
+      "person": "Manish Jain",
+      "role": "VP",
+      "linkedin": "https://www.linkedin.com/in/anup-k-kumar-b0a3ab19/",
+      "emails": [
+        "maneesh@kiranaking.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "KP Synergies",
+      "companyLinkedin": "https://www.linkedin.com/company/kp-synergies/",
+      "person": "Ankit Khanna",
+      "role": "Analyst",
+      "linkedin": "https://www.linkedin.com/in/ankit-khanna-5575b0142/",
+      "emails": [
+        "ankit@kpsynergies.in"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ladenburg Thalmann",
+      "companyLinkedin": "https://www.linkedin.com/company/ladenburg-thalmann/",
+      "person": "Barry Steiner",
+      "role": "Co-Chief Executive Officer",
+      "linkedin": "https://www.linkedin.com/in/barry-steiner-81b833b/",
+      "emails": [
+        "bsteiner@ladenburg.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Lancaster Pollard",
+      "companyLinkedin": "https://www.linkedin.com/company/lancaster-pollard/",
+      "person": "Carl Wagner",
+      "role": "Sr. Vice President",
+      "linkedin": "https://www.linkedin.com/in/carl-wagner-9a28321/",
+      "emails": [
+        "cwagner@lancasterpollard.com"
+      ],
+      "page": 6,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Larsen And Toubro India Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/larsen-&-toubro-limited/",
+      "person": "Sanghamitra Dutta",
+      "role": "CHR - Leadership Hiring & Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/sanghamitra-dutta-69531111/",
+      "emails": [
+        "sanghamitra.dutta@larsentoubro.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Lazard",
+      "companyLinkedin": "https://www.linkedin.com/company/lazard/",
+      "person": "Akshay Dhiman",
+      "role": "Managing Director",
+      "linkedin": "https://www.linkedin.com/in/akshay-dhiman-1876a22/",
+      "emails": [
+        "akshay.dhiman@lazard.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "leap.club",
+      "companyLinkedin": "https://www.linkedin.com/company/leapclub/",
+      "person": "Ragini Das",
+      "role": "Co-founder",
+      "linkedin": "https://www.linkedin.com/in/ragini-das-95245257/",
+      "emails": [
+        "ragini@leap.club"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Lendo",
+      "companyLinkedin": "https://www.linkedin.com/company/lendosa/",
+      "person": "Abdullah Al Quasaibi",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/abdullah-al-qusaibi-56217993/",
+      "emails": [
+        "abdullah@lendo.sa"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Liquiloans",
+      "companyLinkedin": "https://www.linkedin.com/company/liquiloans/",
+      "person": "Dhirendra Singh",
+      "role": "Manager Talent acquisition",
+      "linkedin": "https://www.linkedin.com/in/dhirendra-singh-a08b43145/",
+      "emails": [
+        "dhirendra.singh@liquiloans.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Locobuzz",
+      "companyLinkedin": "https://www.linkedin.com/company/locobuzz/",
+      "person": "Shubhi Agarwal",
+      "role": "Co-founder",
+      "linkedin": "https://www.linkedin.com/in/shubhi/",
+      "emails": [
+        "shubhi@locobuzz.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Log 9 Materials",
+      "companyLinkedin": "https://www.linkedin.com/company/log9materials/",
+      "person": "Vinay Iyer",
+      "role": "VP",
+      "linkedin": "https://www.linkedin.com/in/vinay-iyer-a8037820/",
+      "emails": [
+        "vinay@log9materials.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Logixal Cloud Solution",
+      "companyLinkedin": "https://www.linkedin.com/company/logixal-inc/",
+      "person": "Jayni Dalal",
+      "role": "Assistant Manager - HR",
+      "linkedin": "https://www.linkedin.com/in/jaynidalal/",
+      "emails": [
+        "jayni.dalal@logixal.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "L’Oreal",
+      "companyLinkedin": "https://www.linkedin.com/company/lor%C3%A9al/",
+      "person": "Disha Shah",
+      "role": "Human Resource, Assistant Manager",
+      "linkedin": "https://www.linkedin.com/in/disha-shah-244a16ba/",
+      "emails": [
+        "disha.shah@loreal.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Lument",
+      "companyLinkedin": "https://www.linkedin.com/company/lument/",
+      "person": "Lauren Mitchell",
+      "role": "Director - Team Lead",
+      "linkedin": "https://www.linkedin.com/in/lamitchell/",
+      "emails": [
+        "lauren.mitchell@lument.co"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Madison Street Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/madison-street-capital-llc/",
+      "person": "Aaron-tate Wimberley",
+      "role": "Managing Director",
+      "linkedin": "https://www.linkedin.com/in/aarontatewimberley/",
+      "emails": [
+        "amba@madisonstreetcapital.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "MAGICRETE BUILDING SOLUTION PVT LTD",
+      "companyLinkedin": "https://www.linkedin.com/company/magicrete-building-solutions-pvt--ltd-/",
+      "person": "Anil Ramnani",
+      "role": "Deputy General Manager Human Resources",
+      "linkedin": "https://www.linkedin.com/in/anil-ramnani/",
+      "emails": [
+        "anil.ramnani@magicrete.in"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Marathon Capital",
+      "companyLinkedin": "https://www.linkedin.com/company/marathon-capital/",
+      "person": "Eriko Idesako",
+      "role": "HR Director",
+      "linkedin": "https://www.linkedin.com/in/eriko-idesako-7276a631/",
+      "emails": [
+        "eidesako@marathon-cap.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Marico Kaya",
+      "companyLinkedin": "https://www.linkedin.com/company/maricolimited/",
+      "person": "Mridula Aggarwal",
+      "role": "Talent Acquisition Manager",
+      "linkedin": "https://www.linkedin.com/in/mridula-aggarwal-555079103/",
+      "emails": [
+        "mridula.aggarwal@marico.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Marquee Equity",
+      "companyLinkedin": "https://www.linkedin.com/company/marquee-equity/",
+      "person": "Disha Aggarwal",
+      "role": "Talent Acquisition Specialist",
+      "linkedin": "https://www.linkedin.com/in/disha-aggarwal/",
+      "emails": [
+        "disha@marquee-equity.com"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Mars",
+      "companyLinkedin": "https://www.linkedin.com/company/mars/",
+      "person": "Saksham Ravi",
+      "role": "Talent Acquisition Partner - India",
+      "linkedin": "https://www.linkedin.com/in/saksham-ravi-1a930b118/",
+      "emails": [
+        "saksham@mars.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Martingale trading",
+      "companyLinkedin": "https://www.linkedin.com/company/martingale-risk-ltd/",
+      "person": "Anzhelika Hrushetsha",
+      "role": "Marketing Specialist",
+      "linkedin": "https://www.linkedin.com/in/anzhelika-hrushetska-a62649a8/",
+      "emails": [
+        "angelica@martingalerisk.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Maxigain Consulting Pvt Ltd",
+      "companyLinkedin": "https://www.linkedin.com/company/maxigain-consulting-pvt-ltd/",
+      "person": "Meenu Singh",
+      "role": "Business Development Manager",
+      "linkedin": "https://www.linkedin.com/in/meenu-singh-114353164/",
+      "emails": [
+        "meenu@maxigain.in"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Maxliner",
+      "companyLinkedin": "https://www.linkedin.com/company/maxlinear/",
+      "person": "Beth Hunt",
+      "role": "Administrative Assistant",
+      "linkedin": "https://www.linkedin.com/in/beth-hunt-22a11914/",
+      "emails": [
+        "bethh@maxlinerusa.com"
+      ],
+      "page": 13,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "MaxLinear",
+      "companyLinkedin": "https://www.linkedin.com/company/maxliner-llc/",
+      "person": "Kate Cook",
+      "role": "Senior Recruiting Specialist",
+      "linkedin": "https://www.linkedin.com/in/kate-cook-1b53aab/",
+      "emails": [
+        "kcook@maxlinear.com"
+      ],
+      "page": 13,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "McColl Partners",
+      "companyLinkedin": "https://www.linkedin.com/company/mccoll-partners/",
+      "person": "Amanda Scanlon",
+      "role": "Administrative Assistant for Financial Analysts",
+      "linkedin": "https://www.linkedin.com/in/amanda-scanlon-5884988/",
+      "emails": [
+        "ascanlon@mccollpartners.com"
+      ],
+      "page": 7,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Mcdermott",
+      "companyLinkedin": "https://www.linkedin.com/company/mcdermott-international-inc-/",
+      "person": "Biplab Ranjan Adhikary",
+      "role": "Structural Engineer",
+      "linkedin": "https://www.linkedin.com/in/biplabradhikary/",
+      "emails": [
+        "badhikary@mcdermott.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Medikabazaar",
+      "companyLinkedin": "https://www.linkedin.com/company/medikabazaar/",
+      "person": "Manu Dixit",
+      "role": "VP",
+      "linkedin": "https://www.linkedin.com/in/manu-dixit-490b9940/",
+      "emails": [
+        "manu.dixit@medikabazaar.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Meghmani Organics Limited",
+      "companyLinkedin": "https://www.linkedin.com/company/meghmani-organics-limited/",
+      "person": "Govind Patel",
+      "role": "Deputy Manager Human Resources",
+      "linkedin": "https://www.linkedin.com/in/govind-patel-37a69a89/",
+      "emails": [
+        "govind.patel@meghmani.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Mentoria",
+      "companyLinkedin": "https://www.linkedin.com/company/mentoria/",
+      "person": "Nikhar Arora",
+      "role": "Co founder and CEO",
+      "linkedin": "https://www.linkedin.com/in/nikhar-arora-9548b441/",
+      "emails": [
+        "nikhar.arora@mentoria.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Meta",
+      "companyLinkedin": "https://www.linkedin.com/company/meta/",
+      "person": "Osagie Aisueni",
+      "role": "Talent Acquisition",
+      "linkedin": "https://www.linkedin.com/in/osagie-aisueni/",
+      "emails": [
+        "osagie.aisueni@meta.com.br"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "MFINE",
+      "companyLinkedin": "https://www.linkedin.com/company/mfine/",
+      "person": "Divya U",
+      "role": "Talent Acquisition Consultant",
+      "linkedin": "https://www.linkedin.com/in/divya-u-68639b203/",
+      "emails": [
+        "u.divya@mfine.co"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Miller Buckfire & Co.",
+      "companyLinkedin": "https://www.linkedin.com/company/miller-buckfire/",
+      "person": "Kenneth Buckfire",
+      "role": "Chief Executive Officer",
+      "linkedin": "https://www.linkedin.com/in/kenneth-buckfire-02713a32/",
+      "emails": [
+        "kenneth.buckfire@millerbuckfire.com"
+      ],
+      "page": 7,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "MILLIAMPS ENERGY SOLUTIONS PRIVATE LIMITED",
+      "companyLinkedin": "https://www.linkedin.com/company/milliamps-engineering-solutions/",
+      "person": "Prashant Shukla",
+      "role": "Design Engineer",
+      "linkedin": "https://www.linkedin.com/in/prashantshukla6333/",
+      "emails": [
+        "prashant@milliamps.in"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Monotech Systems",
+      "companyLinkedin": "https://www.linkedin.com/company/monotechsystems/",
+      "person": "Bhupinder Sehgal",
+      "role": "General Manager - Global Services",
+      "linkedin": "https://www.linkedin.com/in/bhupindersehgal/",
+      "emails": [
+        "bhupinder.sehgal@monotech.in"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "MONSANTO INDIA LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/monsanto/",
+      "person": "sarath kumar",
+      "role": "Human Resources Manager",
+      "linkedin": "https://www.linkedin.com/in/sarath-kumar-515398138/",
+      "emails": [
+        "sarathkumar@monsanto.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nangia Advisors",
+      "companyLinkedin": "https://www.linkedin.com/company/nangiaco/",
+      "person": "Nidhi Sharma Arora",
+      "role": "Talent Acquisition Manager",
+      "linkedin": "https://www.linkedin.com/in/nidhi-sharma-arora-58272011/",
+      "emails": [
+        "nidhi.arora@nangia.com"
+      ],
+      "page": 3,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "National Geographic",
+      "companyLinkedin": "https://www.linkedin.com/company/national-geographic/",
+      "person": "Sahil Gulati",
+      "role": "Assistant Manager",
+      "linkedin": "https://www.linkedin.com/in/sahil-gulati-b8994441/",
+      "emails": [
+        "sgulati@nationalgeographic.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Neev Credit",
+      "companyLinkedin": "https://www.linkedin.com/company/neev-finance/",
+      "person": "Amit Jha",
+      "role": "AVP Operation - Regional Head",
+      "linkedin": "https://www.linkedin.com/in/amit-jha-9571691aa/",
+      "emails": [
+        "amit@neevfinance.com"
+      ],
+      "page": 8,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "NEPTUNUS POWER PLANT SERVICES PVT LTD",
+      "companyLinkedin": "https://www.linkedin.com/company/neptunus-power-plant-services-pvt-ltd/",
+      "person": "Uday Purohit",
+      "role": "Founder-CEO",
+      "linkedin": "https://www.linkedin.com/in/uday-purohit-69a4a92a/",
+      "emails": [
+        "uday@neptunus-power.com"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "CEREMORPHIC",
+      "companyLinkedin": "https://www.linkedin.com/company/newsfromceremorphic/",
+      "person": "Rishyendra Sunkara",
+      "role": "Analog Circuit Design Engineer",
+      "linkedin": "https://www.linkedin.com/in/rishyendra-sunkara/",
+      "emails": [
+        "rishyendra.sunkara@ceremorphic.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nference",
+      "companyLinkedin": "https://www.linkedin.com/company/nference/",
+      "person": "Kirti Azad",
+      "role": "Head HR",
+      "linkedin": "https://www.linkedin.com/in/kirti-azad-2099a36/",
+      "emails": [
+        "kazad@nference.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nielsen",
+      "companyLinkedin": "https://www.linkedin.com/company/nielsen/",
+      "person": "Harika Kavali",
+      "role": "Manager, Data Science",
+      "linkedin": "https://www.linkedin.com/in/harika-kavali-04799136/",
+      "emails": [
+        "harika.kavali@nielsen.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "NIK Partners",
+      "companyLinkedin": "https://www.linkedin.com/company/nik-partners/",
+      "person": "Ankur Deo",
+      "role": "Financial Analyst",
+      "linkedin": "https://www.linkedin.com/in/ankur-deo-b282121b8/",
+      "emails": [
+        "ankurd@nikpartners.com"
+      ],
+      "page": 12,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nike",
+      "companyLinkedin": "https://www.linkedin.com/company/nike/",
+      "person": "Ambily Prabhakaran",
+      "role": "HR Business Partner",
+      "linkedin": "https://www.linkedin.com/in/ambily-prabhakaran/",
+      "emails": [
+        "ambily.prabhakaran@nike.com"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nippon Data Systems",
+      "companyLinkedin": "https://www.linkedin.com/company/nippon-data-systems/",
+      "person": "Swati Budhiraja",
+      "role": "HR Manager",
+      "linkedin": "https://www.linkedin.com/in/swati-budhiraja-61ba918a/",
+      "emails": [
+        "swati@nippondata.com"
+      ],
+      "page": 14,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "NOCCARC ROBOTICS PVT. LTD.",
+      "companyLinkedin": "https://www.linkedin.com/company/noccarc/",
+      "person": "Harshit Rathore",
+      "role": "Co-Founder and CTO",
+      "linkedin": "https://www.linkedin.com/in/harshitr/",
+      "emails": [
+        "harshit@noccarc.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nimit",
+      "companyLinkedin": "https://www.linkedin.com/company/ntwist/",
+      "person": "Gayathri Rachaa",
+      "role": "Human Resources Manager",
+      "linkedin": "https://www.linkedin.com/in/gayathri-rachaa-79268444/",
+      "emails": [
+        "grachaa@ntwist.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Nubank",
+      "companyLinkedin": "https://www.linkedin.com/company/nubank/",
+      "person": "Heloise Costa",
+      "role": "Learning and development Sr. Specialist",
+      "linkedin": "https://www.linkedin.com/in/heloise-costa-674b57193/",
+      "emails": [
+        "heloise.costa@nubank.com.br"
+      ],
+      "page": 1,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "nurture.farm",
+      "companyLinkedin": "https://www.linkedin.com/company/nurture-farm/",
+      "person": "Darshana Rajput",
+      "role": "Assistant Manager Human Resources",
+      "linkedin": "https://www.linkedin.com/in/darshana-rajput-7723b71b1/",
+      "emails": [
+        "darshana.rajput@nurture.farm"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "OLX GROUP",
+      "companyLinkedin": "https://www.linkedin.com/company/olx-group/",
+      "person": "Chandan Pandey",
+      "role": "Associate Director(Strategy and operations)",
+      "linkedin": "https://www.linkedin.com/in/chandan89/",
+      "emails": [
+        "chandan.pandey@olx.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "OmniBRx Biotechnologies Pvt Ltd",
+      "companyLinkedin": "https://www.linkedin.com/company/omnibrx-biotechnologies/",
+      "person": "Hiral Solanki",
+      "role": "HR manager",
+      "linkedin": "https://www.linkedin.com/in/hiral-solanki-233a7b186/",
+      "emails": [
+        "hiral.solanki@omnibrx.com"
+      ],
+      "page": 2,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Silq",
+      "companyLinkedin": "https://www.linkedin.com/company/onesilq/",
+      "person": "Likhithaa D.",
+      "role": "Lead - Talent & Culture",
+      "linkedin": "https://www.linkedin.com/in/likhithaa-d-147904106/",
+      "emails": [
+        "likhithaa@onesilq.com"
+      ],
+      "page": 15,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "ONLINESALES.AI",
+      "companyLinkedin": "https://www.linkedin.com/company/onlinesales.ai/",
+      "person": "Ashish Mehta",
+      "role": "Co-Founder at OnlineSales.ai and Sokrati",
+      "linkedin": "https://www.linkedin.com/in/ashish1/",
+      "emails": [
+        "ashish@onlinesales.ai"
+      ],
+      "page": 10,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Openfive",
+      "companyLinkedin": "https://www.linkedin.com/company/open-five/",
+      "person": "Avinash Sekar",
+      "role": "Director - DTA",
+      "linkedin": "https://www.linkedin.com/in/avinash-sekar-b79a0513/",
+      "emails": [
+        "avinash.sekar@openfive.com"
+      ],
+      "page": 21,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Insight Software",
+      "companyLinkedin": "https://www.linkedin.com/company/outcomes-by-insightsoftware/",
+      "person": "Kristina (Algminas) McGann",
+      "role": "Director, Human Resources Business Partner",
+      "linkedin": "https://www.linkedin.com/in/kristinamcgann/",
+      "emails": [
+        "kristina.mcgann@insightsoftware.com"
+      ],
+      "page": 4,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    },
+    {
+      "company": "Ozonetel",
+      "companyLinkedin": "https://www.linkedin.com/company/ozonetel-communications/",
+      "person": "Ekta Khanna",
+      "role": "Director",
+      "linkedin": "https://www.linkedin.com/in/ekta-khanna-3a160aa4/",
+      "emails": [
+        "ekta.khanna@ozonetel.com"
+      ],
+      "page": 11,
+      "notes": "User-supplied company/POC list; public evaluation sample. Source-listed name, role, company affiliation and email ownership are unverified. A work-looking domain match is a selection heuristic, not verification. No phone number or alumni claim is included."
+    }
+  ]
+}

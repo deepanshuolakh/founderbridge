@@ -1,7 +1,7 @@
 import { isLocalRequest, privateJson } from "../http/local";
 import { queryContacts, querySchema } from "./schema";
-import { readContacts } from "./store";
-export function createContactsHandler(read = readContacts) {
+import { readContactLibrary } from "./store";
+export function createContactsHandler(read = readContactLibrary) {
   return async (request: Request) => {
     if (!isLocalRequest(request))
       return privateJson(

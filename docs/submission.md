@@ -9,7 +9,7 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 - Gmail self-only send implementation, immutable test records, manual outcomes and notes.
 - Gmail SMTP authentication verified; one reviewed real self-test accepted and Inbox receipt confirmed by the applicant in the tracker.
 - Live workspace, separately labelled fictional demo and private searchable company/POC library.
-- Conservative supplied-PDF import: 378 companies, 1,476 POCs and 1,983 listed email entries, labelled unverified and excluded from public source.
+- Supplied-PDF library: 200 source-listed POCs across 200 companies and 200 business-domain email entries are bundled for reviewers. The larger 1,476-POC import stays private. All contacts remain unverified.
 - Portable setup, locked dependencies, migrations, automated checks and GitHub Actions.
 - Public source repository: [https://github.com/deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge).
 - Public methodology: [FounderBridge — Methodology](https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit), shared as Anyone with the link, Viewer. All nine headings and anonymous content access verified; all five converted pages inspected.
@@ -43,7 +43,7 @@ https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/
 
 ### Startup database
 
-I built the recommendation pool around 26 India-connected tech companies, 39 founders and 89 sourced background facts. Twenty companies came from public Y Combinator directory profiles and six from official company sources. I selected technology businesses whose products and engineering problems fit my interest in startups, including AI and developer tools. Each record retains source URLs, review dates and caveats. Three company review holds exclude four founders, leaving 35 eligible recommendations. Unknown education, experience and interests stay unknown. I also imported 378 companies, 1,476 POCs and 1,983 listed email entries from a supplied PDF into a private research library. Those contacts are labelled unverified and are separate from the startup pool; I have not treated every company as an Indian startup or every POC as a founder.
+I built the recommendation pool around 26 India-connected tech companies, 39 founders and 89 sourced background facts. Twenty companies came from public Y Combinator directory profiles and six from official company sources. I selected technology businesses whose products and engineering problems fit my interest in startups, including AI and developer tools. Each record retains source URLs, review dates and caveats. Three company review holds exclude four founders, leaving 35 eligible recommendations. Unknown education, experience and interests stay unknown. I also imported 378 companies, 1,476 POCs and 1,983 listed email entries from a supplied PDF into a private research library. A 200-contact business-email sample is bundled for reviewers. Those contacts are labelled unverified and are separate from the startup pool; I have not treated every company as an Indian startup or every POC as a founder.
 
 ### Finding and checking founder emails, and cost per 1,000
 
@@ -55,7 +55,7 @@ I used Codex to plan the architecture, implement modules, debug and review chang
 
 ### Tech stack
 
-Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 186 tests and production build with Gmail disabled.
+Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 188 tests and production build with Gmail disabled.
 
 ### Beyond the product (optional)
 

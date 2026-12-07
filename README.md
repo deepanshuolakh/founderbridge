@@ -4,10 +4,11 @@ A local workspace for discovering Indian startup founders, understanding shared 
 
 ## Run locally
 
-Use Node 22 (tested with 22.16.0) and npm. Git is needed for source-package checks and their regression tests. Clone or extract this repository, then run from its root:
+Use Node 22 (tested with 22.16.0) and npm. Git is needed for source-package checks and their regression tests. For a fresh checkout, run:
 
 ```bash
-cd web
+git clone https://github.com/deepanshuolakh/founderbridge.git
+cd founderbridge/web
 npm ci
 npm run setup
 npm run dev
@@ -49,11 +50,13 @@ At `/profile`, choose or drop one PDF/DOCX up to 5 MB. Local Qwen extracts edita
 
 CV import requires the local AI setup above. The parser supports text-based PDFs (up to 20 pages) and DOCX, including headers, tables and embedded HTTP/HTTPS links. It rejects oversized, locked, damaged or unsupported files. Scanned PDFs need OCR first; complex layouts and AI can still miss information. The upload and raw extraction preview stay in memory. Applied details use the existing tab recovery; only explicit saving persists them. See [CV import](docs/cv-import.md).
 
-## Private company contacts
+## Company contacts included for review
 
 Open `/contacts` to search supplied company/POC research by company, person, role or email. Filter source-listed founder titles and inspect the PDF page reference. The library does not send emails or establish shared alumni background. Imported entries are labelled unverified; the independently sourced startup pool still drives matching.
 
-A conservative import on the development machine contains 378 companies, 1,476 POCs and 1,983 listed email entries. This private dataset is excluded from the repository and source ZIP. A clean checkout shows an empty library until the reviewer supplies a file. Reproduce an import with Python/pypdf installed:
+A fresh checkout automatically shows **200 POCs across 200 companies, with 200 listed business-domain email entries**, at `/contacts`. The supplied-list sample is committed as `web/data/company-contacts-sample.json`; no PDF, Python, Gmail or model setup is needed to browse it. Names, roles, company affiliations and mailbox ownership remain unverified. Phone numbers, personal-mail-provider addresses and alumni flags are excluded from the sample. These mixed company/POC leads are separate from the India-startup recommendation pool.
+
+The larger local import contains 378 companies, 1,476 POCs and 1,983 listed email entries. It remains private and takes precedence over the public sample when present. To import another list, use Python/pypdf:
 
 ```bash
 python3 scripts/extract-contact-pdf.py /absolute/path/company-list.pdf /tmp/contacts.json
@@ -61,7 +64,7 @@ cd web
 npm run contacts:import -- /tmp/contacts.json
 ```
 
-The extractor supports unambiguous LinkedIn-linked rows in spreadsheet PDFs; it omits unsupported layouts and does not claim a complete transcription. The importer validates links, source fingerprint and limits, deduplicates rows and atomically stores `web/private/contacts.json`. Phone numbers are not imported. Contact data is never sent to a model. See [private contacts](docs/contacts.md).
+The extractor supports unambiguous LinkedIn-linked rows in spreadsheet PDFs; it omits unsupported layouts and does not claim a complete transcription. The importer validates links, source fingerprint and limits, deduplicates rows and atomically stores `web/private/contacts.json`. A private import overrides the bundled sample without altering it. Phone numbers are not imported. Contact data is never sent to a model. See [private contacts](docs/contacts.md).
 
 ## Optional Gmail self-test
 
@@ -83,7 +86,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 186 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
+The current suite has 188 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 

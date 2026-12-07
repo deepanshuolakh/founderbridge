@@ -173,7 +173,7 @@ export function WorkspaceShell({
                   : page === "drafts"
                     ? "Review before a self-test"
                     : page === "contacts"
-                      ? "Private research leads"
+                      ? "Research leads"
                       : page === "outreach"
                         ? "Self-tests only"
                         : page === "demo"

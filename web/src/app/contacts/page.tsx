@@ -4,7 +4,7 @@ import { ContactList } from "@/components/contacts/contact-list";
 import "../matches/matches.css";
 import "./contacts.css";
 export const metadata: Metadata = {
-  title: "Private contacts | Proofr Outreach",
+  title: "Company contacts | Proofr Outreach",
 };
 export default function ContactsPage() {
   return (

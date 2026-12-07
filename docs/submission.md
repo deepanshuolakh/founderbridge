@@ -8,7 +8,8 @@ Deadline from the brief: 7 December 2026, 6 PM IST. Submit at https://tally.so/r
 - Local-AI/evidence drafting, editing, saved versions and current-context warnings.
 - Gmail self-only send implementation, immutable test records, manual outcomes and notes.
 - Gmail SMTP authentication verified; one reviewed real self-test accepted and Inbox receipt confirmed by the applicant in the tracker.
-- Live workspace and separately labelled fictional demo.
+- Live workspace, separately labelled fictional demo and private searchable company/POC library.
+- Conservative supplied-PDF import: 378 companies, 1,476 POCs and 1,983 listed email entries, labelled unverified and excluded from public source.
 - Portable setup, locked dependencies, migrations, automated checks and GitHub Actions.
 - Public source repository: [https://github.com/deepanshuolakh/founderbridge](https://github.com/deepanshuolakh/founderbridge).
 - Public methodology: [FounderBridge — Methodology](https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/edit), shared as Anyone with the link, Viewer. All nine headings and anonymous content access verified; all five converted pages inspected.
@@ -30,7 +31,7 @@ I curated 26 India-connected technology companies, 39 founders and 89 typed, sou
 
 ## Draft answers for the actual form fields
 
-Reviewed the live form on 6 December 2026. The text below is prepared for the applicant to review; it has not been entered into or submitted through the form.
+Rechecked all 22 fields in the live form on 7 December 2026. The text below is prepared for the applicant to review; it has not been entered into or submitted through the form.
 
 ### Tool link and GitHub repository link
 
@@ -42,11 +43,11 @@ https://docs.google.com/document/d/1x_yya9dWKRBIhHS8tsXcfq811rtu0BxEEAJmWjUcKh0/
 
 ### Startup database
 
-I curated 26 India-connected technology startups and 39 founders, with 89 sourced background facts. Twenty companies came from public Y Combinator directory profiles and six from official company sources. I selected technology businesses whose products and engineering problems fit my interest in startups, including AI and developer tools. Each record retains source URLs, review dates and caveats. Three company review holds exclude four founders, leaving 35 eligible recommendations. Unknown education, experience and interests remain unknown; locations do not imply vacancies or founder residence.
+I built the recommendation pool around 26 India-connected tech companies, 39 founders and 89 sourced background facts. Twenty companies came from public Y Combinator directory profiles and six from official company sources. I selected technology businesses whose products and engineering problems fit my interest in startups, including AI and developer tools. Each record retains source URLs, review dates and caveats. Three company review holds exclude four founders, leaving 35 eligible recommendations. Unknown education, experience and interests stay unknown. I also imported 378 companies, 1,476 POCs and 1,983 listed email entries from a supplied PDF into a private research library. Those contacts are labelled unverified and are separate from the startup pool; I have not treated every company as an Indian startup or every POC as a founder.
 
 ### Finding and checking founder emails, and cost per 1,000
 
-I establish founder/company identity, then research explicitly published contacts on official company/team pages or founder-authored sources. I retain attribution, purpose, evidence and date rather than guessing addresses. My sample contains eight published contacts across seven domains, separating an attributed founder contact from uncertain name matches and shared inboxes. Syntax and DNS checks distinguish MX, null MX, implicit routing and inconclusive failures; they do not verify mailbox existence or delivery. At an illustrative 2-5 research minutes per founder and INR 300/hour, 1,000 targets cost INR 10,000-25,000 in labour with zero paid API fees. Yield and founder mailbox deliverability remain unmeasured. The real assignment send was restricted to my own Gmail inbox, where I confirmed receipt.
+I would start with official company/team pages and founder-authored sources, and cross-check the person’s current company and role. For the supplied list, I would first validate each POC’s identity and affiliation before treating an address as a founder contact. I retain attribution, purpose, evidence and date rather than guessing addresses. My sample contains eight published contacts across seven domains, separating an attributed founder contact from uncertain name matches and shared inboxes. Syntax and DNS checks distinguish MX, null MX, implicit routing and inconclusive failures; they do not verify mailbox existence or delivery. At an illustrative 2-5 research minutes per founder and INR 300/hour, 1,000 targets cost INR 10,000-25,000 in labour with zero paid API fees. Yield and founder mailbox deliverability remain unmeasured. The real assignment send was restricted to my own Gmail inbox, where I confirmed receipt.
 
 ### AI tools and how they were used
 
@@ -54,7 +55,7 @@ I used Codex to plan the architecture, implement modules, debug and review chang
 
 ### Tech stack
 
-Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 181 tests and production build with Gmail disabled.
+Next.js App Router, React, TypeScript and Tailwind CSS provide the interface and server routes. Zod validates inputs and stored data. Prisma with the better-sqlite3 adapter manages SQLite and versioned migrations. Ollama runs Qwen3 locally, and Nodemailer handles fixed-recipient Gmail SMTP self-tests. Separate profile, catalog, matching, drafting and outreach modules keep validation, persistence and UI responsibilities clear. GitHub Actions checks fresh installation/setup, source exclusions, lint, TypeScript, 186 tests and production build with Gmail disabled.
 
 ### Beyond the product (optional)
 
@@ -69,7 +70,7 @@ I would first improve evidence coverage and let users challenge relevance reason
 - Optional additional comments, including any relevant access limitation they choose to disclose.
 - The final checkbox confirming they read the brief and this is their own submission. Do not automatically attest on their behalf.
 
-The form has not been filled or submitted. Personal answers are not invented or copied into public source.
+The form has not been filled or submitted. The applicant will supply personal answers, actual hours and their attestation. See the paste-ready project answers in the final response and local artifacts/submission-answers.txt.
 
 ## Five-minute demonstration
 

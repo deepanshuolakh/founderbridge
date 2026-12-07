@@ -36,7 +36,8 @@
     "ai:serve": "node --import tsx prisma/ai-serve.ts",
     "ai:pull": "ollama pull qwen3:4b-instruct",
     "ai:check": "node --import tsx prisma/ai-check.ts",
-    "email:verify-smtp": "node --import tsx prisma/mail-verify.ts"
+    "email:verify-smtp": "node --import tsx prisma/mail-verify.ts",
+    "contacts:import": "node --import tsx prisma/contact-import.ts"
   },
   "dependencies": {
     "@prisma/adapter-better-sqlite3": "^7.10.1",

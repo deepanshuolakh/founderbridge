@@ -12,3 +12,7 @@ node_modules/
 tmp/
 /artifacts/
 /Proofr _ Tech Internship Assignment Brief.pdf
+
+/web/private/
+__pycache__/
+*.pyc

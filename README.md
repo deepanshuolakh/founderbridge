@@ -49,6 +49,20 @@ At `/profile`, choose or drop one PDF/DOCX up to 5 MB. Local Qwen extracts edita
 
 CV import requires the local AI setup above. The parser supports text-based PDFs (up to 20 pages) and DOCX, including headers, tables and embedded HTTP/HTTPS links. It rejects oversized, locked, damaged or unsupported files. Scanned PDFs need OCR first; complex layouts and AI can still miss information. The upload and raw extraction preview stay in memory. Applied details use the existing tab recovery; only explicit saving persists them. See [CV import](docs/cv-import.md).
 
+## Private company contacts
+
+Open `/contacts` to search supplied company/POC research by company, person, role or email. Filter source-listed founder titles and inspect the PDF page reference. The library does not send emails or establish shared alumni background. Imported entries are labelled unverified; the independently sourced startup pool still drives matching.
+
+A conservative import on the development machine contains 378 companies, 1,476 POCs and 1,983 listed email entries. This private dataset is excluded from the repository and source ZIP. A clean checkout shows an empty library until the reviewer supplies a file. Reproduce an import with Python/pypdf installed:
+
+```bash
+python3 scripts/extract-contact-pdf.py /absolute/path/company-list.pdf /tmp/contacts.json
+cd web
+npm run contacts:import -- /tmp/contacts.json
+```
+
+The extractor supports unambiguous LinkedIn-linked rows in spreadsheet PDFs; it omits unsupported layouts and does not claim a complete transcription. The importer validates links, source fingerprint and limits, deduplicates rows and atomically stores `web/private/contacts.json`. Phone numbers are not imported. Contact data is never sent to a model. See [private contacts](docs/contacts.md).
+
 ## Optional Gmail self-test
 
 Privately set `GMAIL_USER` and `GMAIL_APP_PASSWORD` in `web/.env`. Use a Google-generated 16-character app password with [2-Step Verification enabled](https://support.google.com/accounts/answer/185833), never your normal account password. Restart the app after changing settings.
@@ -69,7 +83,7 @@ npm run data:quality
 npm run email:cost
 ```
 
-The current suite has 181 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
+The current suite has 186 tests, including bounded PDF/DOCX parsing, CV evidence/merge rules, fresh databases, privacy, local-model failures, conflicts, exact SMTP envelopes, loopback SMTP, reservations, tracking and live workspace summaries. Tests do not use your Gmail credentials or send real email. `check` runs lint, TypeScript, tests and production build. GitHub Actions runs these checks from a fresh checkout with Gmail disabled. See [Project checks](https://github.com/deepanshuolakh/founderbridge/actions) for hosted results.
 
 `npm run db:inspect` inspects the database; `npm run db:studio` starts the supported SQLite table browser at localhost:5555. `npm run submission:check` checks both working and staged publishable Git files for private environment settings, databases, generated content and common credential material without printing secret values.
 

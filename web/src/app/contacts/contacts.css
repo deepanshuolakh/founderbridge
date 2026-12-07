@@ -1,0 +1,119 @@
+.contact-search {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.contact-search label {
+  display: grid;
+  gap: 8px;
+  font-size: 12px;
+  flex: 1;
+  min-width: 180px;
+}
+.contact-search input,
+.contact-search select {
+  padding: 12px;
+  border: 1px solid #d6ddd2;
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+  min-width: 0;
+}
+.contact-summary {
+  font-size: 14px;
+  margin: 20px 0 10px;
+}
+.contact-source {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.contact-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.contact-card h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 25px;
+  margin: 12px 0;
+}
+.contact-card > p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.contact-badge {
+  display: inline-block;
+  padding: 5px 8px;
+  background: #f5efdf;
+  border-radius: 4px;
+  font-size: 10px;
+  margin: 8px 0;
+}
+.contact-card ul {
+  padding-left: 16px;
+  margin: 14px 0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 12px;
+  margin: 16px 0;
+}
+.contact-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contact-card details {
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.contact-card summary {
+  cursor: pointer;
+}
+.contact-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 28px 0;
+  font-size: 12px;
+}
+.contact-pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (max-width: 700px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-search {
+    align-items: stretch;
+  }
+  .contact-search label {
+    min-width: 100%;
+  }
+  .contact-card {
+    padding: 18px;
+  }
+}

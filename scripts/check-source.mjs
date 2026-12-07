@@ -42,7 +42,7 @@ export function checkSource(root) {
     const example = file.endsWith("/.env.example") || file === ".env.example";
     if (
       (!example && /(^|\/)\.env($|\.)/.test(file)) ||
-      /(^|\/)(node_modules|\.next|artifacts|\.git)\//.test(file) ||
+      /(^|\/)(node_modules|\.next|artifacts|private|\.git)\//.test(file) ||
       /\.(db(?:-wal|-shm|-journal)?|pem|p12|pfx|key)$/i.test(file)
     ) {
       problems.push(`${file}: private or generated file is included`);

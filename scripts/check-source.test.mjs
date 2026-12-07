@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { mkdtempSync, writeFileSync, rmSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -50,5 +50,15 @@ test("safe source, ignored personal data and the blank environment template pass
     writeFileSync(join(root, "private.db"), "not for publication");
     git("add", "README.md", ".gitignore", ".env.example");
     assert.deepEqual(checkSource(root), { files: 3, problems: [] });
+  });
+});
+
+
+test("private contact libraries cannot be force-staged for publication", () => {
+  fixture((root, git) => {
+    mkdirSync(join(root, "web", "private"), { recursive: true });
+    writeFileSync(join(root, "web", "private", "contacts.json"), '{"private":"fixture only"}');
+    git("add", "-f", "web/private/contacts.json");
+    assert.ok(checkSource(root).problems.includes("web/private/contacts.json: private or generated file is included"));
   });
 });

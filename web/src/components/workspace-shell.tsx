@@ -18,6 +18,12 @@ const navigation: {
     key: "profile",
   },
   { label: "Founder matches", href: "/matches", icon: "spark", key: "matches" },
+  {
+    label: "Company contacts",
+    href: "/contacts",
+    icon: "people",
+    key: "contacts",
+  },
   { label: "Saved drafts", href: "/drafts", icon: "mail", key: "drafts" },
   {
     label: "Outreach tracker",
@@ -48,7 +54,14 @@ export function WorkspaceShell({
   page,
   children,
 }: {
-  page: "overview" | "profile" | "matches" | "drafts" | "outreach" | "demo";
+  page:
+    | "overview"
+    | "profile"
+    | "matches"
+    | "drafts"
+    | "outreach"
+    | "contacts"
+    | "demo";
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
@@ -141,11 +154,13 @@ export function WorkspaceShell({
                   ? "Founder matches"
                   : page === "drafts"
                     ? "Saved drafts"
-                    : page === "outreach"
-                      ? "Outreach tracker"
-                      : page === "demo"
-                        ? "Design demo"
-                        : "Overview"}
+                    : page === "contacts"
+                      ? "Company contacts"
+                      : page === "outreach"
+                        ? "Outreach tracker"
+                        : page === "demo"
+                          ? "Design demo"
+                          : "Overview"}
             </strong>
           </div>
           <div className="topbar-right">
@@ -157,11 +172,13 @@ export function WorkspaceShell({
                   ? "Sourced catalog"
                   : page === "drafts"
                     ? "Review before a self-test"
-                    : page === "outreach"
-                      ? "Self-tests only"
-                      : page === "demo"
-                        ? "Fictional demo"
-                        : "Local workspace"}
+                    : page === "contacts"
+                      ? "Private research leads"
+                      : page === "outreach"
+                        ? "Self-tests only"
+                        : page === "demo"
+                          ? "Fictional demo"
+                          : "Local workspace"}
             </span>
             <span className="user-avatar" aria-label="Your workspace">
               Y
